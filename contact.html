@@ -501,8 +501,6 @@
     <script src="assets/js/plugins/dsn-grid.min.js"></script>
     <!-- Add particles.js library for the creative hero effect -->
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <!-- EmailJS CDN -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="assets/js/custom.js?v=4"></script>
 
     <!-- Initialize Particles.js -->
@@ -528,23 +526,8 @@
         }
     </script>
 
-    <!-- EmailJS Configuration and Form Handler -->
+    <!-- Contact form: sent to our own form server (netlify/functions/enquiry.js), which emails it via Zoho Mail -->
     <script>
-        // Initialize EmailJS
-        (function () {
-            // Check if EmailJS is loaded
-            if (typeof emailjs === 'undefined') {
-                console.error('EmailJS library not loaded');
-                return;
-            }
-
-            emailjs.init({
-                publicKey: "nI97BhyIBTnqPCOzv"
-            });
-
-            console.log('EmailJS initialized successfully');
-        })();
-
         // Handle form submission
         document.getElementById('contact-form').addEventListener('submit', function (event) {
             event.preventDefault();
@@ -560,22 +543,28 @@
             // Bots fill the hidden field: pretend it worked and send nothing.
             if (form.website && form.website.value) { form.reset(); buttonText.textContent = originalText; submitButton.disabled = false; return; }
 
-            // Phone and service are added to the message so they arrive with the existing EmailJS template.
-            const extra = [
-                form.phone && form.phone.value.trim() ? `Phone / WhatsApp: ${form.phone.value.trim()}` : '',
-                form.service && form.service.value ? `Service: ${form.service.value}` : '',
-            ].filter(Boolean).join('\n');
             const params = {
                 name: form.name.value.trim(),
                 email: form.email.value.trim(),
                 phone: form.phone ? form.phone.value.trim() : '',
                 service: form.service ? form.service.value : '',
-                message: (extra ? extra + '\n\n' : '') + form.message.value.trim(),
+                message: form.message.value.trim(),
+                website: form.website ? form.website.value : '',
             };
 
-            // Send email using EmailJS
-            emailjs.send('service_daccl37', 'template_b7oyehn', params)
-                .then(function (response) {
+            // Send to our form server
+            fetch('/.netlify/functions/enquiry', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(params),
+            })
+                .then(function (res) {
+                    return res.json().catch(function () { return {}; }).then(function (data) {
+                        if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+                        return data;
+                    });
+                })
+                .then(function () {
                     if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_id: 'contact-form', service: params.service || 'not specified', page_path: location.pathname });
 
                     // Show success message
@@ -598,9 +587,9 @@
                         messagesDiv.innerHTML = '';
                     }, 5000);
 
-                }, function (error) {
-                    console.log('FAILED...', error);
-                    console.log('Error details:', JSON.stringify(error));
+                })
+                .catch(function (error) {
+                    console.error('Enquiry form failed:', error && error.message);
 
                     // Show error message with contact alternatives
                     const messagesDiv = document.querySelector('.messages');

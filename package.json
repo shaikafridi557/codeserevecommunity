@@ -1,0 +1,8 @@
+{
+  "name": "codeservecommunity",
+  "private": true,
+  "description": "CodeServe website. Static pages plus one Netlify Function for the contact form.",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
