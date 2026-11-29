@@ -9,6 +9,7 @@
 //   ZOHO_SMTP_HOST  default smtp.zoho.in (India data centre)
 
 const nodemailer = require('nodemailer');
+const { buildEnquiryEmail } = require('../lib/enquiry-email');
 
 const ALLOWED_ORIGINS = ['https://codeservecommunity.in', 'https://www.codeservecommunity.in'];
 const EMAIL_RX = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i;
@@ -63,27 +64,16 @@ exports.handler = async (event) => {
     auth: { user, pass },
   });
 
-  const lines = [
-    `New enquiry from codeservecommunity.in`,
-    ``,
-    `Name:    ${name}`,
-    `Email:   ${email}`,
-    phone ? `Phone:   ${phone}` : null,
-    service ? `Service: ${service}` : null,
-    ``,
-    `Message:`,
-    message,
-    ``,
-    `— Sent from the contact form. Reply to this email to answer ${name} directly.`,
-  ].filter(l => l !== null);
+  const mail = buildEnquiryEmail({ name, email, phone, service, message });
 
   try {
     await transporter.sendMail({
       from: `"CodeServe Website" <${user}>`,
       to: process.env.ENQUIRY_TO || user,
       replyTo: `"${name.replace(/"/g, '')}" <${email}>`,
-      subject: `New enquiry: ${name}${service ? ` (${service})` : ''}`,
-      text: lines.join('\n'),
+      subject: mail.subject,
+      text: mail.text,
+      html: mail.html,
     });
     return reply(200, { ok: true });
   } catch (err) {
