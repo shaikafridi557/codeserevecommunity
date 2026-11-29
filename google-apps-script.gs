@@ -356,7 +356,7 @@ function testAdminNotification() {
       return { success: false, message: 'Email quota exhausted' };
     }
     
-    const testEmail = 'codeserve.contact@gmail.com';
+    const testEmail = 'contact@codeservecommunity.in';
     const subject = 'Test Admin Notification - Code.Serve';
     const body = 'Test Email - Time: ' + new Date().toLocaleString();
     
@@ -378,7 +378,7 @@ function testAdminNotification() {
 
 // Simple test - this will trigger authorization
 function simpleEmailTest() {
-  MailApp.sendEmail('codeserve.contact@gmail.com', 'Test', 'This is a test email');
+  MailApp.sendEmail('contact@codeservecommunity.in', 'Test', 'This is a test email');
   console.log('Email sent!');
 }
 
@@ -472,7 +472,7 @@ function sendAdminNotification(email, businessName, phone, demoRequirements, dem
   try {
     // Multiple admin emails
     const adminEmails = [
-      'codeserve.contact@gmail.com',
+      'contact@codeservecommunity.in',
       'shaikafridi557@gmail.com',
       'srinivasvenkatasai23@gmail.com'
     ];
@@ -901,7 +901,7 @@ function testSaveCustomer() {
 
 // Test email to specific address
 function testEmailToAddress() {
-  const testEmail = 'codeserve.contact@gmail.com'; // Change this to test different email
+  const testEmail = 'contact@codeservecommunity.in'; // Change this to test different email
   const testLink = 'https://demo.netlify.com';
   
   console.log('Sending test email to: ' + testEmail);
