@@ -1,5 +1,7 @@
-// Branded layout for the "new website enquiry" email sent to the CodeServe inbox.
-// Email-safe HTML: tables, inline styles, no images, no emojis. A plain-text version goes with it.
+// Branded emails for the contact form, sharing one CodeServe layout:
+//   buildEnquiryEmail  - "new website enquiry" sent to the CodeServe inbox
+//   buildThankYouEmail - thank-you sent to the person who filled in the form
+// Email-safe HTML: tables, inline styles, no images, no emojis. Each has a plain-text version.
 
 const BRAND = {
   dark: '#07080C',
@@ -11,7 +13,9 @@ const BRAND = {
   line: '#E6E8EF',
   page: '#F2F3F7',
   site: 'codeservecommunity.in',
+  email: 'contact@codeservecommunity.in',
   phone: '+91 81868 41086',
+  whatsapp: 'https://wa.me/918186841086',
   address: 'KPHB Phase 9, Kukatpally, Hyderabad 500085',
 };
 const FONT = "'Montserrat','Segoe UI',Arial,Helvetica,sans-serif";
@@ -33,6 +37,21 @@ function whatsappLink(phone) {
   return d.length >= 11 && d.length <= 15 ? `https://wa.me/${d}` : '';
 }
 
+// The thank-you goes to an address typed into a public form, so it must not carry text a stranger
+// could use to advertise: the visitor's first name is used only when it looks like a plain name.
+function safeFirstName(name) {
+  const words = String(name || '').trim().split(/\s+/);
+  const TITLES = /^(dr|mr|mrs|ms|miss|prof|sri|shri|smt|er|adv)\.?$/i;
+  const first = (words.length > 1 && TITLES.test(words[0]) ? words.slice(0, 2).join(' ') : words[0]) || '';
+  if (first.includes(' ')) {
+    const [t, n] = first.split(' ');
+    return /^\p{L}[\p{L}\p{M}'-]{0,29}$/u.test(n) ? `${t.replace(/\.?$/, '.')} ${n}` : '';
+  }
+  // Letters (any script, with their accent / vowel marks), apostrophe and hyphen; at most one trailing dot
+  // ("Dr."). A dot inside, as in "buy-now.com", makes it look like a web address, so it is not used.
+  return /^\p{L}[\p{L}\p{M}'-]{0,29}\.?$/u.test(first) ? first : '';
+}
+
 function detailRow(label, valueHtml) {
   return `
           <tr>
@@ -51,30 +70,28 @@ function button(href, label, primary) {
               </td>`;
 }
 
-function buildEnquiryEmail({ name, email, phone, service, message, date = new Date() }) {
-  const firstName = String(name).trim().split(/\s+/)[0] || name;
-  const when = receivedAt(date);
-  const wa = whatsappLink(phone);
-  const replyHref = `mailto:${email}?subject=${encodeURIComponent('Re: Your enquiry to CodeServe')}`;
+const buttons = list => `
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>${list.join('')}
+                </tr>
+              </table>`;
 
-  const rows = [
-    detailRow('Name', esc(name)),
-    detailRow('Email', `<a href="mailto:${esc(email)}" style="color:${BRAND.blue};text-decoration:none;">${esc(email)}</a>`),
-    phone ? detailRow('Phone', `<a href="tel:${esc(phone.replace(/[^\d+]/g, ''))}" style="color:${BRAND.blue};text-decoration:none;">${esc(phone)}</a>`) : '',
-    service ? detailRow('Service', `<span style="display:inline-block;padding:4px 12px;border-radius:999px;background:#EEF4FF;color:${BRAND.blue};font-size:13px;font-weight:700;">${esc(service)}</span>`) : '',
-    detailRow('Received', esc(when)),
-  ].join('');
+const para = html => `<p style="margin:0 0 14px;font-family:${FONT};font-size:15px;line-height:1.65;color:${BRAND.text};">${html}</p>`;
 
-  const html = `<!doctype html>
+const tag = text => `<span style="display:inline-block;padding:4px 12px;border-radius:999px;background:#EEF4FF;color:${BRAND.blue};font-size:13px;font-weight:700;">${esc(text)}</span>`;
+
+// Shared shell: dark header with wordmark and label, brand stripe, body sections, dark footer.
+function layout({ title, preheader, label, heading, intro, sections }) {
+  return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>New enquiry from ${esc(name)}</title>
+<title>${esc(title)}</title>
 </head>
 <body style="margin:0;padding:0;background:${BRAND.page};">
-  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(name)}${service ? ' about ' + esc(service) : ''}: ${esc(message.slice(0, 120))}</div>
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(preheader)}</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${BRAND.page};">
     <tr>
       <td align="center" style="padding:32px 16px;">
@@ -85,7 +102,7 @@ function buildEnquiryEmail({ name, email, phone, service, message, date = new Da
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td style="font-family:${FONT};font-size:24px;font-weight:800;letter-spacing:-.5px;color:#F5F6FA;">Code<span style="color:${BRAND.blue};">Serve</span></td>
-                  <td align="right" style="font-family:${FONT};font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:${BRAND.lime};">New website enquiry</td>
+                  <td align="right" style="font-family:${FONT};font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:${BRAND.lime};">${esc(label)}</td>
                 </tr>
               </table>
             </td>
@@ -104,39 +121,20 @@ function buildEnquiryEmail({ name, email, phone, service, message, date = new Da
 
           <tr>
             <td style="padding:32px 32px 8px;">
-              <h1 style="margin:0 0 6px;font-family:${FONT};font-size:22px;line-height:1.3;font-weight:800;color:${BRAND.dark};">New enquiry from ${esc(name)}</h1>
-              <p style="margin:0;font-family:${FONT};font-size:14px;color:${BRAND.muted};">Sent through the contact form on ${BRAND.site}</p>
+              <h1 style="margin:0 0 6px;font-family:${FONT};font-size:22px;line-height:1.3;font-weight:800;color:${BRAND.dark};">${heading}</h1>
+              <p style="margin:0;font-family:${FONT};font-size:14px;color:${BRAND.muted};">${intro}</p>
             </td>
           </tr>
-
+${sections.map(s => `
           <tr>
-            <td style="padding:16px 32px 8px;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${rows}
-              </table>
+            <td style="padding:${s.pad || '18px 32px 8px'};">${s.html}
             </td>
-          </tr>
-
-          <tr>
-            <td style="padding:20px 32px 8px;">
-              <p style="margin:0 0 10px;font-family:${FONT};font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:${BRAND.muted};">Message</p>
-              <div style="background:#F7F8FA;border-left:4px solid ${BRAND.blue};border-radius:6px;padding:16px 18px;font-family:${FONT};font-size:15px;line-height:1.6;color:${BRAND.text};">${esc(message).replace(/\r?\n/g, '<br>')}</div>
-            </td>
-          </tr>
-
-          <tr>
-            <td style="padding:24px 32px 22px;">
-              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
-                <tr>${button(replyHref, `Reply to ${esc(firstName)}`, true)}${wa ? button(wa, 'Open WhatsApp chat', false) : ''}
-                </tr>
-              </table>
-              <p style="margin:6px 0 0;font-family:${FONT};font-size:13px;color:${BRAND.muted};">You can also just press Reply. It goes straight to ${esc(email)}.</p>
-            </td>
-          </tr>
+          </tr>`).join('')}
 
           <tr>
             <td style="background:${BRAND.dark};padding:22px 32px;">
               <p style="margin:0 0 4px;font-family:${FONT};font-size:14px;font-weight:800;color:#F5F6FA;">Code<span style="color:${BRAND.blue};">Serve</span> <span style="font-weight:600;font-size:12px;color:${BRAND.lime};">&nbsp;Websites &middot; Apps &middot; AI Agents</span></p>
-              <p style="margin:0;font-family:${FONT};font-size:12px;line-height:1.6;color:#9AA1B2;">${BRAND.address}<br><a href="https://${BRAND.site}" style="color:#9AA1B2;text-decoration:underline;">${BRAND.site}</a> &middot; ${BRAND.phone}</p>
+              <p style="margin:0;font-family:${FONT};font-size:12px;line-height:1.6;color:#9AA1B2;">${BRAND.address}<br><a href="https://${BRAND.site}" style="color:#9AA1B2;text-decoration:underline;">${BRAND.site}</a> &middot; ${BRAND.phone} &middot; <a href="mailto:${BRAND.email}" style="color:#9AA1B2;text-decoration:underline;">${BRAND.email}</a></p>
             </td>
           </tr>
 
@@ -146,6 +144,46 @@ function buildEnquiryEmail({ name, email, phone, service, message, date = new Da
   </table>
 </body>
 </html>`;
+}
+
+const textFooter = [
+  '--',
+  'CodeServe | Websites, Apps, AI Agents',
+  BRAND.address,
+  `${BRAND.site} | ${BRAND.phone} | ${BRAND.email}`,
+];
+
+function buildEnquiryEmail({ name, email, phone, service, message, date = new Date() }) {
+  const firstName = String(name).trim().split(/\s+/)[0] || name;
+  const when = receivedAt(date);
+  const wa = whatsappLink(phone);
+  const replyHref = `mailto:${email}?subject=${encodeURIComponent('Re: Your enquiry to CodeServe')}`;
+
+  const rows = [
+    detailRow('Name', esc(name)),
+    detailRow('Email', `<a href="mailto:${esc(email)}" style="color:${BRAND.blue};text-decoration:none;">${esc(email)}</a>`),
+    phone ? detailRow('Phone', `<a href="tel:${esc(phone.replace(/[^\d+]/g, ''))}" style="color:${BRAND.blue};text-decoration:none;">${esc(phone)}</a>`) : '',
+    service ? detailRow('Service', tag(service)) : '',
+    detailRow('Received', esc(when)),
+  ].join('');
+
+  const html = layout({
+    title: `New enquiry from ${name}`,
+    preheader: `${name}${service ? ' about ' + service : ''}: ${message.slice(0, 120)}`,
+    label: 'New website enquiry',
+    heading: `New enquiry from ${esc(name)}`,
+    intro: `Sent through the contact form on ${BRAND.site}`,
+    sections: [
+      { pad: '16px 32px 8px', html: `
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${rows}
+              </table>` },
+      { pad: '20px 32px 8px', html: `
+              <p style="margin:0 0 10px;font-family:${FONT};font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:${BRAND.muted};">Message</p>
+              <div style="background:#F7F8FA;border-left:4px solid ${BRAND.blue};border-radius:6px;padding:16px 18px;font-family:${FONT};font-size:15px;line-height:1.6;color:${BRAND.text};">${esc(message).replace(/\r?\n/g, '<br>')}</div>` },
+      { pad: '24px 32px 22px', html: `${buttons([button(replyHref, `Reply to ${esc(firstName)}`, true), wa ? button(wa, 'Open WhatsApp chat', false) : ''])}
+              <p style="margin:6px 0 0;font-family:${FONT};font-size:13px;color:${BRAND.muted};">You can also just press Reply. It goes straight to ${esc(email)}.</p>` },
+    ],
+  });
 
   const text = [
     'CODESERVE | NEW WEBSITE ENQUIRY',
@@ -164,14 +202,77 @@ function buildEnquiryEmail({ name, email, phone, service, message, date = new Da
     `Reply to this email to answer ${firstName} directly.`,
     wa ? `WhatsApp: ${wa}` : null,
     '',
-    '--',
-    'CodeServe | Websites, Apps, AI Agents',
-    `${BRAND.address}`,
-    `${BRAND.site} | ${BRAND.phone}`,
+    ...textFooter,
   ].filter(l => l !== null).join('\n');
 
-  const subject = `New enquiry: ${name}${service ? ` | ${service}` : ''}`;
-  return { subject, html, text };
+  return { subject: `New enquiry: ${name}${service ? ` | ${service}` : ''}`, html, text };
 }
 
-module.exports = { buildEnquiryEmail, esc, whatsappLink };
+// Sent to the visitor. Holds only fixed CodeServe text, a plain first name and the service they
+// picked from the form's own list, so the form cannot be used to send someone else's message.
+function buildThankYouEmail({ name, service, allowedServices = [] }) {
+  const first = safeFirstName(name);
+  const svc = allowedServices.includes(service) ? service : '';
+  const hello = first ? `Hi ${esc(first)},` : 'Hello,';
+
+  const steps = [
+    ['1', 'We review your enquiry', 'Our team reads your message and looks at what you need.'],
+    ['2', 'We get in touch', 'We reply by email, or call / WhatsApp you if you shared a phone number.'],
+    ['3', 'Free consultation', 'We talk through your goals and share a clear plan, timeline and quote.'],
+  ].map(([n, title, body]) => `
+                <tr>
+                  <td style="width:44px;padding:10px 0;vertical-align:top;">
+                    <div style="width:30px;height:30px;line-height:30px;border-radius:999px;background:${BRAND.dark};color:${BRAND.lime};text-align:center;font-family:${FONT};font-size:13px;font-weight:800;">${n}</div>
+                  </td>
+                  <td style="padding:10px 0;vertical-align:top;font-family:${FONT};">
+                    <div style="font-size:15px;font-weight:700;color:${BRAND.dark};">${title}</div>
+                    <div style="font-size:14px;line-height:1.55;color:${BRAND.muted};">${body}</div>
+                  </td>
+                </tr>`).join('');
+
+  const html = layout({
+    title: 'Thank you for contacting CodeServe',
+    preheader: 'We have received your enquiry and will get back to you soon.',
+    label: 'Enquiry received',
+    heading: 'Thank you for contacting CodeServe',
+    intro: 'We have received your enquiry.',
+    sections: [
+      { pad: '22px 32px 4px', html: `
+              ${para(hello)}
+              ${para(`Thanks for reaching out${svc ? ` about ${tag(svc)}` : ''}. Your message is with our team, and we will get back to you soon.`)}` },
+      { pad: '8px 32px 8px', html: `
+              <p style="margin:0 0 4px;font-family:${FONT};font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:${BRAND.muted};">What happens next</p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${steps}
+              </table>` },
+      { pad: '18px 32px 8px', html: `
+              <div style="background:#F7F8FA;border-left:4px solid ${BRAND.lime};border-radius:6px;padding:16px 18px;font-family:${FONT};font-size:14px;line-height:1.6;color:${BRAND.text};">Need a quicker answer? Message us on WhatsApp at <strong>${BRAND.phone}</strong>, or simply reply to this email.</div>` },
+      { pad: '22px 32px 22px', html: `${buttons([button(BRAND.whatsapp, 'Chat on WhatsApp', true), button(`https://${BRAND.site}/portfolio.html`, 'See our work', false)])}
+              ${para(`Warm regards,<br><strong>CodeServe Team</strong>`)}` },
+    ],
+  });
+
+  const text = [
+    'CODESERVE | ENQUIRY RECEIVED',
+    '',
+    first ? `Hi ${first},` : 'Hello,',
+    '',
+    `Thanks for reaching out${svc ? ` about ${svc}` : ''}. Your message is with our team, and we will get back to you soon.`,
+    '',
+    'What happens next:',
+    '1. We review your enquiry - our team reads your message and looks at what you need.',
+    '2. We get in touch - by email, or call / WhatsApp if you shared a phone number.',
+    '3. Free consultation - we talk through your goals and share a clear plan, timeline and quote.',
+    '',
+    `Need a quicker answer? WhatsApp us at ${BRAND.phone} (${BRAND.whatsapp}) or reply to this email.`,
+    `See our work: https://${BRAND.site}/portfolio.html`,
+    '',
+    'Warm regards,',
+    'CodeServe Team',
+    '',
+    ...textFooter,
+  ].join('\n');
+
+  return { subject: 'Thank you for contacting CodeServe', html, text };
+}
+
+module.exports = { buildEnquiryEmail, buildThankYouEmail, esc, whatsappLink, safeFirstName, BRAND };

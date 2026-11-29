@@ -9,7 +9,13 @@
 //   ZOHO_SMTP_HOST  default smtp.zoho.in (India data centre)
 
 const nodemailer = require('nodemailer');
-const { buildEnquiryEmail } = require('../lib/enquiry-email');
+const { buildEnquiryEmail, buildThankYouEmail } = require('../lib/enquiry-email');
+
+// The "What do you need?" options in contact.html. Only these are repeated back in the thank-you email.
+const SERVICES = [
+  'Website development', 'E-commerce website', 'Custom software / web app', 'Mobile app', 'AI chatbot',
+  'AI automation', 'WhatsApp automation', 'SEO / digital marketing', 'Billing software', 'Website maintenance / fixes',
+];
 
 const ALLOWED_ORIGINS = ['https://codeservecommunity.in', 'https://www.codeservecommunity.in'];
 const EMAIL_RX = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i;
@@ -75,9 +81,25 @@ exports.handler = async (event) => {
       text: mail.text,
       html: mail.html,
     });
-    return reply(200, { ok: true });
   } catch (err) {
     console.error('Enquiry form: sending failed:', err && err.message);
     return reply(502, { ok: false, error: 'Could not send' });
   }
+
+  // Thank-you to the visitor. The enquiry is already safe in the inbox, so a failure here is only logged.
+  try {
+    const thanks = buildThankYouEmail({ name, service, allowedServices: SERVICES });
+    await transporter.sendMail({
+      from: `"CodeServe" <${user}>`,
+      to: email,
+      replyTo: user,
+      subject: thanks.subject,
+      text: thanks.text,
+      html: thanks.html,
+      headers: { 'Auto-Submitted': 'auto-replied' },
+    });
+  } catch (err) {
+    console.error('Enquiry form: thank-you email failed:', err && err.message);
+  }
+  return reply(200, { ok: true });
 };
