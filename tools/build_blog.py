@@ -145,8 +145,16 @@ for slug, c in CATS.items():
     s = re.sub(r'(<p class="mt-20 max-w750 m-auto hero-subtitle" data-dsn-animate="up">).*?(</p>)',
                lambda m: m.group(1) + e(desc) + f' Related service: <a href="{c["service"]}">{e(c["name"])} at CodeServe</a>.' + m.group(2), s, count=1, flags=re.S)
     s = set_grid(s, posts, active=slug)
+    # intro text (from content/blog-posts.json "intro") and the date of the newest article change
+    last_mod = max(p['date_modified'] for p in posts)
+    intro = ''.join(f'\n                    <p>{e(par)}</p>' for par in c.get('intro', []))
+    s = put_block(s, 'catintro', f'''
+                <div class="cs-cat-intro max-w750" data-dsn-animate="up">{intro}
+                    <p class="cs-updated" style="font-size:13px;opacity:.65;">Last updated: <time datetime="{last_mod}">{human(last_mod)}</time></p>
+                </div>
+''', before='<!--cs:tools-->')
     schema = [
-        {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": url,
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": url, "dateModified": last_mod,
          "isPartOf": {"@type": "Blog", "name": "CodeServe Blog", "url": f"{BASE}/blog/"},
          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": p['canonical'], "name": p['h1']} for i, p in enumerate(posts)]}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

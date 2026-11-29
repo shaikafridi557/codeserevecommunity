@@ -10,19 +10,34 @@
       "slug": "ai-chatbots",
       "name": "AI Chatbots",
       "description": "How AI chatbots work, what they cost and how small businesses use them on websites and WhatsApp.",
-      "service": "../ai-chatbot-development.html"
+      "service": "../ai-chatbot-development.html",
+      "intro": [
+        "AI chatbots answer customer questions on your website or WhatsApp at any hour, using your own products, prices and policies. For a small business that means fewer repeated questions for your team, faster replies for customers and more enquiries captured outside office hours.",
+        "The guides in this section explain how these chatbots actually work, including how they learn from your business documents (often called RAG), what development really costs in India and which practical jobs they handle well, from answering FAQs to collecting leads and handing a conversation to a person when needed.",
+        "Read them before you buy or build a chatbot, so you know what to ask for, what to avoid and what results are realistic."
+      ]
     },
     {
       "slug": "ai-agents",
       "name": "AI Agents",
       "description": "Practical guides to AI agents that take actions across business tools.",
-      "service": "../ai-automation-services.html"
+      "service": "../ai-automation-services.html",
+      "intro": [
+        "AI agents go a step beyond chatbots. Instead of only answering questions, they plan and take actions across the tools you already use: updating a CRM, booking appointments, sending follow-ups or preparing reports.",
+        "These guides explain the difference between generative AI and agentic AI in plain language, show where agents are genuinely useful for a business today, and cover how AI projects can be scoped and priced, including when a fixed price works and when it does not.",
+        "They are written for business owners and managers who want to use AI sensibly, without overspending on experiments."
+      ]
     },
     {
       "slug": "business-automation",
       "name": "Business Automation",
       "description": "Automating leads, follow-ups, reports and everyday business workflows with AI and tools like n8n, Make and Zapier.",
-      "service": "../ai-automation-services.html"
+      "service": "../ai-automation-services.html",
+      "intro": [
+        "Business automation removes the repetitive work that slows a team down: copying enquiries into spreadsheets, sending the same follow-up emails, chasing payments or building weekly reports by hand.",
+        "The articles here show how small businesses in India automate lead capture, instant replies, follow-ups and reporting, how tools such as n8n, Zapier and Make compare on features and cost, and which everyday automations give the quickest return.",
+        "Each guide focuses on practical setups you can start with, from simple form-to-WhatsApp alerts to AI-assisted workflows that connect your website, CRM and Google Sheets."
+      ]
     },
     {
       "slug": "whatsapp-automation",
@@ -40,7 +55,12 @@
       "slug": "custom-software",
       "name": "Custom Software",
       "description": "Planning, costing and building custom software and mobile apps for your business.",
-      "service": "../custom-software-development.html"
+      "service": "../custom-software-development.html",
+      "intro": [
+        "Custom software is built around the way your business works, instead of forcing your team to fit a ready-made product. That can mean a web application, a customer portal, an internal dashboard or a mobile app.",
+        "These guides help you plan such a project with realistic expectations: what mobile apps cost in India in 2026, how startups in Hyderabad can scope a minimum viable product (MVP), which technology choices matter and how to choose the right development partner.",
+        "Use them to prepare a clear brief, compare quotes and avoid the most common reasons software projects go over time and budget."
+      ]
     },
     {
       "slug": "billing-software",
@@ -58,7 +78,12 @@
       "slug": "business-technology",
       "name": "Business Technology",
       "description": "Hiring developers, outsourcing, agencies and making smart technology decisions.",
-      "service": "../hire-developers.html"
+      "service": "../hire-developers.html",
+      "intro": [
+        "Many technology decisions are really people decisions: whether to hire in-house, work with a freelancer, appoint an agency or build an offshore team in India.",
+        "The guides in this section compare those options honestly, covering costs, risks, communication and quality control. They explain how outsourcing web development to India works, how to build and manage an offshore development team, and how agencies use white-label development to take on more projects without hiring.",
+        "They are useful for founders, agencies and international businesses deciding how to get reliable development work done."
+      ]
     }
   ],
   "posts": [
@@ -68,7 +93,7 @@
       "canonical": "https://codeservecommunity.in/blog/website-security-checklist-small-business.html",
       "content_file": "blog/website-security-checklist-small-business.html",
       "seo_title": "Website Security Checklist for Small Businesses (2026)",
-      "meta_description": "A practical website security checklist for small businesses in India: HTTPS, updates, passwords and 2FA, backups, spam and malware protection, and what to do if you're hacked.",
+      "meta_description": "A website security checklist for small businesses in India: HTTPS, updates, passwords and 2FA, backups, malware protection and what to do if hacked.",
       "h1": "Website Security Checklist for Small Businesses (2026)",
       "primary_keyword": "website security checklist",
       "secondary_keywords": [
@@ -101,7 +126,7 @@
       "canonical": "https://codeservecommunity.in/blog/generative-ai-vs-agentic-ai.html",
       "content_file": "blog/generative-ai-vs-agentic-ai.html",
       "seo_title": "Generative AI vs Agentic AI: Key Differences Explained",
-      "meta_description": "Generative AI creates content; agentic AI plans and takes actions across your tools. Learn the difference, real business examples, risks and how to choose in 2026.",
+      "meta_description": "Generative AI creates content; agentic AI plans and acts across your tools. The difference, real business examples, risks and how to choose in 2026.",
       "h1": "Generative AI vs Agentic AI: What's the Difference and Which Does Your Business Need?",
       "primary_keyword": "generative AI vs agentic AI",
       "secondary_keywords": [
@@ -201,7 +226,7 @@
       "canonical": "https://codeservecommunity.in/blog/rank-small-business-website-google.html",
       "content_file": "blog/rank-small-business-website-google.html",
       "seo_title": "How to Rank a Small Business Website on Google (Guide)",
-      "meta_description": "Step-by-step SEO for small business websites: keyword research, page structure, on-page SEO, technical fixes, content, Google Business Profile, links and tracking progress.",
+      "meta_description": "Step-by-step SEO for small business websites: keywords, page structure, on-page and technical fixes, content, Google Business Profile, links and tracking.",
       "h1": "How to Rank a Small Business Website on Google: A Step-by-Step Guide",
       "primary_keyword": "how to rank a small business website on Google",
       "secondary_keywords": [
@@ -268,7 +293,7 @@
       "canonical": "https://codeservecommunity.in/blog/how-ai-chatbots-help-small-businesses.html",
       "content_file": "blog/how-ai-chatbots-help-small-businesses.html",
       "seo_title": "How AI Chatbots Help Small Businesses: Practical Uses",
-      "meta_description": "How AI chatbots help small businesses answer customers 24/7, capture leads and reduce repetitive work — with practical examples, limitations and how to get started.",
+      "meta_description": "How AI chatbots help small businesses answer customers 24/7, capture leads and cut repetitive work, with practical examples, limits and how to start.",
       "h1": "How AI Chatbots Help Small Businesses (With Practical Examples)",
       "primary_keyword": "AI chatbot for small business",
       "secondary_keywords": [
@@ -299,7 +324,7 @@
       "canonical": "https://codeservecommunity.in/blog/google-ads-vs-seo-small-business.html",
       "content_file": "blog/google-ads-vs-seo-small-business.html",
       "seo_title": "Google Ads vs SEO for Small Businesses: Which Is Better?",
-      "meta_description": "Google Ads vs SEO for small businesses in India: speed, cost, lead quality and long-term value compared, with guidance on when to use each and how to combine them.",
+      "meta_description": "Google Ads vs SEO for small businesses in India: speed, cost, lead quality and long-term value compared, plus when to use each and how to combine them.",
       "h1": "Google Ads vs SEO for Small Businesses: Which Should You Invest In?",
       "primary_keyword": "Google Ads vs SEO",
       "secondary_keywords": [
@@ -364,7 +389,7 @@
       "canonical": "https://codeservecommunity.in/blog/business-website-must-have-features.html",
       "content_file": "blog/business-website-must-have-features.html",
       "seo_title": "10 Must-Have Business Website Features (2026 Checklist)",
-      "meta_description": "The 10 features every business website needs in 2026: mobile design, speed, clear service pages, WhatsApp and enquiry forms, trust signals, SEO basics, analytics and security.",
+      "meta_description": "The 10 features every business website needs in 2026: mobile design, speed, clear service pages, WhatsApp and forms, trust signals, SEO and security.",
       "h1": "10 Must-Have Features for a Business Website in 2026",
       "primary_keyword": "business website features",
       "secondary_keywords": [
@@ -395,7 +420,7 @@
       "canonical": "https://codeservecommunity.in/blog/automate-lead-generation-small-business.html",
       "content_file": "blog/automate-lead-generation-small-business.html",
       "seo_title": "How to Automate Lead Generation for a Small Business",
-      "meta_description": "A practical guide to automating lead capture, instant replies, follow-ups and reporting with forms, WhatsApp, Google Sheets, CRMs and tools like n8n, Make and Zapier.",
+      "meta_description": "A practical guide to automating lead capture, instant replies, follow-ups and reports with forms, WhatsApp, Google Sheets, CRMs, n8n, Make and Zapier.",
       "h1": "How to Automate Lead Generation and Follow-Up for a Small Business",
       "primary_keyword": "automate lead generation",
       "secondary_keywords": [
@@ -426,7 +451,7 @@
       "url": "/blog/ai-chatbot-development-cost-india.html",
       "canonical": "https://codeservecommunity.in/blog/ai-chatbot-development-cost-india.html",
       "content_file": "blog/ai-chatbot-development-cost-india.html",
-      "seo_title": "Chatbot Development Cost in India (2026): How Much Does a Chatbot Cost?",
+      "seo_title": "Chatbot Development Cost in India (2026) | CodeServe",
       "meta_description": "What an AI chatbot costs in India in 2026: one-time development, AI model usage, WhatsApp messaging and maintenance — what affects the price and how to budget.",
       "h1": "AI Chatbot Development Cost in India (2026): What You Actually Pay For",
       "primary_keyword": "AI chatbot development cost India",
@@ -457,7 +482,7 @@
       "url": "/blog/wordpress-vs-custom-website.html",
       "canonical": "https://codeservecommunity.in/blog/wordpress-vs-custom-website.html",
       "content_file": "blog/wordpress-vs-custom-website.html",
-      "seo_title": "WordPress vs Custom Website: Which Is Right for You? | CodeServe",
+      "seo_title": "WordPress vs Custom Website: Which Is Right for You?",
       "meta_description": "WordPress or a custom-coded website? Compare cost, speed, security, SEO and flexibility to choose the right option for your business website in 2026.",
       "h1": "WordPress vs Custom Website: Which Is Right for Your Business?",
       "primary_keyword": "WordPress vs custom website",
@@ -519,7 +544,7 @@
       "url": "/blog/white-label-web-development-guide.html",
       "canonical": "https://codeservecommunity.in/blog/white-label-web-development-guide.html",
       "content_file": "blog/white-label-web-development-guide.html",
-      "seo_title": "White Label Web Development Services: How Agencies Grow Without Hiring",
+      "seo_title": "White Label Web Development: Grow Without Hiring",
       "meta_description": "A practical guide for marketing and design agencies on white label web development: how it works, pricing models, risks, and how to pick the right partner.",
       "h1": "White Label Web Development: How Agencies Grow Without Hiring",
       "primary_keyword": "white label web development",
@@ -582,8 +607,8 @@
       "url": "/blog/whatsapp-business-api-guide.html",
       "canonical": "https://codeservecommunity.in/blog/whatsapp-business-api-guide.html",
       "content_file": "blog/whatsapp-business-api-guide.html",
-      "seo_title": "WhatsApp Business API for Business in India: Complete 2026 Guide",
-      "meta_description": "The official WhatsApp Business API explained for Indian businesses: how to get it, 2026 per-message pricing, features, use cases, rules and step-by-step setup for small businesses.",
+      "seo_title": "WhatsApp Business API in India: Complete 2026 Guide",
+      "meta_description": "The official WhatsApp Business API for Indian businesses: how to get it, 2026 per-message pricing, features, use cases, rules and step-by-step setup.",
       "h1": "WhatsApp Business API: The Complete Guide for Businesses in India (2026)",
       "primary_keyword": "WhatsApp Business API",
       "secondary_keywords": [
@@ -678,7 +703,7 @@
       "url": "/blog/website-cost-hyderabad-2026.html",
       "canonical": "https://codeservecommunity.in/blog/website-cost-hyderabad-2026.html",
       "content_file": "blog/website-cost-hyderabad-2026.html",
-      "seo_title": "Website Cost in Hyderabad 2026: Complete Price Guide | CodeServe",
+      "seo_title": "Website Cost in Hyderabad 2026: Price Guide | CodeServe",
       "meta_description": "How much does a website cost in Hyderabad in 2026? Real price ranges for business sites, e-commerce stores and web apps, plus yearly costs most people forget.",
       "h1": "How Much Does a Website Cost in Hyderabad in 2026? (Complete Price Guide)",
       "primary_keyword": "website cost in Hyderabad",
@@ -778,7 +803,7 @@
       "url": "/blog/mobile-app-cost-india-2026.html",
       "canonical": "https://codeservecommunity.in/blog/mobile-app-cost-india-2026.html",
       "content_file": "blog/mobile-app-cost-india-2026.html",
-      "seo_title": "How Much Does a Mobile App Cost in India in 2026? | CodeServe",
+      "seo_title": "Mobile App Development Cost in India (2026) | CodeServe",
       "meta_description": "Mobile app development cost in India for 2026: typical price ranges by app type, what drives cost, Flutter vs native, store fees and running costs explained.",
       "h1": "How Much Does a Mobile App Cost in India in 2026?",
       "primary_keyword": "mobile app cost India",
@@ -810,7 +835,7 @@
       "url": "/blog/local-seo-checklist-hyderabad.html",
       "canonical": "https://codeservecommunity.in/blog/local-seo-checklist-hyderabad.html",
       "content_file": "blog/local-seo-checklist-hyderabad.html",
-      "seo_title": "Local SEO Checklist for Hyderabad Businesses (2026) | CodeServe",
+      "seo_title": "Local SEO Checklist for Hyderabad Businesses (2026)",
       "meta_description": "A step-by-step local SEO checklist for Hyderabad businesses: Google Business Profile, NAP, citations, reviews, area pages, local keywords, schema and tracking.",
       "h1": "Local SEO Checklist for Hyderabad Businesses (2026)",
       "primary_keyword": "local SEO checklist Hyderabad",
@@ -876,7 +901,7 @@
       "url": "/blog/gst-billing-software-guide.html",
       "canonical": "https://codeservecommunity.in/blog/gst-billing-software-guide.html",
       "content_file": "blog/gst-billing-software-guide.html",
-      "seo_title": "GST Billing Software: Ready-Made vs Custom — Which to Choose?",
+      "seo_title": "GST Billing Software: Ready-Made vs Custom | CodeServe",
       "meta_description": "Ready-made GST billing apps or custom billing software? Compare features, costs and trade-offs to choose the right billing system for your Indian business.",
       "h1": "GST Billing Software: Ready-Made vs Custom — What Should You Choose?",
       "primary_keyword": "GST billing software",
@@ -970,7 +995,7 @@
       "url": "/blog/digital-marketing-budget-small-business.html",
       "canonical": "https://codeservecommunity.in/blog/digital-marketing-budget-small-business.html",
       "content_file": "blog/digital-marketing-budget-small-business.html",
-      "seo_title": "Digital Marketing Budget: Spending Your First ₹20,000 | CodeServe",
+      "seo_title": "Digital Marketing Budget: Spending Your First ₹20,000",
       "meta_description": "Where should a small business spend its first ₹20,000 on digital marketing? Free foundations, Google vs Meta ads, example budget splits and how to measure.",
       "h1": "Digital Marketing for Small Businesses: Where to Spend Your First ₹20,000",
       "primary_keyword": "digital marketing budget small business",
@@ -1068,8 +1093,8 @@
       "url": "/blog/build-offshore-team-india.html",
       "canonical": "https://codeservecommunity.in/blog/build-offshore-team-india.html",
       "content_file": "blog/build-offshore-team-india.html",
-      "seo_title": "How to Build an Offshore Team in India: Models, Costs and Steps",
-      "meta_description": "How to build an offshore development team in India in 2026: dedicated team vs offshore development centre vs EOR, real costs, hiring steps, legal basics and mistakes to avoid.",
+      "seo_title": "How to Build an Offshore Team in India: Costs & Steps",
+      "meta_description": "How to build an offshore development team in India in 2026: dedicated team vs ODC vs EOR, real costs, hiring steps, legal basics and mistakes to avoid.",
       "h1": "How to Build an Offshore Development Team in India (2026 Guide)",
       "primary_keyword": "build an offshore team in India",
       "secondary_keywords": [
@@ -1098,8 +1123,8 @@
       "url": "/blog/custom-software-development-startups-hyderabad.html",
       "canonical": "https://codeservecommunity.in/blog/custom-software-development-startups-hyderabad.html",
       "content_file": "blog/custom-software-development-startups-hyderabad.html",
-      "seo_title": "Custom Software Development for Startups in Hyderabad: MVP Guide",
-      "meta_description": "Custom software development for startups in Hyderabad: how to scope an MVP, realistic costs in rupees, timelines, tech choices and how to choose a development partner.",
+      "seo_title": "Custom Software for Hyderabad Startups: MVP Guide",
+      "meta_description": "Custom software for Hyderabad startups: how to scope an MVP, realistic costs in rupees, timelines, tech choices and how to pick a development partner.",
       "h1": "Custom Software Development for Startups in Hyderabad: Build Your MVP the Right Way",
       "primary_keyword": "custom software development for startups Hyderabad",
       "secondary_keywords": [
@@ -1128,8 +1153,8 @@
       "url": "/blog/ai-seo-tools-chatgpt-ai-overviews.html",
       "canonical": "https://codeservecommunity.in/blog/ai-seo-tools-chatgpt-ai-overviews.html",
       "content_file": "blog/ai-seo-tools-chatgpt-ai-overviews.html",
-      "seo_title": "AI SEO Tools to Get Your Brand Mentioned in ChatGPT and AI Overviews",
-      "meta_description": "Which AI SEO tools actually help a brand get mentioned in ChatGPT, Google AI Overviews and AI Mode — not just rank on Google? Tracking tools, free options and what really moves AI visibility.",
+      "seo_title": "AI SEO Tools to Get Mentioned in ChatGPT & AI Overviews",
+      "meta_description": "Which AI SEO tools help a brand get mentioned in ChatGPT, Google AI Overviews and AI Mode? Tracking tools, free options and what moves AI visibility.",
       "h1": "AI SEO Tools That Help Your Brand Get Mentioned in ChatGPT and Google AI Overviews",
       "primary_keyword": "AI SEO tools",
       "secondary_keywords": [
@@ -1159,8 +1184,8 @@
       "url": "/blog/fixed-price-ai-development.html",
       "canonical": "https://codeservecommunity.in/blog/fixed-price-ai-development.html",
       "content_file": "blog/fixed-price-ai-development.html",
-      "seo_title": "Fixed-Price AI Development: What's Included and When It Works",
-      "meta_description": "How fixed-price AI development works: what can be quoted fixed, what can't, typical AI chatbot and agent prices in India, running costs, and how to avoid surprises.",
+      "seo_title": "Fixed-Price AI Development: What's Included | CodeServe",
+      "meta_description": "How fixed-price AI development works: what can be quoted fixed, typical AI chatbot and agent prices in India, running costs and how to avoid surprises.",
       "h1": "Fixed-Price AI Development: What You Get, What It Costs and When It Works",
       "primary_keyword": "fixed price AI development",
       "secondary_keywords": [
@@ -1189,8 +1214,8 @@
       "url": "/blog/whatsapp-business-api-pricing-india.html",
       "canonical": "https://codeservecommunity.in/blog/whatsapp-business-api-pricing-india.html",
       "content_file": "blog/whatsapp-business-api-pricing-india.html",
-      "seo_title": "WhatsApp Business API Pricing in India 2026: Per-Message Rates",
-      "meta_description": "WhatsApp Business API pricing in India for 2026: per-message rates for marketing, utility and authentication, the 1 October 2026 change, GST and real monthly cost examples.",
+      "seo_title": "WhatsApp Business API Pricing in India (2026 Rates)",
+      "meta_description": "WhatsApp Business API pricing in India for 2026: marketing, utility and authentication rates, the 1 October 2026 change, GST and monthly cost examples.",
       "h1": "WhatsApp Business API Pricing in India (2026): Rates, Changes and Real Costs",
       "primary_keyword": "WhatsApp Business API pricing India",
       "secondary_keywords": [
@@ -1220,7 +1245,7 @@
       "canonical": "https://codeservecommunity.in/blog/whatsapp-business-api-use-cases.html",
       "content_file": "blog/whatsapp-business-api-use-cases.html",
       "seo_title": "WhatsApp Business API Use Cases: 20 Examples by Industry",
-      "meta_description": "20 practical WhatsApp Business API use cases for Indian businesses — retail, restaurants, clinics, real estate, education and services — with sample messages and what to automate first.",
+      "meta_description": "20 WhatsApp Business API use cases for Indian businesses: retail, restaurants, clinics, real estate, education and services, with sample messages.",
       "h1": "WhatsApp Business API Use Cases: 20 Real Examples by Industry",
       "primary_keyword": "WhatsApp Business API use cases",
       "secondary_keywords": [
@@ -1249,7 +1274,7 @@
       "url": "/blog/whatsapp-business-app-vs-api.html",
       "canonical": "https://codeservecommunity.in/blog/whatsapp-business-app-vs-api.html",
       "content_file": "blog/whatsapp-business-app-vs-api.html",
-      "seo_title": "WhatsApp Business App vs API: Which One Does Your Business Need?",
+      "seo_title": "WhatsApp Business App vs API: Which Do You Need?",
       "meta_description": "WhatsApp Business app vs WhatsApp Business API compared: features, cost, team access, automation, the official Meta API vs unofficial tools, and when to switch.",
       "h1": "WhatsApp Business App vs WhatsApp Business API: Which Do You Need?",
       "primary_keyword": "WhatsApp Business app vs API",
@@ -1279,8 +1304,8 @@
       "url": "/blog/whatsapp-api-for-restaurants.html",
       "canonical": "https://codeservecommunity.in/blog/whatsapp-api-for-restaurants.html",
       "content_file": "blog/whatsapp-api-for-restaurants.html",
-      "seo_title": "WhatsApp Business API for Restaurants: Orders, Bookings and Offers",
-      "meta_description": "How restaurants and cloud kitchens use the WhatsApp Business API for direct orders, table bookings, order updates and offers — with costs, setup steps and commission savings.",
+      "seo_title": "WhatsApp API for Restaurants: Orders, Bookings, Offers",
+      "meta_description": "How restaurants and cloud kitchens use the WhatsApp Business API for direct orders, table bookings, order updates and offers, with costs and setup steps.",
       "h1": "WhatsApp Business API for Restaurants: Direct Orders, Bookings and Repeat Customers",
       "primary_keyword": "WhatsApp API for restaurants",
       "secondary_keywords": [
