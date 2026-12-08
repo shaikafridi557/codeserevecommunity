@@ -1,0 +1,60 @@
+/* Event promotions: home banner + slide-in card. Driven by assets/js/promo.js */
+.cs-promo{position:relative;padding:90px 0 70px;background:#07080c;overflow:hidden}
+.cs-promo-ticker{position:relative;overflow:hidden;white-space:nowrap;background:#ffd60a;color:#14110a;font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:12px 0;transform:rotate(-1.2deg);margin:0 -20px 56px;box-shadow:0 10px 30px #ffd60a33}
+.cs-promo-ticker div{display:inline-block;padding-left:0;animation:csTicker 28s linear infinite}
+.cs-promo-ticker span{margin:0 26px}
+@keyframes csTicker{to{transform:translateX(-50%)}}
+.cs-promo-card{position:relative;max-width:1180px;margin:0 auto;border-radius:34px;padding:56px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1b3fd6 0%,#5b3df5 45%,#9b3cf2 75%,#e0469b 100%);background-size:200% 200%;animation:csShift 12s ease-in-out infinite;box-shadow:0 40px 90px #4b3df540}
+@keyframes csShift{50%{background-position:100% 50%}}
+.cs-promo-card:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,#ffffff0a 0 18px,transparent 18px 46px);pointer-events:none}
+.cs-promo-card:after{content:'';position:absolute;top:-40%;left:-60%;width:40%;height:180%;background:linear-gradient(90deg,transparent,#ffffff26,transparent);transform:rotate(18deg);animation:csShine 6s ease-in-out infinite;pointer-events:none}
+@keyframes csShine{0%,60%{left:-60%}100%{left:130%}}
+.cs-promo-copy{position:relative;z-index:1}
+.cs-promo-flag{display:inline-flex;align-items:center;gap:10px;background:#ffd60a;color:#1a1300;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.cs-promo-flag i{width:8px;height:8px;border-radius:50%;background:#e11d48;animation:csBlink 1.2s ease-in-out infinite}
+@keyframes csBlink{50%{opacity:.2}}
+.cs-promo h2{color:#fff!important;font-size:clamp(32px,4.2vw,58px)!important;line-height:1.04!important;font-weight:800;letter-spacing:-.03em;margin:20px 0 14px!important;text-transform:none!important}
+.cs-promo h2 em{font-style:normal;color:#ffd60a}
+.cs-promo p{color:#e9e6ff!important;font-size:18px;max-width:560px;margin:0}
+.cs-promo-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.cs-promo-chips span{background:#ffffff1f;border:1px solid #ffffff38;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.cs-count{display:flex;gap:10px;margin:6px 0 28px}
+.cs-count div{min-width:74px;text-align:center;background:#0b0f2a66;border:1px solid #ffffff2e;border-radius:16px;padding:10px 8px;backdrop-filter:blur(6px)}
+.cs-count strong{display:block;font-size:30px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.cs-count small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.cs-promo-btns{display:flex;flex-wrap:wrap;gap:12px}
+.cs-promo-btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:15px 28px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.cs-promo-btn:hover{transform:translateY(-2px)}
+.cs-promo-btn.main{background:#ffd60a;color:#14110a!important;box-shadow:0 14px 34px #ffd60a55}
+.cs-promo-btn.alt{border:1.5px solid #ffffffa6;color:#fff!important}
+.cs-promo-art{position:relative;z-index:1;justify-self:center}
+.cs-promo-art img{display:block;width:min(340px,100%);height:auto;border-radius:22px;transform:rotate(4deg);box-shadow:0 30px 60px #0007;transition:transform .5s}
+.cs-promo-card:hover .cs-promo-art img{transform:rotate(1deg) scale(1.02)}
+.cs-promo-price{position:absolute;z-index:2;left:-26px;top:22px;width:104px;height:104px;border-radius:50%;background:#ffd60a;color:#1a1300;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;transform:rotate(-12deg);box-shadow:0 14px 30px #0005;animation:csPop 3s ease-in-out infinite}
+.cs-promo-price small{font-size:11px;letter-spacing:.1em}
+.cs-promo-price b{font-size:28px;line-height:1}
+@keyframes csPop{50%{transform:rotate(-12deg) scale(1.07)}}
+@media (max-width:900px){
+  .cs-promo{padding:60px 16px 50px}
+  .cs-promo-card{grid-template-columns:1fr;padding:34px 24px;border-radius:26px}
+  .cs-promo-art{order:-1}
+  .cs-promo-art img{width:240px}
+  .cs-promo-price{left:-18px;width:86px;height:86px}
+  .cs-promo-price b{font-size:22px}
+  .cs-count div{min-width:0;flex:1}
+  .cs-count strong{font-size:22px}
+  .cs-promo-btn{flex:1;justify-content:center}
+}
+
+/* slide-in card */
+.cs-toast{position:fixed;left:20px;bottom:20px;z-index:9990;width:340px;max-width:calc(100vw - 110px);display:flex;gap:14px;align-items:center;padding:12px 14px 12px 12px;border-radius:20px;background:#ffffff;color:#141a2e;box-shadow:0 24px 60px #0006;transform:translateY(140%);opacity:0;transition:transform .6s cubic-bezier(.22,.61,.36,1),opacity .6s;font-family:inherit}
+.cs-toast.show{transform:none;opacity:1}
+.cs-toast img{width:64px;height:80px;object-fit:cover;border-radius:12px;flex:none}
+.cs-toast b{display:block;font-size:15px;line-height:1.25;color:#141a2e}
+.cs-toast small{display:block;font-size:12.5px;color:#5b6478;margin:2px 0 8px}
+.cs-toast a.go{display:inline-block;background:linear-gradient(90deg,#387cf9,#7c5cff);color:#fff!important;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;text-decoration:none}
+.cs-toast .x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;line-height:1;color:#8a93a8;cursor:pointer;padding:4px}
+.cs-toast .tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#e11d48;margin-bottom:2px}
+@media (max-width:600px){.cs-toast{left:10px;bottom:12px;width:auto;right:84px}}
+@media (prefers-reduced-motion: reduce){.cs-promo-ticker div,.cs-promo-card,.cs-promo-card:after,.cs-promo-price,.cs-promo-flag i{animation:none}}

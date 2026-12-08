@@ -551,7 +551,7 @@
     <!-- Stylesheets -->
     <link href="assets/css/plugins.css" rel="stylesheet" />
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/theme-content.css?v=3">
+    <link rel="stylesheet" href="assets/css/theme-content.css?v=4">
 
     <!-- Preload critical resources -->
     <link rel="preload" href="assets/css/style.css" as="style">
@@ -739,6 +739,7 @@
   }
 }
     </script><!--/cs:webpage-ld-->
+    <link rel="stylesheet" href="assets/css/promo.css?v=1">
 </head>
 
 <body class="v-dark dsn-ajax">
@@ -809,6 +810,12 @@
                     <li class="nav-item">
                         <a title="Pricing" href="pricing.html">
                             <span class="overflow">Pricing</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a title="Events" href="events.html">
+                            <span class="overflow">Events</span>
                         </a>
                     </li>
 
@@ -974,6 +981,34 @@
 
 
             <div id="page_wrapper" class="wrapper">
+                <!-- ========== Event promo (assets/css/promo.css + assets/js/promo.js; hides itself after the event) ========== -->
+                <section class="cs-promo" id="event-promo" aria-label="Upcoming workshop">
+                    <div class="cs-promo-ticker" aria-hidden="true"><div><span>🎉 Registrations open</span><span>27 Dec · Live online workshop</span><span>Build a real software project</span><span>Only ₹349</span><span>2 batches: 10–1 &amp; 2–5</span> <span>🎉 Registrations open</span><span>27 Dec · Live online workshop</span><span>Build a real software project</span><span>Only ₹349</span><span>2 batches: 10–1 &amp; 2–5</span></div></div>
+                    <div class="cs-promo-card">
+                        <div class="cs-promo-copy">
+                            <span class="cs-promo-flag"><i></i>Live workshop · 27 Dec</span>
+                            <h2>Build a real software project <em>in 3 hours.</em></h2>
+                            <p>Plan, database, APIs, security, UI and deployment: learn how real projects are built, from real project experience.</p>
+                            <div class="cs-promo-chips"><span>📅 Sun, 27 Dec 2026</span><span>🌅 Batch 1: 10 AM – 1 PM</span><span>🌇 Batch 2: 2 PM – 5 PM</span><span>💻 Online</span></div>
+                            <div class="cs-count" data-count>
+                                <div><strong data-u="d">--</strong><small>days</small></div>
+                                <div><strong data-u="h">--</strong><small>hours</small></div>
+                                <div><strong data-u="m">--</strong><small>mins</small></div>
+                                <div><strong data-u="s">--</strong><small>secs</small></div>
+                            </div>
+                            <div class="cs-promo-btns">
+                                <a class="cs-promo-btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSeYNMWZ9u4uv9rtDabPrScMEr7WJy6o0IBYr8uc1m4DwrTz0g/viewform" target="_blank" rel="noopener">Register now →</a>
+                                <a class="cs-promo-btn alt" href="events.html">See details</a>
+                            </div>
+                        </div>
+                        <div class="cs-promo-art">
+                            <span class="cs-promo-price"><small>ONLY</small><b>₹349</b></span>
+                            <img src="assets/img/events/workshop-27-dec-540.jpg" width="540" height="675" alt="Workshop poster: build a real software project, 27 December 2026" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </section>
+                <!-- ========== End Event promo ========== -->
+
                 <!-- ========== Chapters (3D scroll scenes) — assets/css/chapters.css + assets/js/chapters.js ========== -->
 
                 <!-- CH.01 — Who we are: the brand film grows from a small window to full screen while the headline splits apart -->
@@ -1707,8 +1742,8 @@
     <script src="assets/js/jquery-3.1.1.min.js"></script>
     <script src="assets/js/plugins.min.js"></script>
     <script src="assets/js/plugins/dsn-grid.min.js"></script>
-    <script src="assets/js/custom.js?v=4"></script>
-    <script src="assets/js/story.js?v=1"></script>
+    <script src="assets/js/custom.js?v=5"></script>
+    <script src="assets/js/story.js?v=2"></script>
     <script src="assets/js/chapters.js?v=1"></script>
 
     <script>
@@ -2190,6 +2225,8 @@
         }, 10000);
     </script>
 
+<script src="assets/js/promo.js?v=1" defer></script>
+<script src="assets/js/seasonal.js?v=1" defer></script>
 </body>
 
 

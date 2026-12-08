@@ -16,13 +16,13 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Webinars, Workshops &amp; Hackathons for Students | CodeServe</title>
-    <meta name="description" content="Live webinars, one-day hands-on workshops and hackathons by CodeServe. Build real software projects from real project experience. Next: 27 Dec 2026, online, ₹349.">
+    <meta name="description" content="Live webinars, one-day hands-on workshops and hackathons by CodeServe. Build real software projects from real project experience. Next: 27 Dec 2026, two batches, online, ₹349.">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://codeservecommunity.in/events.html">
     <meta property="og:title" content="Webinars, Workshops &amp; Hackathons | CodeServe">
-    <meta property="og:description" content="Learn by building. One-day hands-on workshop on 27 Dec 2026: build a real software project from idea to live. Online, ₹349.">
+    <meta property="og:description" content="Learn by building. Hands-on workshop on 27 Dec 2026 in two batches (10 AM–1 PM, 2–5 PM): build a real software project from idea to live. Online, ₹349.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://codeservecommunity.in/events.html">
     <meta property="og:site_name" content="CodeServe Community">
@@ -36,9 +36,23 @@
   {
     "@context": "https://schema.org",
     "@type": "EducationEvent",
-    "name": "Build a Real Software Project: One-Day Hands-On Workshop",
+    "name": "Build a Real Software Project: Hands-On Workshop (Batch 1, 10 AM to 1 PM)",
     "description": "A one-day live online workshop where students, freshers and job seekers learn how a real software project is built, from planning and database design to APIs, security, UI and deployment.",
     "startDate": "2026-12-27T10:00:00+05:30",
+    "endDate": "2026-12-27T13:00:00+05:30",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {"@type": "VirtualLocation", "url": "https://codeservecommunity.in/events.html"},
+    "image": "https://codeservecommunity.in/assets/img/events/workshop-27-dec.jpg",
+    "organizer": {"@type": "Organization", "name": "CodeServe Community", "url": "https://codeservecommunity.in/", "@id": "https://codeservecommunity.in/#business"},
+    "offers": {"@type": "Offer", "price": "349", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "url": "https://codeservecommunity.in/events.html"}
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Build a Real Software Project: Hands-On Workshop (Batch 2, 2 PM to 5 PM)",
+    "description": "A one-day live online workshop where students, freshers and job seekers learn how a real software project is built, from planning and database design to APIs, security, UI and deployment.",
+    "startDate": "2026-12-27T14:00:00+05:30",
     "endDate": "2026-12-27T17:00:00+05:30",
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -62,6 +76,7 @@
       {"@type": "Question", "name": "How do I register for a CodeServe event?", "acceptedAnswer": {"@type": "Answer", "text": "Click Register Now and fill in the Google Form. For paid events the payment details are in the form. We confirm your seat and share the joining link before the event."}},
       {"@type": "Question", "name": "Do I need coding experience?", "acceptedAnswer": {"@type": "Answer", "text": "Basic knowledge of any programming language helps, but beginners are welcome. Every step is explained live."}},
       {"@type": "Question", "name": "Are the events online or offline?", "acceptedAnswer": {"@type": "Answer", "text": "The 27 December 2026 workshop is fully online on Google Meet or Zoom. Each event listing shows its mode."}},
+      {"@type": "Question", "name": "What is the difference between Batch 1 and Batch 2?", "acceptedAnswer": {"@type": "Answer", "text": "Both batches cover the same project and topics. Batch 1 runs 10 AM to 1 PM and Batch 2 runs 2 PM to 5 PM IST on 27 December 2026. Choose one batch in the registration form."}},
       {"@type": "Question", "name": "What do I need to join?", "acceptedAnswer": {"@type": "Answer", "text": "A laptop or desktop with a stable internet connection. We share the tools to install before the event."}}
     ]
   }
@@ -75,7 +90,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/services-style.css">
-    <link rel="stylesheet" href="assets/css/theme-content.css?v=3">
+    <link rel="stylesheet" href="assets/css/theme-content.css?v=4">
 
     <style>
         .main-logo .logo-text {
@@ -233,6 +248,51 @@
             .ev-count strong{font-size:22px}
             .ev-buy .ev-btn{width:100%;justify-content:center}
         }
+        /* full-screen photo hero */
+        .ev-hero2{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:radial-gradient(1200px 700px at 10% 20%,#1c2a63 0%,#0b1230 55%,#080d22 100%);color:#fff}
+        .ev-hero2-media{position:absolute;top:-6%;bottom:0;right:0;left:42%;will-change:transform;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}
+        .ev-hero2-media img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:evKen 14s cubic-bezier(.22,.61,.36,1) both}
+        @keyframes evKen{from{transform:scale(1.12)}to{transform:scale(1)}}
+        .ev-hero2-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,13,34,.5) 0%,rgba(8,13,34,0) 20%,rgba(8,13,34,0) 70%,rgba(8,13,34,.7) 100%)}
+        .ev-hero2-inner{position:relative;z-index:2;padding-bottom:150px;will-change:transform,opacity;max-width:none;margin:0;padding-left:max(24px,7vw);padding-right:24px;width:min(100%,calc(7vw + 600px))}
+        .ev-crumb2{font-size:14px;color:#ffffffb3!important;margin-bottom:18px!important}
+        .ev-crumb2 a{color:#fff}
+        .ev-badge2{display:inline-flex;align-items:center;gap:8px;background:#ffffff1f;backdrop-filter:blur(10px);border:1px solid #ffffff40;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#fff}
+        .ev-badge2 i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px #4ade8033}
+        .ev-page .ev-hero2 h1{color:#fff;font-size:clamp(42px,5.4vw,80px);line-height:1;font-weight:800;margin-top:22px;letter-spacing:-.035em;text-shadow:0 10px 40px rgba(0,0,0,.25)}
+        .ev-grad2{background:linear-gradient(90deg,#7db4ff,#a99bff 55%,#ff9cc2);-webkit-background-clip:text;background-clip:text;color:transparent}
+        .ev-lead2{font-size:clamp(17px,1.6vw,21px);color:#c9d3ec!important;max-width:500px;margin-top:20px!important}
+        .ev-hero2 .ev-reveal{opacity:0;transform:translateY(28px);animation:evUp 1s cubic-bezier(.22,.61,.36,1) forwards}
+        @keyframes evUp{to{opacity:1;transform:none}}
+        .ev-hero2-bar{position:absolute;left:0;right:0;bottom:0;z-index:2;border-top:1px solid #ffffff26;background:rgba(10,16,38,.35);backdrop-filter:blur(14px)}
+        .ev-hero2-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:none;padding-left:max(24px,7vw);padding-right:max(24px,7vw)}
+        @media (min-width:768px) and (max-width:1199px){.ev-hero2-media{left:50%}.ev-hero2-inner{width:min(100%,calc(7vw + 470px))}}
+        .ev-hero2-stats div{padding:18px 0}
+        .ev-hero2-stats div+div{padding-left:24px;border-left:1px solid #ffffff1f}
+        .ev-hero2-stats small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ffffff99;font-weight:600}
+        .ev-hero2-stats strong{font-size:19px;color:#fff;font-weight:700}
+        .ev-scroll{position:absolute;right:40px;bottom:110px;z-index:2;width:28px;height:46px;border:2px solid #ffffff99;border-radius:20px}
+        .ev-scroll span{position:absolute;left:50%;top:9px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:evWheel 1.8s ease-in-out infinite}
+        @keyframes evWheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+        .ev-batchnote{margin-top:10px!important;font-size:15px;color:#4b55c8!important;font-weight:600}
+        .ev-body.ev-on-hero .main-logo .logo-text > span:first-child,.ev-body.ev-on-hero .main-logo .logo-text-code{color:#fff!important}
+        .ev-body.ev-on-hero #navbar_toggle .toggle-line{background-color:#fff!important}
+        .ev-body.ev-on-hero #navbar_toggle .toggle-text{color:#fff!important}
+        @media (max-width:767px){
+            .ev-hero2{display:block;min-height:0;padding-top:335px}
+            .ev-hero2-media{left:0;top:0;bottom:auto;height:380px;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%);mask-image:linear-gradient(180deg,#000 60%,transparent 100%)}
+            .ev-hero2-media img{object-position:50% 25%;animation:none}
+            .ev-hero2-shade{background:linear-gradient(180deg,rgba(8,13,34,.5) 0%,rgba(8,13,34,0) 22%)}
+            .ev-hero2-inner{padding-bottom:34px;width:100%}
+            .ev-crumb2{display:none}
+            .ev-hero2-bar{position:relative}
+            .ev-hero2-stats{grid-template-columns:1fr 1fr}
+            .ev-hero2-stats div{padding:12px 0}
+            .ev-hero2-stats div:nth-child(3){padding-left:0;border-left:0}
+            .ev-hero2-stats strong{font-size:16px}
+            .ev-scroll{display:none}
+        }
+        @media (prefers-reduced-motion: reduce){.ev-hero2-media img,.ev-hero2 .ev-reveal{animation:none;opacity:1;transform:none}}
     </style>
     <!--cs:webpage-ld--><script type="application/ld+json">
 {
@@ -336,48 +396,52 @@
     <div id="page_wrapper" class="wrapper ev-page">
 
         <!-- ===== Hero ===== -->
-        <section class="ev-hero">
-            <span class="ev-blob b1"></span><span class="ev-blob b2"></span><span class="ev-blob b3"></span>
-            <div class="ev-wrap ev-hero-grid">
-                <div class="ev-hero-copy">
-                    <p class="ev-crumb"><a href="index.html">Home</a> / Events</p>
-                    <span class="ev-badge"><i></i>Registrations open</span>
-                    <h1>Learn it live.<br><span class="ev-grad">Build it for real.</span></h1>
-                    <p class="ev-lead">Webinars, one-day workshops and hackathons where you build real software projects, step by step, from real project experience. Not just theory.</p>
-                    <div class="ev-btns">
-                        <a class="ev-btn ev-btn-main js-register" href="https://docs.google.com/forms/d/e/1FAIpQLSeYNMWZ9u4uv9rtDabPrScMEr7WJy6o0IBYr8uc1m4DwrTz0g/viewform" target="_blank" rel="noopener">Register now <span>→</span></a>
-                        <a class="ev-btn ev-btn-soft" href="#upcoming">See upcoming event</a>
-                    </div>
-                    <div class="ev-mini">
-                        <div><strong>1 day</strong><span>hands-on</span></div>
-                        <div><strong>6</strong><span>real topics</span></div>
-                        <div><strong>₹349</strong><span>entry</span></div>
-                    </div>
-                </div>
-                <div class="ev-collage">
-                    <div class="ev-ph ev-ph-main"><img src="assets/img/events/students-laptop.jpg" width="1200" height="800" alt="Students building a project together on a laptop" decoding="async"></div>
-                    <div class="ev-ph ev-ph-small"><img src="assets/img/events/team-build.jpg" width="1200" height="800" alt="A team of young developers working on a project" loading="lazy" decoding="async"></div>
-                    <div class="ev-float ev-float-a"><span class="ev-ico">📅</span><div><small>Next workshop</small><strong>Sun, 27 Dec · Online</strong></div></div>
-                    <div class="ev-float ev-float-b"><span class="ev-ico">🚀</span><div><small>From</small><strong>Idea → Live app</strong></div></div>
+        <section class="ev-hero2">
+            <div class="ev-hero2-media" id="ev_hero_media">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="assets/img/events/hero-students-1000.jpg">
+                    <img src="assets/img/events/hero-students.jpg" width="2400" height="1600" alt="Students building a software project together on a laptop" fetchpriority="high" decoding="async">
+                </picture>
+            </div>
+            <div class="ev-hero2-shade"></div>
+            <div class="ev-wrap ev-hero2-inner">
+                <p class="ev-crumb2"><a href="index.html">Home</a> / Events</p>
+                <span class="ev-badge2 ev-reveal" style="animation-delay:.25s"><i></i>Registrations open · 27 Dec</span>
+                <h1 class="ev-reveal" style="animation-delay:.4s">Learn it live.<br><span class="ev-grad2">Build it for real.</span></h1>
+                <p class="ev-lead2 ev-reveal" style="animation-delay:.55s">Webinars, workshops and hackathons where you build real software projects, from real project experience.</p>
+                <div class="ev-btns ev-reveal" style="animation-delay:.7s">
+                    <a class="ev-btn ev-btn-white js-register" href="https://docs.google.com/forms/d/e/1FAIpQLSeYNMWZ9u4uv9rtDabPrScMEr7WJy6o0IBYr8uc1m4DwrTz0g/viewform" target="_blank" rel="noopener">Register now <span>→</span></a>
+                    <a class="ev-btn ev-btn-ghost" href="#upcoming">Explore the workshop</a>
                 </div>
             </div>
+            <div class="ev-hero2-bar">
+                <div class="ev-wrap ev-hero2-stats">
+                    <div><small>Next workshop</small><strong>Sun, 27 Dec 2026</strong></div>
+                    <div><small>Batch 1</small><strong>10 AM – 1 PM</strong></div>
+                    <div><small>Batch 2</small><strong>2 PM – 5 PM</strong></div>
+                    <div><small>Entry</small><strong>₹349</strong></div>
+                </div>
+            </div>
+            <a class="ev-scroll" href="#upcoming" aria-label="Scroll to the workshop"><span></span></a>
         </section>
 
         <!-- ===== Upcoming ===== -->
         <section id="upcoming" class="ev-sec">
             <div class="ev-wrap">
-                <div class="ev-head"><span class="ev-eyebrow">Upcoming event</span><h2>One day. One real project.</h2></div>
+                <div class="ev-head"><span class="ev-eyebrow">Upcoming event</span><h2>Three hours. One real project.</h2></div>
                 <div class="ev-event">
                     <div class="ev-event-poster">
                         <img src="assets/img/events/workshop-27-dec-540.jpg" srcset="assets/img/events/workshop-27-dec-540.jpg 540w, assets/img/events/workshop-27-dec.jpg 1080w" sizes="(max-width: 900px) 90vw, 400px" width="540" height="675" alt="Workshop poster: build a real software project, 27 December 2026, online, ₹349" loading="lazy" decoding="async">
                     </div>
                     <div class="ev-event-body">
-                        <span class="ev-pill">One-day hands-on workshop</span>
+                        <span class="ev-pill">Hands-on workshop · 2 batches</span>
                         <h3>Build a Real Software Project: From Idea to Live</h3>
                         <p>See how a real software project is planned, built, secured and deployed, the way it is done on client projects. Follow along live and ask questions at every step.</p>
+                        <p class="ev-batchnote">Two batches with the same content. Pick the one that suits you when you register.</p>
                         <div class="ev-facts">
                             <div><span>📅</span><small>Date</small><strong>Sun, 27 Dec 2026</strong></div>
-                            <div><span>⏰</span><small>Time</small><strong>10 AM – 5 PM IST</strong></div>
+                            <div><span>🌅</span><small>Batch 1</small><strong>10 AM – 1 PM IST</strong></div>
+                            <div><span>🌇</span><small>Batch 2</small><strong>2 PM – 5 PM IST</strong></div>
                             <div><span>💻</span><small>Mode</small><strong>Online · Meet / Zoom</strong></div>
                             <div><span>🎓</span><small>For</small><strong>Students &amp; freshers</strong></div>
                         </div>
@@ -457,7 +521,7 @@
             <div class="ev-wrap">
                 <div class="ev-head"><span class="ev-eyebrow">Simple registration</span><h2>Four steps to your seat</h2></div>
                 <div class="ev-steps">
-                    <div><b>1</b><h4>Fill the form</h4><p>Click Register and fill the short Google Form.</p></div>
+                    <div><b>1</b><h4>Fill the form</h4><p>Click Register, fill the short Google Form and pick your batch.</p></div>
                     <div><b>2</b><h4>Complete payment</h4><p>Payment details for paid events are in the form.</p></div>
                     <div><b>3</b><h4>Get confirmed</h4><p>We confirm your seat and send the joining link.</p></div>
                     <div><b>4</b><h4>Join live</h4><p>Bring your laptop, build along and ask questions.</p></div>
@@ -473,6 +537,7 @@
                     <details open><summary>How do I register for a CodeServe event?</summary><p>Click Register Now and fill in the Google Form. For paid events the payment details are in the form. We confirm your seat and share the joining link before the event.</p></details>
                     <details><summary>Do I need coding experience?</summary><p>Basic knowledge of any programming language helps, but beginners are welcome. Every step is explained live.</p></details>
                     <details><summary>Are the events online or offline?</summary><p>The 27 December 2026 workshop is fully online on Google Meet or Zoom. Each event listing shows its mode.</p></details>
+                    <details><summary>What is the difference between Batch 1 and Batch 2?</summary><p>Both batches cover the same project and topics. Batch 1 runs 10 AM – 1 PM and Batch 2 runs 2 PM – 5 PM IST on 27 December 2026. Choose one batch in the registration form.</p></details>
                     <details><summary>What do I need to join?</summary><p>A laptop or desktop with a stable internet connection. We share the tools to install before the event.</p></details>
                 </div>
             </div>
@@ -484,7 +549,7 @@
                 <div class="ev-cta">
                     <div class="ev-cta-copy">
                         <h2>Save your seat for 27 December</h2>
-                        <p>One day, one real project, ₹349. Fill the form and we'll confirm your seat.</p>
+                        <p>Two batches: 10 AM – 1 PM or 2 PM – 5 PM. ₹349. Fill the form, pick your batch and we'll confirm your seat.</p>
                         <div class="ev-btns">
                             <a class="ev-btn ev-btn-white js-register" href="https://docs.google.com/forms/d/e/1FAIpQLSeYNMWZ9u4uv9rtDabPrScMEr7WJy6o0IBYr8uc1m4DwrTz0g/viewform" target="_blank" rel="noopener">Register now <span>→</span></a>
                             <a class="ev-btn ev-btn-ghost" href="https://wa.me/918186841086?text=Hi%20CodeServe%2C%20I%20have%20a%20question%20about%20the%20workshop." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a>
@@ -593,7 +658,7 @@
 <script src="assets/js/jquery-3.1.1.min.js"></script>
 <script src="assets/js/plugins.min.js"></script>
 <script src="assets/js/plugins/dsn-grid.min.js"></script>
-<script src="assets/js/custom.js?v=4"></script>
+<script src="assets/js/custom.js?v=5"></script>
 <!-- New script for the preloader -->
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -689,10 +754,25 @@ document.addEventListener("DOMContentLoaded", function() {
             if (typeof gtag === 'function') gtag('event', 'event_register_click', { event_label: a.textContent.trim() });
         });
     });
+    // Hero parallax (transform only, rAF-throttled)
+    var media = document.getElementById('ev_hero_media'), inner = document.querySelector('.ev-hero2-inner');
+    var heroEl = document.querySelector('.ev-hero2');
+    var onHero = function () { document.body.classList.toggle('ev-on-hero', !!heroEl && window.scrollY < heroEl.offsetHeight - 60); };
+    onHero(); window.addEventListener('scroll', onHero, { passive: true });
+    if (media && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var ticking = false;
+        var move = function () {
+            var y = Math.min(window.scrollY, window.innerHeight);
+            media.style.transform = 'translate3d(0,' + (y * 0.3).toFixed(1) + 'px,0)';
+            if (inner) { inner.style.transform = 'translate3d(0,' + (y * -0.12).toFixed(1) + 'px,0)'; inner.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.7)).toFixed(3); }
+            ticking = false;
+        };
+        window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(move); } }, { passive: true });
+    }
     // Countdown to 27 Dec 2026, 10:00 AM IST
     var box = document.getElementById('ev_count');
     if (box) {
-        var start = Date.UTC(2026, 11, 27, 4, 30), end = Date.UTC(2026, 11, 27, 11, 30);
+        var start = Date.UTC(2026, 11, 27, 4, 30), end = Date.UTC(2026, 11, 27, 11, 30) /* Batch 2 ends 5 PM IST */;
         var tick = function () {
             var now = Date.now(), d = start - now;
             if (d <= 0) {
@@ -754,5 +834,6 @@ document.addEventListener("DOMContentLoaded", function() {
 <link rel="stylesheet" href="assets/css/whatsapp-widget.css">
 <script src="assets/js/whatsapp-widget.js?v=2"></script>
 
+<script src="assets/js/seasonal.js?v=1" defer></script>
 </body>
 </html>

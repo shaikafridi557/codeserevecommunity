@@ -981,3 +981,10 @@
 .cs-article td {
     overflow-wrap: anywhere;
 }
+
+
+/* Lenis smooth scrolling (desktop) */
+html.lenis { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }

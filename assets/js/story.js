@@ -139,7 +139,7 @@
 
   skip.addEventListener('click', function () {
     var end = root.offsetTop + root.offsetHeight - window.innerHeight;
-    window.scrollTo({ top: end, behavior: 'smooth' });
+    if (window.csLenis && window.csLenis.scrollTo) window.csLenis.scrollTo(end); else window.scrollTo({ top: end, behavior: 'smooth' });
     try { if (window.gtag) window.gtag('event', 'story_skip'); } catch (e) {}
   });
 

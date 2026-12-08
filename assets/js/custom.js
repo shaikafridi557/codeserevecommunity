@@ -11,8 +11,8 @@ const dsnParam = {
     speedInner: 0.15
   },
   scrollbar: {
-    duration: 1.5,
-    smooth: false,
+    duration: 1.2,
+    smooth: true,
     smoothTouch: false,
     mouseMultiplier: 1
   },
@@ -839,6 +839,7 @@ function loadCSS(pageName) {
         });
         if (!this.isScroller()) return;
         lenisScroll = new Lenis(dsnParam.scrollbar);
+        window.csLenis = lenisScroll;
 
         function raf(time) {
           lenisScroll.raf(time);
