@@ -21,7 +21,7 @@
     { id: 'website', k: 'price website site webpage web page landing portfolio business static wordpress develop development', a: 'A professional website starts at <b>₹9,999</b>: mobile-friendly, fast, SEO-ready, with WhatsApp and contact buttons. A Starter site takes about <b>7 days</b>, a Business site <b>10–14 days</b>, once we have your logo, text and photos.', l: [['Website development', 'website-development.html']], b: ['Get a free quote', 'Payment terms'] },
     { id: 'ecom', k: 'price ecommerce e-commerce online store shop sell selling products cart checkout shopify woocommerce payment gateway razorpay upi', a: 'A complete online store costs <b>₹34,999</b>: up to 50 products, Razorpay / UPI / card payments, cart &amp; checkout, shipping and coupons, WhatsApp order alerts and product SEO. Delivered in <b>15–21 days</b>.', l: [['E-commerce websites', 'ecommerce-website-development.html']], b: ['Get a free quote'] },
     { id: 'app', k: 'price app apps mobile android ios iphone flutter react native playstore play store appstore application', a: 'We build Android and iOS apps with <b>Flutter</b> or <b>React Native</b>, including design, admin panel, payments and Play Store / App Store publishing. Apps start from <b>₹74,999</b>; a simple MVP takes about <b>6–10 weeks</b>, with 30 days of free support.', l: [['Mobile app development', 'mobile-app-development.html']], b: ['Get a free quote'] },
-    { id: 'chatbot', k: 'price chatbot chat bot ai artificial intelligence assistant gpt automation automate', a: 'An <b>AI website chatbot</b> trained on your business costs <b>₹15,000</b>. We also automate tasks with AI (lead follow-ups, reports, document processing). You are talking to a simple bot right now 🤖', l: [['AI chatbots', 'ai-chatbot-development.html'], ['AI automation', 'ai-automation-services.html']], b: ['Get a free quote'] },
+    { id: 'chatbot', k: 'price chatbot chat bot ai artificial intelligence assistant gpt automation automate', a: 'An <b>AI website chatbot</b> trained on your business costs <b>₹15,000</b>. We also automate tasks with AI (lead follow-ups, reports, document processing).', l: [['AI chatbots', 'ai-chatbot-development.html'], ['AI automation', 'ai-automation-services.html']], b: ['Get a free quote'] },
     { id: 'whatsapp', k: 'price whatsapp automation broadcast bulk messages api auto reply business catalog', a: 'WhatsApp automation starts at <b>₹7,999</b> setup: auto-replies, order and booking alerts, broadcasts and catalog using the official WhatsApp Business API. Setup takes about <b>3–7 days</b> after Meta verification.', l: [['WhatsApp automation', 'whatsapp-automation.html']], b: ['Get a free quote'] },
     { id: 'webapp', k: 'price software custom web app application crm erp portal dashboard saas system management', a: 'Custom web apps, portals and CRMs start from <b>₹49,999</b>. A focused app usually takes <b>4–8 weeks</b>; bigger systems are delivered in stages.', l: [['Custom software', 'custom-software-development.html']], b: ['Get a free quote'] },
     { id: 'billing', k: 'price billing invoice invoicing gst pos inventory stock accounting', a: 'We build billing, GST invoicing, inventory and POS software for shops and businesses. A focused billing app takes about <b>4–6 weeks</b>; we quote after understanding your workflow.', l: [['Billing software', 'billing-software-development.html']], b: ['Get a free quote'] },
@@ -38,11 +38,11 @@
     { id: 'hire', k: 'hire developer developers freelancer freelance dedicated team resource white label agency outsource offshore', a: 'You can hire our developers by project, hourly or monthly. We also do white-label work for agencies and offshore development.', l: [['Hire developers', 'hire-developers.html'], ['White label', 'white-label-web-development.html']], b: ['Get a free quote'] },
     { id: 'events', k: 'event events workshop webinar hackathon training course class learn internship', a: 'We run workshops, webinars and hackathons. See upcoming events and register on our events page.', l: [['Events', 'events.html']] },
     { id: 'start', k: 'start started begin process steps how work consultation free consult call meeting', a: 'Simple: 1) tell us what you need, 2) we share a plan, timeline and quote (free consultation, no obligation), 3) we design and build with regular updates, 4) you approve the preview and we go live.', b: ['Get a free quote'] },
-    { id: 'startup', k: 'startup startups small business smb shop local new', a: 'Yes! We love working with startups and small businesses, with affordable packages and no advance for websites up to ₹34,999 during our launch offer.', b: ['Prices', 'Get a free quote'] },
+    { id: 'startup', k: 'startup startups small business smb shop local new', a: 'Yes. We work closely with startups and small businesses, with affordable packages and no advance for websites up to ₹34,999 during our launch offer.', b: ['Prices', 'Get a free quote'] },
     { id: 'lang', k: 'telugu hindi language languages english speak', a: 'We speak <b>English, Hindi and Telugu</b>, so talk to us in whichever you prefer.' },
-    { id: 'hi', k: 'hi hello hey hii helo namaste namaskaram good morning evening afternoon yo', a: 'Hello! 👋 I\'m Cody. Ask me about our services, prices or timelines, or get a free quote.', b: ['Services', 'Prices', 'Get a free quote'] },
-    { id: 'thanks', k: 'thanks thank thankyou thx ok okay great cool nice super awesome bye', a: 'Happy to help! 🤖 Anything else? You can also get a free quote in under a minute.', b: ['Get a free quote'] },
-    { id: 'who', k: 'who are you cody codey bot robot name', a: 'I\'m <b>Cody</b> 🤖, CodeServe Community\'s helper. CodeServe is a web, app and AI development team in Kukatpally, Hyderabad.' },
+    { id: 'hi', k: 'hi hello hey hii helo namaste namaskaram good morning evening afternoon yo', a: 'Hello. I\'m Cody, CodeServe\'s assistant. Ask about our services, prices or timelines, or get a free quote.', b: ['Services', 'Prices', 'Get a free quote'] },
+    { id: 'thanks', k: 'thanks thank thankyou thx ok okay great cool nice super awesome bye', a: 'Glad to help. Anything else? You can also get a free quote in under a minute.', b: ['Get a free quote'] },
+    { id: 'who', k: 'who are you cody codey bot robot name', a: 'I\'m <b>Cody</b>, CodeServe Community\'s assistant. CodeServe is a web, app and AI development team in Kukatpally, Hyderabad.' },
   ];
 
   // Chip label → KB id, or a special action.
@@ -87,36 +87,40 @@
   }
 
   // ---------- UI ----------
-  var SRC = (document.currentScript && document.currentScript.src) || '/assets/js/cody.js';
-  var IMG = SRC.replace(/js\/cody\.js.*$/, 'img/cody/cody.webp');
-  var FACE = '<img src="' + IMG + '" alt="" width="256" height="256" decoding="async" draggable="false">';
+  var ORB = '<span class="cody-orb" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var ARROW = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var OUT = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   var root, body, input, form, panel, launcher, busy = false, flow = null, opened = false;
 
   function el(tag, cls, html) { var n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; }
   function escText(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function scroll() { body.scrollTop = body.scrollHeight; }
+  function scroll() { body.scrollTo({ top: body.scrollHeight, behavior: 'smooth' }); }
 
   function build() {
     var old = document.getElementById('whatsapp-chat');
     if (old) old.remove();
 
     root = el('div', 'cody');
-    root.style.setProperty('--cody-face', 'url("' + IMG + '")');
     root.innerHTML =
-      '<button class="cody-launch" type="button" aria-label="Chat with Cody, CodeServe assistant" aria-expanded="false">' +
-      '<span class="cody-halo"></span><span class="cody-bot">' + FACE + '</span><span class="cody-shadow"></span>' +
-      '<span class="cody-bubble"><b>Hi, I&#39;m Cody!</b> Need a website or app? Ask me 👋</span></button>' +
+      '<button class="cody-launch" type="button" aria-label="Ask Cody, the CodeServe assistant" aria-expanded="false">' + ORB +
+      '<span class="cody-launch-text"><b>Ask Cody</b><small>Prices, timelines, quotes</small></span>' +
+      '<span class="cody-launch-x" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button>' +
       '<section class="cody-panel" role="dialog" aria-label="Chat with Cody" aria-hidden="true" data-lenis-prevent>' +
-      '<div class="cody-aurora" aria-hidden="true"><i></i><i></i><i></i></div>' +
-      '<header class="cody-head"><span class="cody-hero">' + FACE + '</span>' +
-      '<span class="cody-title"><b>Cody</b><small><i></i>CodeServe assistant · online</small></span>' +
-      '<button class="cody-x" type="button" aria-label="Close chat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>' +
-      '<div class="cody-body" aria-live="polite"></div>' +
-      '<form class="cody-input" autocomplete="off"><input type="text" name="q" maxlength="300" placeholder="Ask Cody anything…" aria-label="Type your message">' +
+      '<header class="cody-head">' + ORB +
+      '<span class="cody-title"><b>Cody</b><small><i></i>CodeServe Assistant</small></span>' +
+      '<a class="cody-human" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">Talk to a human ' + OUT + '</a>' +
+      '<button class="cody-x" type="button" aria-label="Close chat"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></header>' +
+      '<div class="cody-body" aria-live="polite">' +
+      '<div class="cody-welcome">' + ORB +
+      '<p class="cody-eyebrow">CodeServe Community &nbsp;/&nbsp; Hyderabad</p>' +
+      '<h3>What are we<br>building together?</h3>' +
+      '<p class="cody-lede">Ask about services, pricing or delivery times, or get a free quote in under a minute.</p></div>' +
+      '</div>' +
+      '<form class="cody-input" autocomplete="off"><input type="text" name="q" maxlength="300" placeholder="Ask anything" aria-label="Type your message">' +
       '<input type="text" name="website" class="cody-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-      '<button type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M3 20l18-8L3 4v6l12 2-12 2z" fill="currentColor"/></svg></button></form>' +
-      '<div class="cody-foot">Instant answers by Cody · <a href="https://wa.me/' + WA + '" target="_blank" rel="noopener">Talk to a human</a></div>' +
+      '<button type="submit" aria-label="Send"><svg viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>' +
+      '<div class="cody-foot"><span>Replies instantly, 24/7</span><span>English · Hindi · Telugu</span></div>' +
       '</section>';
     document.body.appendChild(root);
 
@@ -138,15 +142,6 @@
       handle(t);
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('open')) toggle(false); });
-
-    // Greeting bubble once per session, after a short delay.
-    try {
-      if (!sessionStorage.getItem('cody-hi')) {
-        setTimeout(function () { if (!opened) root.classList.add('hint'); }, 6000);
-        setTimeout(function () { root.classList.remove('hint'); }, 14000);
-        sessionStorage.setItem('cody-hi', '1');
-      }
-    } catch (e) {}
   }
 
   // Scrolling inside the chat must never move the website behind it.
@@ -181,44 +176,58 @@
   function toggle(force) {
     var open = typeof force === 'boolean' ? force : !root.classList.contains('open');
     root.classList.toggle('open', open);
-    root.classList.remove('hint');
     launcher.setAttribute('aria-expanded', open);
     panel.setAttribute('aria-hidden', !open);
     lockPage(open);
     if (open && !opened) {
       opened = true;
-      bot('Hey! I\'m <b>Cody</b> 🤖, CodeServe\'s assistant. I can tell you about our services, prices and timelines, or get you a <b>free quote</b>. What would you like?', null, MENU);
+      showChips(MENU, true);
     }
-    if (open && window.matchMedia('(min-width: 768px)').matches) setTimeout(function () { input.focus(); }, 250);
+    if (open && window.matchMedia('(min-width: 768px)').matches) setTimeout(function () { input.focus({ preventScroll: true }); }, 300);
   }
 
   function user(t) { body.appendChild(el('div', 'pg-msg pg-user', escText(t))); clearChips(); scroll(); }
 
+  function botFrame(cls) {
+    var m = el('div', 'pg-msg pg-bot' + (cls ? ' ' + cls : ''));
+    m.appendChild(el('div', 'pg-who', ORB + '<span>Cody</span>'));
+    return m;
+  }
+  function typingNode() {
+    var t = botFrame('pg-typing');
+    t.appendChild(el('div', 'pg-think', 'Thinking'));
+    return t;
+  }
+
   function bot(html, links, chips, delay) {
     busy = true;
-    var typing = el('div', 'pg-msg pg-bot pg-typing', '<span></span><span></span><span></span>');
+    var typing = typingNode();
     body.appendChild(typing); scroll();
     setTimeout(function () {
       typing.remove();
-      var m = el('div', 'pg-msg pg-bot', html);
+      var m = botFrame();
+      m.appendChild(el('div', 'pg-text', html));
       if (links && links.length) {
         var lw = el('div', 'pg-links');
-        links.forEach(function (l) { var a = el('a', '', escText(l[0]) + ' →'); a.href = ROOT + l[1]; lw.appendChild(a); });
+        links.forEach(function (l) { var a = el('a', '', '<span>' + escText(l[0]) + '</span>' + ARROW); a.href = ROOT + l[1]; lw.appendChild(a); });
         m.appendChild(lw);
       }
       body.appendChild(m);
       if (chips && chips.length) showChips(chips);
       busy = false;
       scroll();
-    }, delay == null ? 450 : delay);
+    }, delay == null ? 520 : delay);
   }
 
   function clearChips() { var c = body.querySelectorAll('.pg-chips'); c.forEach(function (n) { n.remove(); }); }
-  function showChips(list) {
+  function showChips(list, rows) {
     clearChips();
-    var w = el('div', 'pg-chips');
-    list.forEach(function (label) {
-      var b = el('button', '', escText(label)); b.type = 'button';
+    var w = el('div', 'pg-chips' + (rows ? ' pg-rows' : ''));
+    list.forEach(function (label, i) {
+      var b = el('button', '', rows
+        ? '<em>' + (i < 9 ? '0' : '') + (i + 1) + '</em><span>' + escText(label) + '</span>' + ARROW
+        : escText(label));
+      b.type = 'button';
       b.addEventListener('click', function () { if (busy) return; user(label); handle(label, true); });
       w.appendChild(b);
     });
@@ -226,7 +235,7 @@
   }
 
   function openWhatsApp(text) {
-    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text || 'Hi CodeServe! I have a question.'), '_blank', 'noopener');
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text || 'Hi CodeServe, I have a question.'), '_blank', 'noopener');
   }
 
   // ---------- conversation ----------
@@ -234,13 +243,13 @@
     if (flow) return flowStep(t);
     var low = t.toLowerCase();
     if (low === 'get a free quote' || /\b(quote|quotation|estimate|enquiry|inquiry|interested|callback|call back|contact me)\b/.test(low)) return startLead();
-    if (low === 'chat on whatsapp') { openWhatsApp(); return bot('Opening WhatsApp… If it didn\'t open, message us at <b>' + PHONE + '</b>.', null, ['Get a free quote', 'Main menu']); }
+    if (low === 'chat on whatsapp') { openWhatsApp(); return bot('Opening WhatsApp. If it didn\'t open, message us at <b>' + PHONE + '</b>.', null, ['Get a free quote', 'Main menu']); }
     if (low === 'main menu' || low === 'menu') return bot('What would you like to know?', null, MENU);
     if (fromChip && CHIPS[t]) return answer(find(CHIPS[t]));
     var hit = match(t);
     if (hit) return answer(hit);
     log(t);
-    bot('Hmm, I\'m not sure about that one 🤔 I\'ve noted your question for our team. Want a quick answer from a person?', null, ['Get a free quote', 'Chat on WhatsApp', 'Main menu']);
+    bot('I don\'t have an answer for that yet. I\'ve passed your question to our team. For a quick reply, get a quote or message us on WhatsApp.', null, ['Get a free quote', 'Chat on WhatsApp', 'Main menu']);
   }
   function find(id) { for (var i = 0; i < KB.length; i++) if (KB[i].id === id) return KB[i]; }
   function answer(e) { bot(e.a, e.l, (e.b || []).concat(['Main menu']).filter(uniq)); }
@@ -251,8 +260,8 @@
   var BUDGETS = ['Under ₹15,000', '₹15,000–₹35,000', '₹35,000–₹75,000', '₹75,000+', 'Not sure yet'];
   var TIMES = ['This week', 'Within 2 weeks', 'Within a month', 'Just exploring'];
   var STEPS = [
-    { key: 'name', ask: 'Great! Let\'s get you a free quote. First, what\'s your <b>name</b>?' },
-    { key: 'phone', ask: function (d) { return 'Nice to meet you, ' + escText(d.name.split(' ')[0]) + '! Your <b>WhatsApp number</b>? We\'ll send the quote there.'; } },
+    { key: 'name', ask: 'Let\'s prepare your free quote. First, what\'s your <b>name</b>?' },
+    { key: 'phone', ask: function (d) { return 'Thanks, ' + escText(d.name.split(' ')[0]) + '. Your <b>WhatsApp number</b>? We\'ll send the quote there.'; } },
     { key: 'email', ask: 'Your <b>email</b>? (optional)', chips: ['Skip'] },
     { key: 'requirement', ask: 'What do you need? Pick one or type a few words about your project.', chips: NEEDS },
     { key: 'budget', ask: 'Roughly what <b>budget</b> do you have in mind?', chips: BUDGETS },
@@ -269,13 +278,13 @@
   function askStep() {
     var s = STEPS[flow.i];
     bot(typeof s.ask === 'function' ? s.ask(flow.d) : s.ask, null, (s.chips || []).concat(['Cancel']));
-    input.placeholder = 'Type here…';
+    input.placeholder = 'Type your answer';
   }
   function flowStep(t) {
     var s = STEPS[flow.i], v = t.trim();
-    if (/^cancel$/i.test(v)) { flow = null; input.placeholder = 'Ask Cody anything…'; return bot('No problem, cancelled. Anything else?', null, MENU); }
+    if (/^cancel$/i.test(v)) { flow = null; input.placeholder = 'Ask anything'; return bot('No problem, cancelled. Anything else?', null, MENU); }
     if (s.key === 'name') {
-      if (v.length < 2 || /\d{4,}/.test(v)) return bot('Please type your name 🙂', null, ['Cancel']);
+      if (v.length < 2 || /\d{4,}/.test(v)) return bot('Please type your name.', null, ['Cancel']);
       v = v.replace(/^(my name is|i am|i'm|this is)\s+/i, '').slice(0, 100);
     }
     if (s.key === 'phone') {
@@ -287,9 +296,9 @@
     }
     if (s.key === 'email') {
       if (/^(skip|no|none|na|n\/a|-)$/i.test(v)) v = '';
-      else if (!/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(v)) return bot('Hmm, that email doesn\'t look right. Type it again, or tap Skip.', null, ['Skip', 'Cancel']);
+      else if (!/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(v)) return bot('That email doesn\'t look right. Type it again, or tap Skip.', null, ['Skip', 'Cancel']);
     }
-    if (s.key === 'requirement' && v.length < 2) return bot('Tell me a little about what you need 🙂', null, NEEDS);
+    if (s.key === 'requirement' && v.length < 2) return bot('Tell me a little about what you need.', null, NEEDS);
     flow.d[s.key] = v;
     flow.i++;
     if (flow.i < STEPS.length) return askStep();
@@ -298,20 +307,20 @@
 
   function submitLead(d) {
     flow = null;
-    input.placeholder = 'Ask Cody anything…';
+    input.placeholder = 'Ask anything';
     busy = true;
     var typing = el('div', 'pg-msg pg-bot pg-typing', '<span></span><span></span><span></span>');
     body.appendChild(typing); scroll();
     var payload = { type: 'lead', name: d.name, phone: d.phone, email: d.email, requirement: d.requirement, budget: d.budget, timeline: d.timeline, page: location.pathname, website: form.website.value };
-    var waText = 'Hi CodeServe! I\'m ' + d.name + '. I need: ' + d.requirement + '. Budget: ' + d.budget + '. Timeline: ' + d.timeline + '.';
+    var waText = 'Hi CodeServe, I\'m ' + d.name + '. I need: ' + d.requirement + '. Budget: ' + d.budget + '. Timeline: ' + d.timeline + '.';
     send(payload).then(function (ok) {
       typing.remove(); busy = false;
       if (ok) {
         try { localStorage.setItem('cody-lead', String(Date.now())); } catch (e) {}
         if (window.gtag) try { window.gtag('event', 'generate_lead', { method: 'cody_chatbot' }); } catch (e) {}
-        bot('Thank you, ' + escText(d.name.split(' ')[0]) + '! 🎉 Our team will WhatsApp you at <b>' + escText(d.phone) + '</b> shortly (usually within a few hours). Want to chat right away?', null, ['Chat on WhatsApp', 'Main menu'], 200);
+        bot('Thank you, ' + escText(d.name.split(' ')[0]) + '. Our team will WhatsApp you at <b>' + escText(d.phone) + '</b> shortly (usually within a few hours). Want to chat right away?', null, ['Chat on WhatsApp', 'Main menu'], 200);
       } else {
-        bot('Sorry, I couldn\'t send that just now 😕 Tap below to send the same details to us on WhatsApp instead.', null, ['Send on WhatsApp', 'Main menu'], 200);
+        bot('Sorry, I couldn\'t send that just now. Tap below to send the same details to us on WhatsApp instead.', null, ['Send on WhatsApp', 'Main menu'], 200);
         pendingWa = waText;
       }
     });
@@ -319,7 +328,7 @@
   var pendingWa = '';
   var baseHandle = handle;
   handle = function (t, chip) {
-    if (t === 'Send on WhatsApp') { openWhatsApp(pendingWa); return bot('Opening WhatsApp…', null, ['Main menu']); }
+    if (t === 'Send on WhatsApp') { openWhatsApp(pendingWa); return bot('Opening WhatsApp.', null, ['Main menu']); }
     if (t === 'Send another request') { try { localStorage.removeItem('cody-lead'); } catch (e) {} return startLead(); }
     return baseHandle(t, chip);
   };
