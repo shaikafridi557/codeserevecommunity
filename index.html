@@ -717,7 +717,7 @@
 }
     </script>
     <link rel="stylesheet" href="assets/css/hero-seq.css?v=1">
-    <link rel="stylesheet" href="assets/css/chapters.css?v=1">
+    <link rel="stylesheet" href="assets/css/film.css?v=1">
     <!--cs:webpage-ld--><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -880,7 +880,7 @@
         </header>
         <!-- ========== End Menu ========== -->
         <div id="dsn-scrollbar">
-            <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('hs-js')</script>
+            <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('hs-js','fm-js')</script>
 <!-- ========== Hero: scroll-scrubbed film (assets/css/hero-seq.css + assets/js/hero-seq.js) ========== -->
             <section class="hs" id="hero" aria-label="CodeServe Community">
                 <div class="hs-pin">
@@ -960,103 +960,156 @@
                 </section>
                 <!-- ========== End Event promo ========== -->
 
-                <!-- ========== Chapters (3D scroll scenes) — assets/css/chapters.css + assets/js/chapters.js ========== -->
+                <!-- ========== Chapters: scroll films — assets/css/film.css + assets/js/film.js ========== -->
 
-                <!-- CH.01 — Who we are: the brand film grows from a small window to full screen while the headline splits apart -->
-                <section class="ch ch-video" id="ch-who" aria-labelledby="ch-who-t">
-                    <div class="ch-pin">
-                        <p class="ch-tag"><b>CH.01</b> Who we are</p>
-                        <p class="ch-split" aria-hidden="true"><span class="ch-sl">We are</span><span class="ch-sr">CodeServe</span></p>
-                        <div class="ch-film">
-                            <video class="ch-video-el" muted loop playsinline preload="none" poster="assets/video/codeserve-brand-film-poster.jpg" data-src="assets/video/codeserve-brand-film-720.mp4" aria-label="CodeServe brand film: code, project screens, a WhatsApp booking and live dashboards"></video>
-                            <div class="ch-film-shade"></div>
+                <!-- CH.01 — Who we are: code on screen, manifesto lines light up one by one -->
+                <section class="fm fm-who" id="ch-who" aria-labelledby="ch-who-t" data-film="assets/img/film/who/" data-frames="60" data-steps="4">
+                    <div class="fm-pin">
+                        <div class="fm-media" style="background-image:url(assets/img/film/who/d/001.webp)"><canvas class="fm-canvas" aria-hidden="true"></canvas><div class="fm-shade"></div></div>
+                        <p class="fm-tag"><b>CH.01</b> Who we are</p>
+                        <div class="fm-split">
+                            <h2 id="ch-who-t">We are <em>CodeServe.</em></h2>
+                            <div>
+                                <ol class="fm-mani">
+                                    <li data-step="0"><b>01</b><span>A community of developers and designers.</span></li>
+                                    <li data-step="1"><b>02</b><span>Based in KPHB, Hyderabad — working with businesses across India and abroad.</span></li>
+                                    <li data-step="2"><b>03</b><span>Building websites, apps, AI agents and automation that bring real customers.</span></li>
+                                    <li data-step="3"><b>04</b><span>And giving new talent a stage to shine.</span></li>
+                                </ol>
+                                <a class="fm-link" href="about.html">Our story <span aria-hidden="true">↗</span></a>
+                            </div>
                         </div>
-                        <p class="ch-scroll-note" aria-hidden="true">Keep scrolling ↓</p>
-                        <div class="ch-who-copy">
-                            <h2 id="ch-who-t" class="ch-who-h">We are CodeServe.</h2>
-                            <ol class="ch-manifesto">
-                                <li><b>01</b><span>A community of developers and designers.</span></li>
-                                <li><b>02</b><span>Based in KPHB, Hyderabad — working with businesses across India and abroad.</span></li>
-                                <li><b>03</b><span>Building websites, apps, AI agents and automation that bring real customers.</span></li>
-                                <li><b>04</b><span>And giving new talent a stage to shine.</span></li>
-                            </ol>
-                            <a class="ch-link" href="about.html">Our story <span aria-hidden="true">↗</span></a>
-                        </div>
+                        <div class="fm-bar" aria-hidden="true"><i></i></div>
                     </div>
                 </section>
 
-                <!-- CH.02 — What we build: services on a rotating 3D ring -->
-                <section class="ch ch-ring" id="ch-build" aria-labelledby="ch-build-t">
-                    <div class="ch-pin">
-                        <p class="ch-tag"><b>CH.02</b> What we build</p>
-                        <h2 id="ch-build-t" class="ch-ring-title">Your complete <em>growth engine</em></h2>
-                        <div class="ch-ring-num" aria-hidden="true"><b>01</b>/06</div>
-                        <div class="ch-ring-stage">
-                            <div class="ch-ring-world">
-                                <article class="ch-card">
+                <!-- CH.02 — What we build: server corridor, six services step through -->
+                <section class="fm fm-build" id="ch-build" aria-labelledby="ch-build-t" data-film="assets/img/film/engine/" data-frames="60" data-steps="6">
+                    <div class="fm-pin">
+                        <div class="fm-media" style="background-image:url(assets/img/film/engine/d/001.webp)"><canvas class="fm-canvas" aria-hidden="true"></canvas><div class="fm-shade"></div></div>
+                        <div class="fm-split">
+                            <div>
+                                <p class="fm-tag"><b>CH.02</b> What we build</p>
+                                <h2 id="ch-build-t">Your complete <em>growth engine</em></h2>
+                                <p class="fm-count" aria-hidden="true"><b data-count>01</b> / 06</p>
+                                <ol class="fm-ticks" aria-hidden="true"><li data-step="0"></li><li data-step="1"></li><li data-step="2"></li><li data-step="3"></li><li data-step="4"></li><li data-step="5"></li></ol>
+                                <a class="fm-link" href="services.html">View all services <span aria-hidden="true">↗</span></a>
+                            </div>
+                            <div class="fm-cards">
+                                <article class="fm-card" data-step="0">
                                     <img src="assets/img/scenes/codeserve3-640.webp" alt="Websites shown on several screens" width="640" height="360" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>Websites &amp; Mobile Apps</h3><p>Fast, responsive and secure websites, e-commerce stores and mobile apps. Websites from ₹9,999.</p><a href="website-development.html">Learn more ↗</a></div>
+                                    <div class="fm-card-body"><h3>Websites &amp; Mobile Apps</h3><p>Fast, responsive and secure websites, e-commerce stores and mobile apps. Websites from ₹9,999.</p><a href="website-development.html">Learn more ↗</a></div>
                                 </article>
-                                <article class="ch-card">
+                                <article class="fm-card" data-step="1">
                                     <img src="assets/img/portfolio/seo-analytics-app-640.webp" alt="SEO analytics dashboard" width="640" height="400" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>SEO &amp; Branding</h3><p>On-page SEO and Google Business Profile optimisation so local customers find you, plus memorable logo design.</p><a href="digital-marketing.html">Learn more ↗</a></div>
+                                    <div class="fm-card-body"><h3>SEO &amp; Branding</h3><p>On-page SEO and Google Business Profile optimisation so local customers find you, plus memorable logo design.</p><a href="digital-marketing.html">Learn more ↗</a></div>
                                 </article>
-                                <article class="ch-card">
+                                <article class="fm-card" data-step="2">
                                     <img src="assets/img/portfolio/ai-chat-assistant-640.webp" alt="WhatsApp AI assistant booking an appointment" width="640" height="400" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>WhatsApp Automation</h3><p>Official WhatsApp Business API with auto-replies, order and booking notifications and an AI assistant. From ₹7,999.</p><a href="whatsapp-automation.html">Learn more ↗</a></div>
+                                    <div class="fm-card-body"><h3>WhatsApp Automation</h3><p>Official WhatsApp Business API with auto-replies, order and booking notifications and an AI assistant. From ₹7,999.</p><a href="whatsapp-automation.html">Learn more ↗</a></div>
                                 </article>
-                                <article class="ch-card">
+                                <article class="fm-card" data-step="3">
                                     <img src="assets/img/scenes/codeserve-640.webp" alt="Person exploring technology with a VR headset" width="640" height="427" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>AI Chatbots &amp; Agents</h3><p>AI chatbots and agents for your website and WhatsApp, trained on your business, answering and capturing leads 24/7.</p><a href="ai-automation-services.html">Learn more ↗</a></div>
+                                    <div class="fm-card-body"><h3>AI Chatbots &amp; Agents</h3><p>AI chatbots and agents for your website and WhatsApp, trained on your business, answering and capturing leads 24/7.</p><a href="ai-automation-services.html">Learn more ↗</a></div>
                                 </article>
-                                <article class="ch-card">
+                                <article class="fm-card" data-step="4">
                                     <img src="assets/img/scenes/architecture-640.webp" alt="Dark geometric architecture" width="640" height="400" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>Cloud &amp; Maintenance</h3><p>Secure hosting, backups, updates and monitoring so your website and apps stay fast and online. Care plans from ₹1,999/month.</p><a href="pricing.html#monthly">View plans ↗</a></div>
+                                    <div class="fm-card-body"><h3>Cloud &amp; Maintenance</h3><p>Secure hosting, backups, updates and monitoring so your website and apps stay fast and online. Care plans from ₹1,999/month.</p><a href="pricing.html#monthly">View plans ↗</a></div>
                                 </article>
-                                <article class="ch-card">
+                                <article class="fm-card" data-step="5">
                                     <img src="assets/img/scenes/personal-640.webp" alt="Professional working on a laptop" width="640" height="427" loading="lazy" decoding="async">
-                                    <div class="ch-card-body"><h3>ATS Resumes</h3><p>Professional, ATS-friendly resumes that get noticed by recruiters and help you land your dream job.</p><a href="services.html">All services ↗</a></div>
+                                    <div class="fm-card-body"><h3>ATS Resumes</h3><p>Professional, ATS-friendly resumes that get noticed by recruiters and help you land your dream job.</p><a href="services.html">All services ↗</a></div>
                                 </article>
                             </div>
                         </div>
-                        <a class="ch-link ch-ring-all" href="services.html">View all services <span aria-hidden="true">↗</span></a>
+                        <div class="fm-bar" aria-hidden="true"><i></i></div>
                     </div>
                 </section>
 
-                <!-- CH.03 — Proof: fly through a 3D tunnel of projects -->
-                <section class="ch ch-tunnel" id="ch-proof" aria-labelledby="ch-proof-t">
-                    <div class="ch-pin">
-                        <p class="ch-tag"><b>CH.03</b> Proof</p>
-                        <h2 id="ch-proof-t" class="ch-tunnel-title"><span class="ch-line"><span>Proof of our</span></span><span class="ch-line"><span><em>promise.</em></span></span></h2>
-                        <div class="ch-tunnel-stage">
-                            <div class="ch-tunnel-world">
-                                <a class="ch-frame" href="portfolio.html#ai-lead-agent"><img src="assets/img/portfolio/ai-lead-agent-640.webp" alt="Lead Research Agent" width="640" height="400" loading="lazy" decoding="async"><span>AI Agent · Lead Research Agent</span></a>
-                                <a class="ch-frame" href="portfolio.html#garishtha-infra"><img src="assets/img/portfolio/garishta-infra-640.webp" alt="Garishtha Infra Developers website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Garishtha Infra</span></a>
-                                <a class="ch-frame" href="portfolio.html#ordering-app"><img src="assets/img/portfolio/ordering-app-640.webp" alt="Order and table QR app" width="640" height="400" loading="lazy" decoding="async"><span>App · Order &amp; Table QR</span></a>
-                                <a class="ch-frame" href="portfolio.html#sabari-studios"><img src="assets/img/portfolio/sabari-studios-640.webp" alt="Sabari Studios website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Sabari Studios</span></a>
-                                <a class="ch-frame" href="portfolio.html#insight-dashboard"><img src="assets/img/portfolio/data-visualization-app-640.webp" alt="Insight dashboard" width="640" height="400" loading="lazy" decoding="async"><span>App · Insight Dashboard</span></a>
-                                <a class="ch-frame" href="portfolio.html#sireeshna-solutions"><img src="assets/img/portfolio/sireeshna-solutions-640.webp" alt="Sireeshna Solutions website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Sireeshna Solutions</span></a>
-                                <a class="ch-frame" href="portfolio.html#ai-chat-assistant"><img src="assets/img/portfolio/ai-chat-assistant-640.webp" alt="WhatsApp AI Assistant" width="640" height="400" loading="lazy" decoding="async"><span>AI Agent · WhatsApp Assistant</span></a>
-                                <a class="ch-frame" href="portfolio.html#kammela-medical"><img src="assets/img/portfolio/kammela-medical-640.webp" alt="Dr. Kammela Medical Center" width="640" height="400" loading="lazy" decoding="async"><span>Client · Dr. Kammela</span></a>
+                <!-- CH.03 — Proof: light tunnel, projects glide past -->
+                <section class="fm fm-proof" id="ch-proof" aria-labelledby="ch-proof-t" data-film="assets/img/film/proof/" data-frames="60">
+                    <div class="fm-pin">
+                        <div class="fm-media" style="background-image:url(assets/img/film/proof/d/001.webp)"><canvas class="fm-canvas" aria-hidden="true"></canvas><div class="fm-shade"></div></div>
+                        <div class="fm-head">
+                            <div>
+                                <p class="fm-tag"><b>CH.03</b> Proof</p>
+                                <h2 id="ch-proof-t">Proof of our <em>promise.</em></h2>
+                            </div>
+                            <a class="fm-link" href="portfolio.html">View all 17 projects <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="fm-track" data-track>
+                            <a class="fm-shot" href="portfolio.html#ai-lead-agent"><img src="assets/img/portfolio/ai-lead-agent-640.webp" alt="Lead Research Agent" width="640" height="400" loading="lazy" decoding="async"><span>AI Agent · Lead Research Agent</span></a>
+                            <a class="fm-shot" href="portfolio.html#garishtha-infra"><img src="assets/img/portfolio/garishta-infra-640.webp" alt="Garishtha Infra Developers website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Garishtha Infra</span></a>
+                            <a class="fm-shot" href="portfolio.html#ordering-app"><img src="assets/img/portfolio/ordering-app-640.webp" alt="Order and table QR app" width="640" height="400" loading="lazy" decoding="async"><span>App · Order &amp; Table QR</span></a>
+                            <a class="fm-shot" href="portfolio.html#sabari-studios"><img src="assets/img/portfolio/sabari-studios-640.webp" alt="Sabari Studios website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Sabari Studios</span></a>
+                            <a class="fm-shot" href="portfolio.html#insight-dashboard"><img src="assets/img/portfolio/data-visualization-app-640.webp" alt="Insight dashboard" width="640" height="400" loading="lazy" decoding="async"><span>App · Insight Dashboard</span></a>
+                            <a class="fm-shot" href="portfolio.html#sireeshna-solutions"><img src="assets/img/portfolio/sireeshna-solutions-640.webp" alt="Sireeshna Solutions website" width="640" height="400" loading="lazy" decoding="async"><span>Client · Sireeshna Solutions</span></a>
+                            <a class="fm-shot" href="portfolio.html#ai-chat-assistant"><img src="assets/img/portfolio/ai-chat-assistant-640.webp" alt="WhatsApp AI Assistant" width="640" height="400" loading="lazy" decoding="async"><span>AI Agent · WhatsApp Assistant</span></a>
+                            <a class="fm-shot" href="portfolio.html#kammela-medical"><img src="assets/img/portfolio/kammela-medical-640.webp" alt="Dr. Kammela Medical Center" width="640" height="400" loading="lazy" decoding="async"><span>Client · Dr. Kammela</span></a>
+                        </div>
+                        <div class="fm-bar" aria-hidden="true"><i></i></div>
+                    </div>
+                </section>
+
+                <!-- CH.04 — Why CodeServe: network film, six reasons one at a time, industries marquee -->
+                <section class="fm fm-why" id="ch-why" aria-labelledby="ch-why-t" data-film="assets/img/film/why/" data-frames="60" data-steps="6">
+                    <div class="fm-pin">
+                        <div class="fm-media" style="background-image:url(assets/img/film/why/d/001.webp)"><canvas class="fm-canvas" aria-hidden="true"></canvas><div class="fm-shade"></div></div>
+                        <div class="fm-split">
+                            <div>
+                                <p class="fm-tag"><b>CH.04</b> Why us</p>
+                                <h2 id="ch-why-t">Why businesses choose <em>CodeServe</em></h2>
+                                <p class="fm-count" aria-hidden="true"><b data-count>01</b> / 06</p>
+                            </div>
+                            <ol class="fm-reasons">
+                                <li data-step="0"><b>01</b>Local team in KPHB, Kukatpally — meet us in person or work fully online</li>
+                                <li data-step="1"><b>02</b>Published, fixed prices — websites from ₹9,999</li>
+                                <li data-step="2"><b>03</b>You own everything: domain, hosting and source code in your name</li>
+                                <li data-step="3"><b>04</b>SEO-ready builds with fast pages, structured data and Search Console setup</li>
+                                <li data-step="4"><b>05</b>WhatsApp-first communication with regular progress updates</li>
+                                <li data-step="5"><b>06</b>Free bug-fix support after launch: 15 days for websites, 30 days for apps and AI chatbots</li>
+                            </ol>
+                        </div>
+                        <div class="fm-industries">
+                            <h2>Industries we work with</h2>
+                            <div class="fm-marquee">
+                                <div class="fm-marquee-row">
+                                    <ul>
+                                        <li>Clinics, hospitals and diagnostics</li>
+                                        <li>Real estate developers and builders</li>
+                                        <li>Restaurants, cafés and cloud kitchens</li>
+                                        <li>Schools, colleges and coaching centres</li>
+                                        <li>Retail shops, distributors and D2C brands</li>
+                                        <li>Startups, consultants and professional firms</li>
+                                        <li>Agencies that need a <a href="white-label-web-development.html">white label development partner</a></li>
+                                    </ul>
+                                    <ul aria-hidden="true">
+                                        <li>Clinics, hospitals and diagnostics</li>
+                                        <li>Real estate developers and builders</li>
+                                        <li>Restaurants, cafés and cloud kitchens</li>
+                                        <li>Schools, colleges and coaching centres</li>
+                                        <li>Retail shops, distributors and D2C brands</li>
+                                        <li>Startups, consultants and professional firms</li>
+                                        <li>Agencies that need a <a href="white-label-web-development.html" tabindex="-1">white label development partner</a></li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
-                        <a class="ch-link ch-tunnel-all" href="portfolio.html">View all 17 projects <span aria-hidden="true">↗</span></a>
+                        <div class="fm-bar" aria-hidden="true"><i></i></div>
                     </div>
                 </section>
 
-                <!-- CH.04 — Your turn: circle mask reveal -->
-                <section class="ch ch-mask" id="ch-you" aria-labelledby="ch-you-t">
-                    <div class="ch-pin">
-                        <p class="ch-tag"><b>CH.04</b> Your turn</p>
-                        <div class="ch-mask-img">
-                            <img src="assets/img/codeserve5-1280.webp" srcset="assets/img/codeserve5-640.webp 640w, assets/img/codeserve5-1280.webp 1280w, assets/img/codeserve5.webp 1920w" sizes="100vw" alt="CodeServe team planning a project together" width="1920" height="1280" loading="lazy" decoding="async">
+                <!-- CH.05 — Your turn: the city film opens out of a circle -->
+                <section class="fm fm-you" id="ch-you" aria-labelledby="ch-you-t" data-film="assets/img/film/city/" data-frames="60">
+                    <div class="fm-pin">
+                        <div class="fm-media" style="background-image:url(assets/img/film/city/d/001.webp)"><canvas class="fm-canvas" aria-hidden="true"></canvas><div class="fm-shade"></div></div>
+                        <div class="fm-you-copy">
+                            <p class="fm-you-k"><b class="fm-tag-b">CH.05</b> Have a vision for your business?</p>
+                            <h2 id="ch-you-t">Let's build it <em>together.</em></h2>
+                            <p class="fm-you-p">You need more than a pretty brochure — you need a growth engine. We architect solutions with one objective: to make you the strongest name in your industry.</p>
+                            <a class="fm-link fm-link-main" href="contact.html">Start your project <span aria-hidden="true">↗</span></a>
                         </div>
-                        <div class="ch-you-copy">
-                            <p class="ch-you-k">Have a vision for your business?</p>
-                            <h2 id="ch-you-t" class="ch-big"><span class="ch-line"><span>Let's build it</span></span><span class="ch-line"><span><em>together.</em></span></span></h2>
-                            <p class="ch-you-p">You need more than a pretty brochure — you need a growth engine. We architect solutions with one objective: to make you the strongest name in your industry.</p>
-                            <a class="ch-cta" href="contact.html">Start your project <span aria-hidden="true">↗</span></a>
-                        </div>
+                        <div class="fm-bar" aria-hidden="true"><i></i></div>
                     </div>
                 </section>
                 <!-- ========== End Chapters ========== -->
@@ -1423,35 +1476,6 @@
                     </div>
                 </section>
 
-                <section class="cs-section">
-                    <div class="cs-container">
-                        <div class="cs-grid">
-                            <div>
-                                <h2>Why businesses choose CodeServe</h2>
-                                <ul class="cs-checklist">
-                                    <li>Local team in KPHB, Kukatpally — meet us in person or work fully online</li>
-                                    <li>Published, fixed prices — websites from ₹9,999</li>
-                                    <li>You own everything: domain, hosting and source code in your name</li>
-                                    <li>SEO-ready builds with fast pages, structured data and Search Console setup</li>
-                                    <li>WhatsApp-first communication with regular progress updates</li>
-                                    <li>Free bug-fix support after launch: 15 days for websites, 30 days for apps and AI chatbots</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h2>Industries we work with</h2>
-                                <ul class="cs-checklist">
-                                    <li>Clinics, hospitals and diagnostics</li>
-                                    <li>Real estate developers and builders</li>
-                                    <li>Restaurants, cafés and cloud kitchens</li>
-                                    <li>Schools, colleges and coaching centres</li>
-                                    <li>Retail shops, distributors and D2C brands</li>
-                                    <li>Startups, consultants and professional firms</li>
-                                    <li>Agencies that need a <a href="white-label-web-development.html">white label development partner</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 <section class="cs-section cs-section-soft">
                     <div class="cs-container">
@@ -1695,7 +1719,7 @@
     <script src="assets/js/plugins/dsn-grid.min.js"></script>
     <script src="assets/js/custom.js?v=6"></script>
     <script src="assets/js/hero-seq.js?v=1"></script>
-    <script src="assets/js/chapters.js?v=1"></script>
+    <script src="assets/js/film.js?v=1"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
