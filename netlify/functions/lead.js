@@ -36,10 +36,13 @@ const oneLine = (s, max) => String(s || '').replace(/[\r\n\t\0]+/g, ' ').trim().
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+let lastSheetError = '';
 async function saveToSheet(payload) {
+  lastSheetError = '';
   const url = process.env.LEADS_SHEET_URL;
   if (!url) {
     console.error('Pengu: LEADS_SHEET_URL is not set in Netlify.');
+    lastSheetError = 'LEADS_SHEET_URL not set';
     return false;
   }
   try {
@@ -52,11 +55,13 @@ async function saveToSheet(payload) {
     const text = await res.text();
     if (!res.ok || !/"ok"\s*:\s*true/.test(text)) {
       console.error('Pengu: sheet did not accept the row:', res.status, text.slice(0, 200));
+      lastSheetError = res.status + ' ' + text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 120);
       return false;
     }
     return true;
   } catch (err) {
     console.error('Pengu: sheet request failed:', err && err.message);
+    lastSheetError = 'request failed: ' + (err && err.message);
     return false;
   }
 }
@@ -128,8 +133,8 @@ exports.handler = async (event) => {
   if (type === 'unanswered') {
     const question = oneLine(data.question, LIMITS.question);
     if (!question) return reply(400, { ok: false, error: 'Empty question' });
-    await saveToSheet({ type, question, page });
-    return reply(200, { ok: true });
+    const sheet = await saveToSheet({ type, question, page });
+    return reply(200, { ok: true, sheet, sheetError: sheet ? undefined : lastSheetError });
   }
 
   const lead = {
@@ -149,5 +154,5 @@ exports.handler = async (event) => {
   // Save and email in parallel; the lead is safe if either one works.
   const [saved, emailed] = await Promise.all([saveToSheet({ type, ...lead }), emailLead(lead)]);
   if (!saved && !emailed) return reply(502, { ok: false, error: 'Could not save' });
-  return reply(200, { ok: true });
+  return reply(200, { ok: true, sheet: saved, email: emailed });
 };
