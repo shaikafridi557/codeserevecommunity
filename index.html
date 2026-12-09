@@ -716,7 +716,7 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="assets/css/story.css?v=1">
+    <link rel="stylesheet" href="assets/css/hero-seq.css?v=1">
     <link rel="stylesheet" href="assets/css/chapters.css?v=1">
     <!--cs:webpage-ld--><script type="application/ld+json">
 {
@@ -880,104 +880,55 @@
         </header>
         <!-- ========== End Menu ========== -->
         <div id="dsn-scrollbar">
-                        <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('st-js');setTimeout(function(){if(!window.stReady)document.documentElement.classList.remove('st-js')},6000)}</script>
-<!-- ========== Story Hero (scroll-driven "film": Chaos → Code → Calm) — assets/css/story.css + assets/js/story.js ========== -->
-            <section class="st" id="story" aria-label="The CodeServe story">
-                <div class="st-pin">
-                    <div class="st-stage">
-                        <div class="st-grain" aria-hidden="true"></div>
-                        <div class="st-glow" aria-hidden="true"></div>
+            <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('hs-js')</script>
+<!-- ========== Hero: scroll-scrubbed film (assets/css/hero-seq.css + assets/js/hero-seq.js) ========== -->
+            <section class="hs" id="hero" aria-label="CodeServe Community">
+                <div class="hs-pin">
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="assets/img/hero-seq/m/001.webp">
+                        <img class="hs-poster" src="assets/img/hero-seq/d/001.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+                    </picture>
+                    <canvas class="hs-canvas" aria-hidden="true"></canvas>
+                    <div class="hs-shade" aria-hidden="true"></div>
+                    <div class="hs-grain" aria-hidden="true"></div>
 
-                        <div class="st-shade" aria-hidden="true"></div>
-                        <!-- scene captions -->
-                        <p class="st-cap st-cap-1" aria-hidden="true"><span class="st-line"><span>Every business</span></span><span class="st-line"><span>has a <em>story.</em></span></span></p>
-                        <p class="st-cap st-cap-2" aria-hidden="true"><span class="st-line"><span>Missed calls. Lost orders.</span></span><span class="st-line"><span><em>Endless spreadsheets.</em></span></span></p>
-                        <p class="st-cap st-cap-3" aria-hidden="true"><span class="st-line"><span>Then we write</span></span><span class="st-line"><span>the <em>next chapter.</em></span></span></p>
-                        <p class="st-cap st-cap-4" aria-hidden="true"><span class="st-line"><span>Websites. Apps. AI agents.</span></span><span class="st-line"><span><em>One calm system.</em></span></span></p>
-
-                        <!-- scene 2: chaos -->
-                        <div class="st-chaos" aria-hidden="true">
-                            <div class="st-note st-n-wa" data-t="0"><b>WhatsApp</b><span>"Is this still available??"</span><i>12 unread</i></div>
-                            <div class="st-note st-n-call" data-t="1"><b>Missed call (3)</b><span>Unknown number · 10:42 PM</span></div>
-                            <div class="st-note st-n-order" data-t="2"><b>Order #212</b><span>"Where is my order?"</span></div>
-                            <div class="st-note st-n-xls" data-t="3"><b>sales_FINAL_v7.xlsx</b><span>Last edited 3 weeks ago</span></div>
-                            <div class="st-note st-n-sticky" data-t="4"><b>call back Ravi!!</b><span>re: quotation</span></div>
-                            <div class="st-note st-n-mail" data-t="5"><b>Inbox (48)</b><span>Invoice overdue · Re: Re: Re:</span></div>
-                            <div class="st-note st-n-wa2" data-t="0"><b>WhatsApp</b><span>"Hello? Anyone there?"</span></div>
-                            <div class="st-note st-n-cal" data-t="4"><b>Double booked</b><span>Tue 11:00 · 2 customers</span></div>
+                    <div class="hs-beat hs-b1">
+                        <h1 class="hs-eyebrow">Website Development &amp; AI Automation Company in Hyderabad</h1>
+                        <p class="hs-title"><span><span>Engineered</span></span><span><span><em>for growth.</em></span></span></p>
+                        <p class="hs-sub">Websites that bring enquiries, software that saves hours and AI agents that work while you sleep, designed and built in KPHB, Hyderabad.</p>
+                        <div class="hs-ctas">
+                            <a class="hs-btn hs-btn-main" href="contact.html">Start a project <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                            <a class="hs-btn" href="portfolio.html">See our work</a>
                         </div>
-
-                        <!-- scene 3: code -->
-                        <div class="st-code" aria-hidden="true">
-                            <pre><span class="st-l"><i>01</i><b class="k">const</b> business = <b class="f">listen</b>(customers);</span>
-<span class="st-l"><i>02</i><b class="k">on</b>(<b class="s">'whatsapp'</b>, msg =&gt; ai.<b class="f">reply</b>(msg));</span>
-<span class="st-l"><i>03</i><b class="k">on</b>(<b class="s">'order'</b>, o =&gt; kitchen.<b class="f">notify</b>(o));</span>
-<span class="st-l"><i>04</i>bookings.<b class="f">remind</b>({ before: <b class="n">'2h'</b> });</span>
-<span class="st-l"><i>05</i>sheets.<b class="f">replaceWith</b>(dashboard);</span>
-<span class="st-l"><i>06</i>leads.<b class="f">follow</b>(<b class="k">until</b>: <b class="s">'closed'</b>);</span>
-<span class="st-l"><i>07</i>website.<b class="f">rank</b>(<b class="s">'Hyderabad'</b>);</span>
-<span class="st-l"><i>08</i><b class="k">return</b> <b class="f">calm</b>();</span></pre>
-                        </div>
-
-                        <!-- scenes 4–5: device whose screen is the calm dashboard -->
-                        <div class="st-device" aria-hidden="true">
-                            <div class="st-laptop">
-                                <div class="st-bezel">
-                                    <div class="st-screen">
-                                        <div class="st-dash">
-                                            <div class="st-tile st-t0"><small>Chats answered</small><strong>318</strong><em>replies in 3 sec</em></div>
-                                            <div class="st-tile st-t1"><small>Calls missed</small><strong>0</strong><em>AI took them</em></div>
-                                            <div class="st-tile st-t2"><small>Orders today</small><strong>128</strong><em>all on track</em></div>
-                                            <div class="st-tile st-t3 st-chart"><small>Revenue · this month</small><span class="st-bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:46%"></i><i style="--h:64%"></i><i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:70%"></i><i style="--h:92%"></i></span></div>
-                                            <div class="st-tile st-t4"><small>Follow-ups</small><strong>42</strong><em>sent automatically</em></div>
-                                            <div class="st-tile st-t5"><small>Bookings</small><strong>36</strong><em>reminders on</em></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="st-base"></div>
-                            </div>
-                            <div class="st-phone">
-                                <div class="st-phone-in">
-                                    <span class="st-bubble st-b-in">Is the table for 4 free tonight?</span>
-                                    <span class="st-bubble st-b-out">Yes! 8:30 PM is free. Shall I book it? ✓</span>
-                                    <span class="st-bubble st-b-in">Yes please</span>
-                                    <span class="st-bubble st-b-out st-b-ok">Booked ✓ See you at 8:30</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- scene 5: our work flying in -->
-                        <div class="st-cards" aria-hidden="true">
-                            <img class="st-card st-c1" src="assets/img/portfolio/ai-lead-agent-640.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
-                            <img class="st-card st-c2" src="assets/img/portfolio/ordering-app-640.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
-                            <img class="st-card st-c3" src="assets/img/portfolio/garishta-infra-640.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
-                        </div>
-
-                        <!-- final frame (real content, readable without JS) -->
-                        <div class="st-final">
-                            <h1 class="st-h1">Website Development &amp; AI Automation Company in Hyderabad</h1>
-                            <p class="st-title"><span class="st-line"><span>Built</span></span><span class="st-line"><span><em>different.</em></span></span></p>
-                            <p class="st-sub">Websites that bring enquiries, software that saves hours and AI agents that work while you sleep — designed and built in KPHB, Hyderabad.</p>
-                            <div class="st-ctas">
-                                <a class="st-btn st-btn-main" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
-                                <a class="st-btn" href="portfolio.html">See our work</a>
-                            </div>
-                        </div>
-
-                        <!-- film UI -->
-                        <div class="st-ui" aria-hidden="true">
-                            <span class="st-scene">SCENE <b>01</b> / 05</span>
-                            <span class="st-rec"><i></i>CODESERVE · HYDERABAD</span>
-                        </div>
-                        <div class="st-bar" aria-hidden="true"><i class="st-fill"></i><span></span><span></span><span></span><span></span><span></span></div>
-                        <div class="st-hint" aria-hidden="true">Scroll to play <span>▶</span></div>
-                        <button type="button" class="st-skip">Skip intro ↓</button>
-                        <div class="st-letterbox st-lb-top" aria-hidden="true"></div>
-                        <div class="st-letterbox st-lb-bot" aria-hidden="true"></div>
                     </div>
+
+                    <div class="hs-beat hs-b2 is-off" aria-hidden="true">
+                        <p class="hs-big"><span style="--i:0">Websites.</span><span style="--i:1">Apps.</span><span style="--i:2"><em>AI agents.</em></span></p>
+                        <p class="hs-note">Strategy, design, code and launch. One team, one roof.</p>
+                    </div>
+
+                    <div class="hs-beat hs-b3 is-off">
+                        <p class="hs-kicker">Why businesses in Hyderabad choose us</p>
+                        <ul class="hs-facts">
+                            <li><b>7 days</b><span>to launch a Starter website</span></li>
+                            <li><b>₹9,999</b><span>websites from, no hidden costs</span></li>
+                            <li><b>₹0</b><span>advance on websites up to ₹34,999</span></li>
+                            <li><b>3</b><span>languages: English, Hindi, Telugu</span></li>
+                        </ul>
+                        <div class="hs-ctas">
+                            <a class="hs-btn hs-btn-main" href="contact.html">Get a free quote <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                            <a class="hs-btn" href="pricing.html">See pricing</a>
+                        </div>
+                    </div>
+
+                    <div class="hs-ui" aria-hidden="true">
+                        <span class="hs-count"><b>00</b> / 100</span>
+                        <span class="hs-scroll">Scroll<i></i></span>
+                    </div>
+                    <div class="hs-progress" aria-hidden="true"><i></i></div>
                 </div>
             </section>
-            <!-- ========== End Story Hero ========== -->
+            <!-- ========== End Hero ========== -->
 
 
             <div id="page_wrapper" class="wrapper">
@@ -1742,8 +1693,8 @@
     <script src="assets/js/jquery-3.1.1.min.js"></script>
     <script src="assets/js/plugins.min.js"></script>
     <script src="assets/js/plugins/dsn-grid.min.js"></script>
-    <script src="assets/js/custom.js?v=5"></script>
-    <script src="assets/js/story.js?v=2"></script>
+    <script src="assets/js/custom.js?v=6"></script>
+    <script src="assets/js/hero-seq.js?v=1"></script>
     <script src="assets/js/chapters.js?v=1"></script>
 
     <script>
@@ -1868,8 +1819,8 @@
     </script>
 
 
-<link rel="stylesheet" href="assets/css/cody.css?v=2">
-<script src="assets/js/cody.js?v=2" defer></script>
+<link rel="stylesheet" href="assets/css/cody.css?v=3">
+<script src="assets/js/cody.js?v=3" defer></script>
 <script src="assets/js/promo.js?v=1" defer></script>
 <script src="assets/js/seasonal.js?v=1" defer></script>
 </body>
