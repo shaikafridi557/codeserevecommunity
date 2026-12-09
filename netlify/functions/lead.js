@@ -1,4 +1,4 @@
-// Pengu chatbot server: receives a lead (or a question Pengu could not answer) from assets/js/pengu.js,
+// Cody chatbot server: receives a lead (or a question Cody could not answer) from assets/js/cody.js,
 // saves it to the "CodeServe Leads" Google Sheet through a Google Apps Script web app, and emails new
 // leads to the CodeServe inbox through Zoho Mail SMTP.
 //
@@ -41,7 +41,7 @@ async function saveToSheet(payload) {
   lastSheetError = '';
   const url = process.env.LEADS_SHEET_URL;
   if (!url) {
-    console.error('Pengu: LEADS_SHEET_URL is not set in Netlify.');
+    console.error('Cody: LEADS_SHEET_URL is not set in Netlify.');
     lastSheetError = 'LEADS_SHEET_URL not set';
     return false;
   }
@@ -54,13 +54,13 @@ async function saveToSheet(payload) {
     });
     const text = await res.text();
     if (!res.ok || !/"ok"\s*:\s*true/.test(text)) {
-      console.error('Pengu: sheet did not accept the row:', res.status, text.slice(0, 200));
+      console.error('Cody: sheet did not accept the row:', res.status, text.slice(0, 200));
       lastSheetError = res.status + ' ' + text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 120);
       return false;
     }
     return true;
   } catch (err) {
-    console.error('Pengu: sheet request failed:', err && err.message);
+    console.error('Cody: sheet request failed:', err && err.message);
     lastSheetError = 'request failed: ' + (err && err.message);
     return false;
   }
@@ -70,7 +70,7 @@ async function emailLead(lead) {
   const user = process.env.ZOHO_SMTP_USER;
   const pass = process.env.ZOHO_SMTP_PASS;
   if (!user || !pass) {
-    console.error('Pengu: ZOHO_SMTP_USER / ZOHO_SMTP_PASS are not set in Netlify.');
+    console.error('Cody: ZOHO_SMTP_USER / ZOHO_SMTP_PASS are not set in Netlify.');
     return false;
   }
   const rows = [
@@ -79,11 +79,11 @@ async function emailLead(lead) {
     ['Page', lead.page || '-'],
   ];
   const waNumber = lead.phone.replace(/\D/g, '');
-  const text = 'New lead from Pengu (website chatbot)\n\n' + rows.map(r => r[0] + ': ' + r[1]).join('\n') +
+  const text = 'New lead from Cody (website chatbot)\n\n' + rows.map(r => r[0] + ': ' + r[1]).join('\n') +
     '\n\nReply on WhatsApp: https://wa.me/' + waNumber;
   const html =
     '<div style="font-family:Segoe UI,Arial,sans-serif;max-width:560px;margin:auto;border:1px solid #E6E8EF;border-radius:12px;overflow:hidden">' +
-    '<div style="background:#07080C;color:#fff;padding:18px 22px;font-size:18px;font-weight:700">New lead from Pengu <span style="color:#C8FF3E">●</span></div>' +
+    '<div style="background:#07080C;color:#fff;padding:18px 22px;font-size:18px;font-weight:700">New lead from Cody <span style="color:#C8FF3E">●</span></div>' +
     '<table style="width:100%;border-collapse:collapse;font-size:14px;color:#1A1D27">' +
     rows.map(r => '<tr><td style="padding:10px 22px;border-bottom:1px solid #E6E8EF;color:#6B7280;width:110px">' + esc(r[0]) +
       '</td><td style="padding:10px 22px;border-bottom:1px solid #E6E8EF">' + esc(r[1]) + '</td></tr>').join('') +
@@ -95,7 +95,7 @@ async function emailLead(lead) {
       host: process.env.ZOHO_SMTP_HOST || 'smtp.zoho.in', port: 465, secure: true, auth: { user, pass },
     });
     const mail = {
-      from: `"Pengu · CodeServe Website" <${user}>`,
+      from: `"Cody · CodeServe Website" <${user}>`,
       to: process.env.ENQUIRY_TO || user,
       subject: `New chatbot lead: ${lead.name} (${lead.requirement.slice(0, 50)})`,
       text, html,
@@ -104,7 +104,7 @@ async function emailLead(lead) {
     await transporter.sendMail(mail);
     return true;
   } catch (err) {
-    console.error('Pengu: email failed:', err && err.message);
+    console.error('Cody: email failed:', err && err.message);
     return false;
   }
 }

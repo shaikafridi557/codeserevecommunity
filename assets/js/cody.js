@@ -1,12 +1,12 @@
-/* Pengu: CodeServe's rule-based website assistant (no AI service, no API key).
+/* Cody: CodeServe's rule-based website assistant (no AI service, no API key).
  * Answers from the knowledge base below, guides visitors with buttons, and saves leads through
  * /.netlify/functions/lead (Google Sheet + email). Questions it can't answer are logged too.
  * To add an answer: add an entry to KB with keywords (k) and the answer (a). Optional: links (l), buttons (b).
  */
 (function () {
   'use strict';
-  if (window.__pengu) return;
-  window.__pengu = true;
+  if (window.__cody) return;
+  window.__cody = true;
 
   var WA = '918186841086';
   var PHONE = '+91 81868 41086';
@@ -21,7 +21,7 @@
     { id: 'website', k: 'price website site webpage web page landing portfolio business static wordpress develop development', a: 'A professional website starts at <b>₹9,999</b>: mobile-friendly, fast, SEO-ready, with WhatsApp and contact buttons. A Starter site takes about <b>7 days</b>, a Business site <b>10–14 days</b>, once we have your logo, text and photos.', l: [['Website development', 'website-development.html']], b: ['Get a free quote', 'Payment terms'] },
     { id: 'ecom', k: 'price ecommerce e-commerce online store shop sell selling products cart checkout shopify woocommerce payment gateway razorpay upi', a: 'A complete online store costs <b>₹34,999</b>: up to 50 products, Razorpay / UPI / card payments, cart &amp; checkout, shipping and coupons, WhatsApp order alerts and product SEO. Delivered in <b>15–21 days</b>.', l: [['E-commerce websites', 'ecommerce-website-development.html']], b: ['Get a free quote'] },
     { id: 'app', k: 'price app apps mobile android ios iphone flutter react native playstore play store appstore application', a: 'We build Android and iOS apps with <b>Flutter</b> or <b>React Native</b>, including design, admin panel, payments and Play Store / App Store publishing. Apps start from <b>₹74,999</b>; a simple MVP takes about <b>6–10 weeks</b>, with 30 days of free support.', l: [['Mobile app development', 'mobile-app-development.html']], b: ['Get a free quote'] },
-    { id: 'chatbot', k: 'price chatbot chat bot ai artificial intelligence assistant gpt automation automate', a: 'An <b>AI website chatbot</b> trained on your business costs <b>₹15,000</b>. We also automate tasks with AI (lead follow-ups, reports, document processing). You are talking to a simple bot right now 🐧', l: [['AI chatbots', 'ai-chatbot-development.html'], ['AI automation', 'ai-automation-services.html']], b: ['Get a free quote'] },
+    { id: 'chatbot', k: 'price chatbot chat bot ai artificial intelligence assistant gpt automation automate', a: 'An <b>AI website chatbot</b> trained on your business costs <b>₹15,000</b>. We also automate tasks with AI (lead follow-ups, reports, document processing). You are talking to a simple bot right now 🤖', l: [['AI chatbots', 'ai-chatbot-development.html'], ['AI automation', 'ai-automation-services.html']], b: ['Get a free quote'] },
     { id: 'whatsapp', k: 'price whatsapp automation broadcast bulk messages api auto reply business catalog', a: 'WhatsApp automation starts at <b>₹7,999</b> setup: auto-replies, order and booking alerts, broadcasts and catalog using the official WhatsApp Business API. Setup takes about <b>3–7 days</b> after Meta verification.', l: [['WhatsApp automation', 'whatsapp-automation.html']], b: ['Get a free quote'] },
     { id: 'webapp', k: 'price software custom web app application crm erp portal dashboard saas system management', a: 'Custom web apps, portals and CRMs start from <b>₹49,999</b>. A focused app usually takes <b>4–8 weeks</b>; bigger systems are delivered in stages.', l: [['Custom software', 'custom-software-development.html']], b: ['Get a free quote'] },
     { id: 'billing', k: 'price billing invoice invoicing gst pos inventory stock accounting', a: 'We build billing, GST invoicing, inventory and POS software for shops and businesses. A focused billing app takes about <b>4–6 weeks</b>; we quote after understanding your workflow.', l: [['Billing software', 'billing-software-development.html']], b: ['Get a free quote'] },
@@ -40,9 +40,9 @@
     { id: 'start', k: 'start started begin process steps how work consultation free consult call meeting', a: 'Simple: 1) tell us what you need, 2) we share a plan, timeline and quote (free consultation, no obligation), 3) we design and build with regular updates, 4) you approve the preview and we go live.', b: ['Get a free quote'] },
     { id: 'startup', k: 'startup startups small business smb shop local new', a: 'Yes! We love working with startups and small businesses, with affordable packages and no advance for websites up to ₹34,999 during our launch offer.', b: ['Prices', 'Get a free quote'] },
     { id: 'lang', k: 'telugu hindi language languages english speak', a: 'We speak <b>English, Hindi and Telugu</b>, so talk to us in whichever you prefer.' },
-    { id: 'hi', k: 'hi hello hey hii helo namaste namaskaram good morning evening afternoon yo', a: 'Hello! 👋 I\'m Pengu. Ask me about our services, prices or timelines, or get a free quote.', b: ['Services', 'Prices', 'Get a free quote'] },
-    { id: 'thanks', k: 'thanks thank thankyou thx ok okay great cool nice super awesome bye', a: 'Happy to help! 🐧 Anything else? You can also get a free quote in under a minute.', b: ['Get a free quote'] },
-    { id: 'who', k: 'who are you pengu bot robot name', a: 'I\'m <b>Pengu</b> 🐧, CodeServe Community\'s helper. CodeServe is a web, app and AI development team in Kukatpally, Hyderabad.' },
+    { id: 'hi', k: 'hi hello hey hii helo namaste namaskaram good morning evening afternoon yo', a: 'Hello! 👋 I\'m Cody. Ask me about our services, prices or timelines, or get a free quote.', b: ['Services', 'Prices', 'Get a free quote'] },
+    { id: 'thanks', k: 'thanks thank thankyou thx ok okay great cool nice super awesome bye', a: 'Happy to help! 🤖 Anything else? You can also get a free quote in under a minute.', b: ['Get a free quote'] },
+    { id: 'who', k: 'who are you cody codey bot robot name', a: 'I\'m <b>Cody</b> 🤖, CodeServe Community\'s helper. CodeServe is a web, app and AI development team in Kukatpally, Hyderabad.' },
   ];
 
   // Chip label → KB id, or a special action.
@@ -87,7 +87,9 @@
   }
 
   // ---------- UI ----------
-  var PENGUIN = '<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="36" rx="21" ry="24" fill="#10131c"/><ellipse cx="32" cy="40" rx="14" ry="17" fill="#fff"/><circle cx="24.5" cy="25" r="5.2" fill="#fff"/><circle cx="39.5" cy="25" r="5.2" fill="#fff"/><circle class="pg-eye" cx="25.5" cy="25.5" r="2.6" fill="#10131c"/><circle class="pg-eye" cx="38.5" cy="25.5" r="2.6" fill="#10131c"/><path d="M27 31 L37 31 L32 37 Z" fill="#ff9f1c"/><ellipse cx="23" cy="59" rx="6" ry="2.6" fill="#ff9f1c"/><ellipse cx="41" cy="59" rx="6" ry="2.6" fill="#ff9f1c"/><path class="pg-wing" d="M11 34 Q4 44 12 50 Q14 42 15 36 Z" fill="#10131c"/><path d="M53 34 Q60 44 52 50 Q50 42 49 36 Z" fill="#10131c"/><path d="M14 18 Q32 2 50 18 Q41 13 32 13 Q23 13 14 18 Z" fill="#c8ff3e"/></svg>';
+  var SRC = (document.currentScript && document.currentScript.src) || '/assets/js/cody.js';
+  var IMG = SRC.replace(/js\/cody\.js.*$/, 'img/cody/cody.webp');
+  var FACE = '<img src="' + IMG + '" alt="" width="256" height="256" decoding="async" draggable="false">';
 
   var root, body, input, form, panel, launcher, busy = false, flow = null, opened = false;
 
@@ -99,29 +101,34 @@
     var old = document.getElementById('whatsapp-chat');
     if (old) old.remove();
 
-    root = el('div', 'pengu');
+    root = el('div', 'cody');
+    root.style.setProperty('--cody-face', 'url("' + IMG + '")');
     root.innerHTML =
-      '<button class="pengu-launch" type="button" aria-label="Chat with Pengu, CodeServe assistant" aria-expanded="false">' + PENGUIN +
-      '<span class="pengu-bubble">Hi! Need a website? Ask me 👋</span></button>' +
-      '<section class="pengu-panel" role="dialog" aria-label="Pengu chat" aria-hidden="true">' +
-      '<header class="pengu-head"><span class="pengu-ava">' + PENGUIN + '</span><span class="pengu-title"><b>Pengu</b><small><i></i>CodeServe assistant · replies instantly</small></span>' +
-      '<button class="pengu-x" type="button" aria-label="Close chat">×</button></header>' +
-      '<div class="pengu-body" aria-live="polite"></div>' +
-      '<form class="pengu-input" autocomplete="off"><input type="text" name="q" maxlength="300" placeholder="Ask about prices, apps, timelines…" aria-label="Type your message">' +
-      '<input type="text" name="website" class="pengu-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+      '<button class="cody-launch" type="button" aria-label="Chat with Cody, CodeServe assistant" aria-expanded="false">' +
+      '<span class="cody-halo"></span><span class="cody-bot">' + FACE + '</span><span class="cody-shadow"></span>' +
+      '<span class="cody-bubble"><b>Hi, I&#39;m Cody!</b> Need a website or app? Ask me 👋</span></button>' +
+      '<section class="cody-panel" role="dialog" aria-label="Chat with Cody" aria-hidden="true" data-lenis-prevent>' +
+      '<div class="cody-aurora" aria-hidden="true"><i></i><i></i><i></i></div>' +
+      '<header class="cody-head"><span class="cody-hero">' + FACE + '</span>' +
+      '<span class="cody-title"><b>Cody</b><small><i></i>CodeServe assistant · online</small></span>' +
+      '<button class="cody-x" type="button" aria-label="Close chat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>' +
+      '<div class="cody-body" aria-live="polite"></div>' +
+      '<form class="cody-input" autocomplete="off"><input type="text" name="q" maxlength="300" placeholder="Ask Cody anything…" aria-label="Type your message">' +
+      '<input type="text" name="website" class="cody-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M3 20l18-8L3 4v6l12 2-12 2z" fill="currentColor"/></svg></button></form>' +
-      '<div class="pengu-foot">Rule-based assistant · <a href="https://wa.me/' + WA + '" target="_blank" rel="noopener">Talk to a human</a></div>' +
+      '<div class="cody-foot">Instant answers by Cody · <a href="https://wa.me/' + WA + '" target="_blank" rel="noopener">Talk to a human</a></div>' +
       '</section>';
     document.body.appendChild(root);
 
-    launcher = root.querySelector('.pengu-launch');
-    panel = root.querySelector('.pengu-panel');
-    body = root.querySelector('.pengu-body');
-    form = root.querySelector('.pengu-input');
+    launcher = root.querySelector('.cody-launch');
+    panel = root.querySelector('.cody-panel');
+    body = root.querySelector('.cody-body');
+    form = root.querySelector('.cody-input');
     input = form.querySelector('input[name=q]');
 
+    keepScrollInside();
     launcher.addEventListener('click', function () { toggle(); });
-    root.querySelector('.pengu-x').addEventListener('click', function () { toggle(false); });
+    root.querySelector('.cody-x').addEventListener('click', function () { toggle(false); });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var t = input.value.trim();
@@ -134,12 +141,41 @@
 
     // Greeting bubble once per session, after a short delay.
     try {
-      if (!sessionStorage.getItem('pengu-hi')) {
+      if (!sessionStorage.getItem('cody-hi')) {
         setTimeout(function () { if (!opened) root.classList.add('hint'); }, 6000);
         setTimeout(function () { root.classList.remove('hint'); }, 14000);
-        sessionStorage.setItem('pengu-hi', '1');
+        sessionStorage.setItem('cody-hi', '1');
       }
     } catch (e) {}
+  }
+
+  // Scrolling inside the chat must never move the website behind it.
+  function keepScrollInside() {
+    function blocked(target, dy) {
+      if (!body.contains(target)) return true; // header, input, footer: nothing to scroll
+      var max = body.scrollHeight - body.clientHeight;
+      if (max <= 0) return true;
+      return (dy < 0 && body.scrollTop <= 0) || (dy > 0 && body.scrollTop >= max - 1);
+    }
+    panel.addEventListener('wheel', function (e) {
+      e.stopPropagation();
+      if (blocked(e.target, e.deltaY)) e.preventDefault();
+    }, { passive: false });
+    var startY = 0;
+    panel.addEventListener('touchstart', function (e) { startY = e.touches[0].clientY; e.stopPropagation(); }, { passive: true });
+    panel.addEventListener('touchmove', function (e) {
+      e.stopPropagation();
+      var dy = startY - e.touches[0].clientY;
+      if (blocked(e.target, dy)) e.preventDefault();
+    }, { passive: false });
+  }
+
+  // On phones the chat covers the screen, so pause the page while it is open.
+  function lockPage(lock) {
+    if (!window.matchMedia('(max-width: 600px)').matches) return;
+    var lenis = window.csLenis;
+    if (lenis) try { lock ? lenis.stop() : lenis.start(); } catch (e) {}
+    document.documentElement.classList.toggle('cody-lock', lock);
   }
 
   function toggle(force) {
@@ -148,9 +184,10 @@
     root.classList.remove('hint');
     launcher.setAttribute('aria-expanded', open);
     panel.setAttribute('aria-hidden', !open);
+    lockPage(open);
     if (open && !opened) {
       opened = true;
-      bot('Hi! I\'m <b>Pengu</b> 🐧, CodeServe\'s assistant. I can tell you about our services, prices and timelines, or get you a <b>free quote</b>. What would you like?', null, MENU);
+      bot('Hey! I\'m <b>Cody</b> 🤖, CodeServe\'s assistant. I can tell you about our services, prices and timelines, or get you a <b>free quote</b>. What would you like?', null, MENU);
     }
     if (open && window.matchMedia('(min-width: 768px)').matches) setTimeout(function () { input.focus(); }, 250);
   }
@@ -223,7 +260,7 @@
   ];
 
   function startLead() {
-    try { if (localStorage.getItem('pengu-lead')) {
+    try { if (localStorage.getItem('cody-lead')) {
       return bot('We already have your details and will reach out soon. Want to add something or speed it up?', null, ['Chat on WhatsApp', 'Send another request', 'Main menu']);
     } } catch (e) {}
     flow = { i: 0, d: {} };
@@ -236,7 +273,7 @@
   }
   function flowStep(t) {
     var s = STEPS[flow.i], v = t.trim();
-    if (/^cancel$/i.test(v)) { flow = null; input.placeholder = 'Ask about prices, apps, timelines…'; return bot('No problem, cancelled. Anything else?', null, MENU); }
+    if (/^cancel$/i.test(v)) { flow = null; input.placeholder = 'Ask Cody anything…'; return bot('No problem, cancelled. Anything else?', null, MENU); }
     if (s.key === 'name') {
       if (v.length < 2 || /\d{4,}/.test(v)) return bot('Please type your name 🙂', null, ['Cancel']);
       v = v.replace(/^(my name is|i am|i'm|this is)\s+/i, '').slice(0, 100);
@@ -261,7 +298,7 @@
 
   function submitLead(d) {
     flow = null;
-    input.placeholder = 'Ask about prices, apps, timelines…';
+    input.placeholder = 'Ask Cody anything…';
     busy = true;
     var typing = el('div', 'pg-msg pg-bot pg-typing', '<span></span><span></span><span></span>');
     body.appendChild(typing); scroll();
@@ -270,8 +307,8 @@
     send(payload).then(function (ok) {
       typing.remove(); busy = false;
       if (ok) {
-        try { localStorage.setItem('pengu-lead', String(Date.now())); } catch (e) {}
-        if (window.gtag) try { window.gtag('event', 'generate_lead', { method: 'pengu_chatbot' }); } catch (e) {}
+        try { localStorage.setItem('cody-lead', String(Date.now())); } catch (e) {}
+        if (window.gtag) try { window.gtag('event', 'generate_lead', { method: 'cody_chatbot' }); } catch (e) {}
         bot('Thank you, ' + escText(d.name.split(' ')[0]) + '! 🎉 Our team will WhatsApp you at <b>' + escText(d.phone) + '</b> shortly (usually within a few hours). Want to chat right away?', null, ['Chat on WhatsApp', 'Main menu'], 200);
       } else {
         bot('Sorry, I couldn\'t send that just now 😕 Tap below to send the same details to us on WhatsApp instead.', null, ['Send on WhatsApp', 'Main menu'], 200);
@@ -283,7 +320,7 @@
   var baseHandle = handle;
   handle = function (t, chip) {
     if (t === 'Send on WhatsApp') { openWhatsApp(pendingWa); return bot('Opening WhatsApp…', null, ['Main menu']); }
-    if (t === 'Send another request') { try { localStorage.removeItem('pengu-lead'); } catch (e) {} return startLead(); }
+    if (t === 'Send another request') { try { localStorage.removeItem('cody-lead'); } catch (e) {} return startLead(); }
     return baseHandle(t, chip);
   };
 
