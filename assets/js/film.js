@@ -26,6 +26,9 @@
       items: [].slice.call(sec.querySelectorAll('[data-step]')),
       count: sec.querySelector('[data-count]'),
       track: sec.querySelector('[data-track]'),
+      hud: sec.querySelector('[data-frame]'),
+      zoom: mobile ? 1 : +sec.getAttribute('data-zoom') || 1,
+      focus: ((mobile ? sec.getAttribute('data-focus-m') : sec.getAttribute('data-focus')) || '0.5 0.5').split(' ').map(Number),
       frames: [], ok: [], loading: false, near: false,
       target: 0, cur: 0, drawn: '', step: -1, w: 0, h: 0
     };
@@ -73,12 +76,13 @@
     if (!f.ctx) return;
     var i = nearest(f, Math.min(f.n - 1, Math.round(f.cur * (f.n - 1))));
     if (i < 0) return;
-    var zoom = 1.1 - f.cur * 0.1, key = i + ':' + zoom.toFixed(3);
+    var zoom = f.zoom * (1.1 - f.cur * 0.1), key = i + ':' + zoom.toFixed(3);
     if (key === f.drawn) return;
     f.drawn = key;
     var img = f.frames[i], iw = img.naturalWidth, ih = img.naturalHeight;
     var s = Math.max(f.w / iw, f.h / ih) * zoom, dw = iw * s, dh = ih * s;
-    f.ctx.drawImage(img, (f.w - dw) / 2, (f.h - dh) / 2, dw, dh);
+    f.ctx.drawImage(img, (f.w - dw) * f.focus[0], (f.h - dh) * f.focus[1], dw, dh);
+    if (f.hud) f.hud.textContent = ('00' + (i + 1)).slice(-3);
   }
   function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
   function measure(f) {

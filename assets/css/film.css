@@ -83,7 +83,7 @@
 .fm-ticks li.is-past { background: var(--ink); }
 
 /* --------------------------------------------------------------- CH.03 proof */
-.fm-proof { --len: 280vh; --dark: .58; }
+.fm-proof { --len: 280vh; --dark: .42; }
 .fm-proof .fm-pin { justify-content: center; }
 .fm-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 5vh; }
 .fm-head .fm-link { margin-top: 0; }
@@ -111,7 +111,7 @@
 .fm-js .fm-reasons li.is-past { transform: translateY(-40px); }
 .fm-js .fm-reasons li.is-on { opacity: 1; visibility: visible; filter: none; transform: none; transition: opacity .7s var(--ease), transform .9s var(--ease), filter .7s var(--ease), visibility 0s; }
 .fm-industries { margin-top: 8vh; border-top: 1px solid var(--line); padding-top: 22px; }
-.fm .fm-industries h2 { font-size: 11.5px; font: 500 11.5px/1.4 var(--mono); letter-spacing: .14em; color: var(--dim); margin-bottom: 18px; }
+.fm.fm-why .fm-industries h2 { font-size: 11.5px; font: 500 11.5px/1.4 var(--mono); letter-spacing: .14em; color: var(--dim); margin-bottom: 18px; }
 .fm-marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .fm-marquee-row { display: flex; width: max-content; animation: fm-marquee 38s linear infinite; }
 .fm-marquee:hover .fm-marquee-row { animation-play-state: paused; }
@@ -126,7 +126,7 @@ html:not(.fm-js) .fm-marquee ul { flex-wrap: wrap; }
 @keyframes fm-marquee { to { transform: translateX(-50%); } }
 
 /* --------------------------------------------------------------- CH.05 your turn: the film opens from a circle */
-.fm-you { --len: 210vh; --dark: .5; }
+.fm-you { --len: 210vh; --dark: .4; }
 .fm-you .fm-pin { align-items: center; text-align: center; }
 .fm-js .fm-you .fm-media { clip-path: circle(calc(14% + var(--p) * 75%) at 50% 50%); }
 .fm-you-copy { max-width: 900px; }
@@ -172,4 +172,64 @@ html:not(.fm-js) .fm-marquee ul { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   .fm-marquee-row { animation: none; }
+}
+
+/* ==========================================================================
+   Framed films (CH.01, CH.02, CH.04): the footage plays undimmed inside its own rounded frame,
+   which opens up as the chapter starts; the text sits beside it on solid black.
+   ========================================================================== */
+.fm-framed .fm-media { --o: min(1, calc(var(--p) * 3.2)); left: 51%; right: max(4vw, 24px); top: max(100px, 13vh); bottom: max(60px, 9vh);
+  border-radius: 26px; overflow: hidden; }
+.fm-js .fm-framed .fm-media { clip-path: inset(calc((1 - var(--o)) * 8%) calc((1 - var(--o)) * 11%) round 26px); }
+.fm-flip .fm-media { left: max(4vw, 24px); right: 51%; }
+.fm-framed .fm-shade { background: linear-gradient(180deg, rgba(7, 8, 12, .25) 0%, transparent 22%, transparent 62%, rgba(7, 8, 12, .7) 100%); }
+.fm-hud { position: absolute; z-index: 1; left: 24px; right: 24px; bottom: 20px; display: flex; justify-content: space-between; align-items: center;
+  font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(245, 246, 250, .85); pointer-events: none; }
+.fm-hud span:first-child { display: inline-flex; align-items: center; gap: 10px; }
+.fm-hud i { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 12px var(--lime); animation: fm-blink 1.6s ease-in-out infinite; }
+.fm-hud b { font-weight: 500; color: var(--ink); }
+html:not(.fm-js) .fm-hud span + span { display: none; }
+@keyframes fm-blink { 50% { opacity: .25; } }
+
+.fm-framed .fm-split { grid-template-columns: 1fr 1fr; gap: 0; }
+.fm-framed .fm-split > .fm-text { padding-right: 5vw; }
+.fm-flip .fm-split > .fm-text { grid-column: 2; padding: 0 0 0 5vw; }
+.fm-framed h2 { font-size: clamp(42px, 5.2vw, 100px); }
+.fm-who .fm-mani { margin-top: 36px; }
+.fm-who .fm-mani li { padding: 15px 0; font-size: clamp(16px, 1.25vw, 19px); }
+.fm-js .fm-framed.fm-who h2 { transform: none; }
+
+/* CH.02: the service card overlaps the frame's edge */
+.fm-js .fm-build .fm-cards { justify-self: start; align-self: end; max-width: 430px; margin-left: -9vw; }
+.fm-js .fm-build .fm-card { background: rgba(10, 11, 16, .86); box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .8); }
+
+/* CH.04: reasons beside the frame, industries strip along the bottom */
+.fm-why.fm-framed h2 { font-size: clamp(34px, 3.8vw, 68px); }
+.fm-why .fm-reasons { margin-top: 40px; }
+.fm-js .fm-why .fm-reasons li { font-size: clamp(24px, 2.3vw, 40px); }
+.fm-js .fm-why .fm-media { bottom: calc(9vh + 92px); }
+.fm-js .fm-why .fm-industries { position: absolute; left: max(4vw, 24px); right: max(4vw, 24px); bottom: max(28px, 4vh); margin: 0; padding-top: 16px; }
+.fm-js .fm-why .fm-industries h2 { margin-bottom: 12px; }
+.fm-js .fm-why .fm-split { margin-top: -60px; }
+
+@media (max-width: 991px) {
+  .fm-framed .fm-media, .fm-flip .fm-media { left: 16px; right: 16px; top: 80px; bottom: auto; height: 28vh; border-radius: 18px; }
+  .fm-js .fm-framed .fm-media { clip-path: inset(calc((1 - var(--o)) * 6%) calc((1 - var(--o)) * 6%) round 18px); }
+  .fm-framed .fm-pin { justify-content: flex-start; padding-top: calc(80px + 28vh + 24px); }
+  .fm-framed .fm-split { grid-template-columns: 1fr; gap: 16px; }
+  .fm-framed .fm-split > .fm-text, .fm-flip .fm-split > .fm-text { grid-column: auto; padding: 0; }
+  .fm-framed .fm-tag { display: none; }
+  .fm-framed h2 { font-size: clamp(34px, 10vw, 60px); }
+  .fm-hud { left: 16px; right: 16px; bottom: 14px; font-size: 10px; }
+  .fm-who .fm-mani { margin-top: 18px; }
+  .fm-who .fm-mani li { padding: 10px 0; font-size: 14.5px; grid-template-columns: 32px 1fr; }
+  .fm-who .fm-link { margin-top: 18px; }
+  .fm-js .fm-build .fm-cards { margin-left: 0; max-width: 520px; justify-self: stretch; align-self: start; }
+  .fm-js .fm-build .fm-card img { display: none; }
+  .fm-why.fm-framed h2 { font-size: clamp(30px, 8.6vw, 52px); }
+  .fm-why .fm-reasons { margin-top: 22px; }
+  .fm-js .fm-why .fm-reasons li { font-size: clamp(21px, 6vw, 30px); }
+  .fm-js .fm-why .fm-split { margin-top: 0; }
+  .fm-js .fm-why .fm-media { bottom: auto; }
+  .fm-js .fm-why .fm-industries { left: 20px; right: 20px; bottom: 22px; }
 }
