@@ -1,3 +1,6 @@
 __pycache__/
 node_modules/
 .netlify/
+
+# Apps Script with the leads secret: paste into Google, never push
+google-apps-script-leads.gs
