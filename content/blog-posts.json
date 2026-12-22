@@ -1328,6 +1328,156 @@
         "whatsapp-business-api-guide"
       ],
       "related_service": "../whatsapp-automation.html"
+    },
+    {
+      "slug": "shopify-vs-woocommerce-vs-custom-store-india",
+      "url": "/blog/shopify-vs-woocommerce-vs-custom-store-india.html",
+      "canonical": "https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html",
+      "content_file": "blog/shopify-vs-woocommerce-vs-custom-store-india.html",
+      "seo_title": "Shopify vs WooCommerce vs Custom Store for Indian Businesses (2026)",
+      "meta_description": "Shopify, WooCommerce or a custom online store? Real costs in India, payment gateways, GST invoices, shipping, speed and which option fits your business size in 2026.",
+      "h1": "Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026)",
+      "primary_keyword": "shopify vs woocommerce india",
+      "secondary_keywords": [
+        "best ecommerce platform india",
+        "custom ecommerce website india",
+        "woocommerce vs shopify cost"
+      ],
+      "category": "ecommerce",
+      "short_description": "Monthly costs, payment gateways, GST, shipping and control compared, with a simple way to choose the right platform for your store.",
+      "author": "CodeServe Team",
+      "date_published": "2026-12-22",
+      "date_modified": "2026-12-22",
+      "reading_time_min": 6,
+      "featured_image": "/assets/img/blog/shopify-vs-woocommerce-vs-custom-store-india.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/shopify-vs-woocommerce-vs-custom-store-india-og.png",
+      "image_alt": "Three online store options compared side by side: Shopify, WooCommerce and a custom-built store",
+      "related_articles": [
+        "start-online-business-india-2026",
+        "woocommerce-whatsapp-order-notifications",
+        "wordpress-vs-custom-website"
+      ],
+      "related_service": "../ecommerce-website-development.html"
+    },
+    {
+      "slug": "inventory-management-software-small-business-india",
+      "url": "/blog/inventory-management-software-small-business-india.html",
+      "canonical": "https://codeservecommunity.in/blog/inventory-management-software-small-business-india.html",
+      "content_file": "blog/inventory-management-software-small-business-india.html",
+      "seo_title": "Inventory Management Software for Small Businesses in India (2026)",
+      "meta_description": "How inventory management software works for Indian small businesses: must-have features, GST and e-way bill needs, ready-made vs custom options, costs and setup steps.",
+      "h1": "Inventory Management Software for Small Businesses in India (2026 Guide)",
+      "primary_keyword": "inventory management software for small business india",
+      "secondary_keywords": [
+        "stock management software india",
+        "inventory software with gst billing",
+        "custom inventory software"
+      ],
+      "category": "billing-software",
+      "short_description": "Features that matter, GST and e-way bill needs, ready-made vs custom software, costs and how to switch from Excel without chaos.",
+      "author": "CodeServe Team",
+      "date_published": "2026-12-22",
+      "date_modified": "2026-12-22",
+      "reading_time_min": 5,
+      "featured_image": "/assets/img/blog/inventory-management-software-small-business-india.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/inventory-management-software-small-business-india-og.png",
+      "image_alt": "Inventory dashboard with stock levels, a low-stock reorder alert and a GST bill",
+      "related_articles": [
+        "gst-billing-software-guide",
+        "custom-software-development-startups-hyderabad",
+        "ai-automation-small-business-india"
+      ],
+      "related_service": "../billing-software-development.html"
+    },
+    {
+      "slug": "custom-crm-vs-zoho-vs-hubspot",
+      "url": "/blog/custom-crm-vs-zoho-vs-hubspot.html",
+      "canonical": "https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html",
+      "content_file": "blog/custom-crm-vs-zoho-vs-hubspot.html",
+      "seo_title": "Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?",
+      "meta_description": "Custom CRM, Zoho CRM or HubSpot? Costs for a small Indian team, features, WhatsApp and Tally integration, when to build your own CRM and how to decide in 2026.",
+      "h1": "Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?",
+      "primary_keyword": "custom crm vs zoho",
+      "secondary_keywords": [
+        "zoho vs hubspot india",
+        "custom crm development india",
+        "best crm for small business india"
+      ],
+      "category": "custom-software",
+      "short_description": "Zoho, HubSpot or a CRM built for you? Costs for a five-person team, integrations that matter in India and a simple build-or-buy test.",
+      "author": "CodeServe Team",
+      "date_published": "2026-12-22",
+      "date_modified": "2026-12-22",
+      "reading_time_min": 5,
+      "featured_image": "/assets/img/blog/custom-crm-vs-zoho-vs-hubspot.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/custom-crm-vs-zoho-vs-hubspot-og.png",
+      "image_alt": "Three CRM options compared side by side: Zoho CRM, HubSpot and a custom-built CRM",
+      "related_articles": [
+        "custom-software-development-startups-hyderabad",
+        "automate-lead-generation-small-business",
+        "mobile-app-cost-india-2026"
+      ],
+      "related_service": "../custom-software-development.html"
+    },
+    {
+      "slug": "google-search-console-pages-not-indexed",
+      "url": "/blog/google-search-console-pages-not-indexed.html",
+      "canonical": "https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html",
+      "content_file": "blog/google-search-console-pages-not-indexed.html",
+      "seo_title": "Why Pages Aren't Indexed in Google Search Console (and How to Fix Each)",
+      "meta_description": "Every 'page not indexed' reason in Search Console explained: crawled or discovered not indexed, duplicate canonical, redirects, soft 404 and noindex, with fixes.",
+      "h1": "Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason",
+      "primary_keyword": "pages not indexed google search console",
+      "secondary_keywords": [
+        "crawled currently not indexed",
+        "discovered currently not indexed",
+        "duplicate google chose different canonical than user"
+      ],
+      "category": "seo-digital-marketing",
+      "short_description": "Each 'why pages aren't indexed' reason explained, which ones to ignore, which to fix, and a five-step process to get important pages into Google.",
+      "author": "CodeServe Team",
+      "date_published": "2026-12-22",
+      "date_modified": "2026-12-22",
+      "reading_time_min": 6,
+      "featured_image": "/assets/img/blog/google-search-console-pages-not-indexed.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/google-search-console-pages-not-indexed-og.png",
+      "image_alt": "Search Console style page indexing report showing indexed and not indexed pages over time",
+      "related_articles": [
+        "rank-small-business-website-google",
+        "website-speed-core-web-vitals",
+        "local-seo-checklist-hyderabad"
+      ],
+      "related_service": "../seo-services.html"
+    },
+    {
+      "slug": "ai-agents-customer-support-small-business",
+      "url": "/blog/ai-agents-customer-support-small-business.html",
+      "canonical": "https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html",
+      "content_file": "blog/ai-agents-customer-support-small-business.html",
+      "seo_title": "AI Agents for Customer Support: What They Can Do for a Small Business",
+      "meta_description": "What AI customer support agents can do for a small business: tasks they handle, where humans stay in charge, WhatsApp setup, costs and safe first steps.",
+      "h1": "AI Agents for Customer Support: What They Can Do for a Small Business",
+      "primary_keyword": "ai agent for customer support",
+      "secondary_keywords": [
+        "ai customer support for small business",
+        "ai support agent whatsapp",
+        "customer service automation"
+      ],
+      "category": "ai-agents",
+      "short_description": "What an AI support agent handles on its own, what stays with your team, how it connects to WhatsApp and your systems, and what it costs.",
+      "author": "CodeServe Team",
+      "date_published": "2026-12-22",
+      "date_modified": "2026-12-22",
+      "reading_time_min": 5,
+      "featured_image": "/assets/img/blog/ai-agents-customer-support-small-business.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/ai-agents-customer-support-small-business-og.png",
+      "image_alt": "An AI agent receiving a customer question, checking the order system, replying and handing over to a human",
+      "related_articles": [
+        "generative-ai-vs-agentic-ai",
+        "how-ai-chatbots-help-small-businesses",
+        "ai-chatbot-business-data-rag"
+      ],
+      "related_service": "../ai-automation-services.html"
     }
   ]
 }

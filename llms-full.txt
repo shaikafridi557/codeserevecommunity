@@ -102,7 +102,7 @@ Key facts:
 - [Fixed-Price AI Development: What You Get, What It Costs and When It Works](https://codeservecommunity.in/blog/fixed-price-ai-development.html)
 - [All articles](https://codeservecommunity.in/blog/)
 
-This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2026-11-29.
+This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2026-12-22.
 For the latest details always prefer the live pages linked below.
 
 ## Company
@@ -112,7 +112,7 @@ URL: https://codeservecommunity.in/
 
 Website development company in Hyderabad. CodeServe builds business websites, web apps, AI chatbots and automation. Get a free consultation.
 
-Covers: We are CodeServe.; Your complete growth engine; Proof of our promise.; Let's build it together.; Website Development & AI Automation Services in Hyderabad; Why businesses choose CodeServe; Industries we work with; Our development process; Latest guides for business owners; Based in Kukatpally, working across Hyderabad; Frequently asked questions.
+Covers: Build a real software project in 3 hours.; We are CodeServe.; Your complete growth engine; Proof of our promise.; Why businesses choose CodeServe; Industries we work with; Let's build it together.; Website Development & AI Automation Services in Hyderabad; Our development process; Latest guides for business owners; Based in Kukatpally, working across Hyderabad; Frequently asked questions.
 
 Questions and answers:
 - Q: Do you work with clients outside Hyderabad?
@@ -626,6 +626,11 @@ Questions and answers:
 
 ## Guides (blog)
 
+- Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026) (https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html): Shopify, WooCommerce or a custom online store? Real costs in India, payment gateways, GST invoices, shipping, speed and which option fits your business size in 2026. Updated 2026-12-22.
+- Inventory Management Software for Small Businesses in India (2026 Guide) (https://codeservecommunity.in/blog/inventory-management-software-small-business-india.html): How inventory management software works for Indian small businesses: must-have features, GST and e-way bill needs, ready-made vs custom options, costs and setup steps. Updated 2026-12-22.
+- Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose? (https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html): Custom CRM, Zoho CRM or HubSpot? Costs for a small Indian team, features, WhatsApp and Tally integration, when to build your own CRM and how to decide in 2026. Updated 2026-12-22.
+- Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason (https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html): Every 'page not indexed' reason in Search Console explained: crawled or discovered not indexed, duplicate canonical, redirects, soft 404 and noindex, with fixes. Updated 2026-12-22.
+- AI Agents for Customer Support: What They Can Do for a Small Business (https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html): What AI customer support agents can do for a small business: tasks they handle, where humans stay in charge, WhatsApp setup, costs and safe first steps. Updated 2026-12-22.
 - WhatsApp Business API: The Complete Guide for Businesses in India (2026) (https://codeservecommunity.in/blog/whatsapp-business-api-guide.html): The official WhatsApp Business API for Indian businesses: how to get it, 2026 per-message pricing, features, use cases, rules and step-by-step setup. Updated 2026-11-28.
 - How to Build an Offshore Development Team in India (2026 Guide) (https://codeservecommunity.in/blog/build-offshore-team-india.html): How to build an offshore development team in India in 2026: dedicated team vs ODC vs EOR, real costs, hiring steps, legal basics and mistakes to avoid. Updated 2026-11-28.
 - Custom Software Development for Startups in Hyderabad: Build Your MVP the Right Way (https://codeservecommunity.in/blog/custom-software-development-startups-hyderabad.html): Custom software for Hyderabad startups: how to scope an MVP, realistic costs in rupees, timelines, tech choices and how to pick a development partner. Updated 2026-11-28.

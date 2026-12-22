@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 276" width="800" height="276">
+  <rect width="800" height="276" rx="12" fill="#191919"/>
+  <text x="30" y="50" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Typical first-year cost in India (store with ~200 products)</text>
+  <text x="30" y="108" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">Shopify (Basic plan)</text>
+  <rect x="250" y="90" width="240.0" height="26" rx="6" fill="#25d366"/>
+  <text x="500.0" y="109" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹40k – ₹80k</text>
+  <text x="30" y="160" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">WooCommerce</text>
+  <rect x="250" y="142" width="280.0" height="26" rx="6" fill="#387cf9"/>
+  <text x="540.0" y="161" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹50k – ₹1.2 lakh</text>
+  <text x="30" y="212" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">Custom store</text>
+  <rect x="250" y="194" width="400.0" height="26" rx="6" fill="#f59e0b"/>
+  <text x="660.0" y="213" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹1.5 lakh – ₹5 lakh+</text>
+  <text x="30" y="254" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#9ca3af">Includes setup, design, apps or plugins and hosting. Payment gateway fees are extra.</text>
+</svg>

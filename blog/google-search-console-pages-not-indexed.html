@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TCZM6MC8ZL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-TCZM6MC8ZL');
+    </script>
+    <script src="../assets/js/ga-events.js?v=3" defer></script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Pages Aren&#x27;t Indexed in Google Search Console (and How to Fix Each)</title>
+    <meta name="description" content="Every &#x27;page not indexed&#x27; reason in Search Console explained: crawled or discovered not indexed, duplicate canonical, redirects, soft 404 and noindex, with fixes.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="CodeServe Community">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html">
+    <meta property="og:title" content="Why Pages Aren&#x27;t Indexed in Google Search Console (and How to Fix Each)">
+    <meta property="og:description" content="Every &#x27;page not indexed&#x27; reason in Search Console explained: crawled or discovered not indexed, duplicate canonical, redirects, soft 404 and noindex, with fixes.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://codeservecommunity.in/assets/img/blog/google-search-console-pages-not-indexed-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://codeservecommunity.in/assets/img/blog/google-search-console-pages-not-indexed-og.png">
+    <link rel="canonical" href="https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html">
+    <link rel="icon" href="../favicon.ico">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason",
+    "description": "Every 'page not indexed' reason in Search Console explained: crawled or discovered not indexed, duplicate canonical, redirects, soft 404 and noindex, with fixes.",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": {
+      "@type": "Organization",
+      "name": "CodeServe Community",
+      "url": "https://codeservecommunity.in/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CodeServe Community",
+      "url": "https://codeservecommunity.in/",
+      "@id": "https://codeservecommunity.in/#business"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html"
+    },
+    "inLanguage": "en-IN",
+    "image": "https://codeservecommunity.in/assets/img/blog/google-search-console-pages-not-indexed-og.png",
+    "keywords": "pages not indexed google search console, crawled currently not indexed, discovered currently not indexed, duplicate google chose different canonical than user",
+    "articleSection": "SEO and Digital Marketing"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://codeservecommunity.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://codeservecommunity.in/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "SEO and Digital Marketing",
+        "item": "https://codeservecommunity.in/blog/category-seo-digital-marketing.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason",
+        "item": "https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why are my pages not indexed by Google?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most common reasons are that Google crawled the page but did not see enough unique value, the page has weak internal links, several URLs show the same content, or something blocks indexing such as a noindex tag, robots.txt rule, redirect or server error. Search Console's Pages report shows the exact reason for each URL."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does 'Crawled – currently not indexed' mean?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Google visited the page but chose not to index it for now. Improve the content so it fully answers a question, remove near-duplicates, add internal links from important pages, then request indexing with URL Inspection."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does 'Discovered – currently not indexed' mean?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Google knows the URL but has not crawled it yet. Add internal links to the page, keep it in your sitemap with an accurate lastmod date, and remove duplicate or low-value URLs that waste Google's crawl visits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I fix 'Duplicate, Google chose different canonical than user'?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Make every signal point to the same URL: the canonical tag, internal links, the XML sitemap and any redirects. Hosting settings that rewrite links, such as clean or pretty URL options, are a common cause."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take Google to index pages after a fix?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually from a few days to a few weeks. Click Validate fix in Search Console, resubmit your sitemap and request indexing for your most important pages to speed it up."
+        }
+      }
+    ]
+  }
+]
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link href="../assets/css/plugins.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/services-style.css">
+    <link rel="stylesheet" href="../assets/css/theme-content.css?v=4">
+
+    <style>
+        .main-logo .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 26px;
+        }
+    </style>
+<!--cs:blogcss--><style>
+        .cs-blog-tools{margin-bottom:34px}
+        .cs-blog-search{width:100%;max-width:520px;padding:12px 16px;border-radius:8px;border:1px solid var(--border-color);background:var(--assistant-color);color:var(--heading-color,#fff);font-size:15px;margin-bottom:18px}
+        .cs-cat-nav{display:flex;flex-wrap:wrap;gap:10px}
+        .cs-cat-chip{display:inline-block;padding:7px 14px;border:1px solid var(--border-color);border-radius:999px;font-size:13px;color:var(--font-color);text-decoration:none}
+        .cs-cat-chip span{opacity:1}
+        .cs-cat-chip:hover,.cs-cat-chip.is-active{border-color:var(--cs-accent);color:var(--cs-accent)}
+        .cs-blog-empty{display:none;margin-top:20px}
+        .cs-share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:34px 0 10px}
+        .cs-share a{padding:6px 14px;border:1px solid var(--border-color);border-radius:999px;font-size:13px;text-decoration:none}
+        .cs-share a:hover{border-color:var(--cs-accent);color:var(--cs-accent)}
+        a.cs-tag{text-decoration:none}
+    </style><!--/cs:blogcss--></head>
+
+<body class="v-dark dsn-ajax">
+
+<div id="dsn_preloader" class="preloader">
+    <div class="preloader-scramble-container">
+        <div class="preloader-scramble">
+            <div class="scramble-text" data-preloader-heading></div>
+        </div>
+        <div class="preloader-logo-final">
+            <div data-preloader-heading><span style="color: white;">Code</span><span style="color: #387cf9;">Serve</span></div>
+        </div>
+    </div>
+    <div class="bg-load background-section d-flex align-items-end">
+        <svg class="dsn-separator-bottom dsn-icon-assistant-color" width="100%" height="100%" viewBox="0 0 100 10" preserveAspectRatio="none">
+            <path class="path-anim separator__path" data-dsn-to="M 0 0 C 40 0 55 0 100 0 L 0 0 Z" vector-effect="non-scaling-stroke" d="M 0 0 C 40 16 75 10 100 0 L 0 0 Z"></path>
+        </svg>
+    </div>
+</div>
+
+<main id="main_root" class="main-root">
+
+    <!-- ========== Menu ========== -->
+    <header id="site_menu_header" class="site-header dsn-container d-none dsn-hamburger">
+        <div class="main-logo">
+            <a href="../index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand effect-ajax" rel="home" aria-current="page">
+                <span class="logo-text">
+                    <span class="logo-text-code" style="color: white;">Code</span><span class="logo-text-serve" style="color: #387cf9;">Serve</span>
+                </span>
+            </a>
+        </div>
+        <nav class="main-navigation ">
+            <div class="menu-cover-title header-container dsn-container">MENU</div>
+            <ul id="dsn-primary-list" class="primary-nav h2">
+                <li class="nav-item"><a title="Home" href="../index.html"><span class="overflow">Home</span></a></li>
+                <li class="nav-item"><a title="Services" href="../services.html"><span class="overflow">Services</span></a></li>
+                <li class="nav-item"><a title="Our Work" href="../portfolio.html"><span class="overflow">Our Work</span></a></li>
+                <li class="nav-item"><a title="About Us" href="../about.html"><span class="overflow">About Us</span></a></li>
+                <li class="nav-item"><a title="Pricing" href="../pricing.html"><span class="overflow">Pricing</span></a></li>
+                <li class="nav-item"><a title="Events" href="../events.html"><span class="overflow">Events</span></a></li>
+                <li class="nav-item"><a title="Blog" href="../blog/index.html"><span class="overflow">Blog</span></a></li>
+                <li class="nav-item"><a title="Contact" href="../contact.html"><span class="overflow">Contact</span></a></li>
+            </ul>
+             <div class="container-content d-flex flex-column justify-content-center section-margin">
+                <div class="nav__info">
+                    <div class="nav-content">
+                        <h5 class="sm-title-block mb-10">Studio</h5>
+                        KPHB Phase 9, Kukatpally, Hyderabad 500085
+                    </div>
+                    <div class="nav-content mt-30">
+                        <h5 class="sm-title-block mb-10">Contact</h5>
+                        <p class="links over-hidden mb-1"><a class="link-hover d-block" href="tel:+918186841086" data-hover-text="+91 81868 41086">+91 81868 41086</a></p>
+                        <p class="links over-hidden"><a class="link-hover" href="mailto:contact@codeservecommunity.in" data-hover-text="contact@codeservecommunity.in">contact@codeservecommunity.in</a></p>
+                    </div>
+                </div>
+                <div class="nav-social nav-content mt-30">
+                    <div class="nav-social-inner p-relative">
+                        <h5 class="sm-title-block mb-10">Follow us</h5>
+                        <ul>
+                            <li><a href="https://www.linkedin.com/in/code-serve-83224b407/" target="_blank" rel="nofollow noopener noreferrer">LinkedIn.</a></li>
+                            <li><a href="https://www.instagram.com/codeserve_connect/" target="_blank" rel="nofollow noopener noreferrer">Instagram.</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=61596729837490" target="_blank" rel="nofollow noopener noreferrer">Facebook.</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div id="navbar_toggle" class="navbar-toggle">
+            <div class="toggle-icon">
+                <div class="toggle-line"></div>
+                <div class="toggle-line"></div>
+                <div class="toggle-line"></div>
+            </div>
+            <div class="toggle-text">
+                <div class="text-menu">Menu</div>
+                <div class="text-open">Open</div>
+                <div class="text-close">Close</div>
+            </div>
+        </div>
+        <div class="bg-load background-main"></div>
+        <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" class="bg-load dsn-svg-transition">
+            <path vector-effect="non-scaling-stroke" d="M 0 100 V 100 Q 50 100 100 100 V 100 z"/>
+        </svg>
+    </header>
+    <!-- ========== End Menu ========== -->
+
+    <!-- ========== Page Hero ========== -->
+    <header id="dsn_header" class="dsn-header-animation header-normal services-hero page-hero">
+        <div class="animated-grid"></div>
+        <div class="background-overlay bg-pattern p-absolute left-0 top-0 w-100 h-100"></div>
+        <div class="entry-header p-relative over-hidden">
+            <div id="hero_content" class="d-flex p-relative h-100 dsn-hero-parallax-title container align-items-center pb-section">
+                <div class="content p-relative text-center">
+                    <div class="intro-project w-100">
+                        <div class="intro-title">
+                            <p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / <a href="category-seo-digital-marketing.html">SEO and Digital Marketing</a> / Pages Not Indexed in Search Console</p>
+                            <!--cs:badge--><p class="mt-20" data-dsn-animate="up"><a class="cs-tag" href="category-seo-digital-marketing.html">SEO and Digital Marketing</a></p>
+                            <!--/cs:badge--><div id="hero_title" class="mt-20" data-dsn-animate="up">
+                                <h1 class="title-h2 text-upper">Why Pages Aren&#x27;t Indexed in Google Search Console, and How to Fix Each Reason</h1>
+                            </div>
+                            <p class="mt-20 max-w750 m-auto hero-subtitle" data-dsn-animate="up">You published the pages, submitted the sitemap, and Google Search Console still says many of them are not indexed. Some of those reasons are harmless and some quietly cost you traffic. Here is what each reason means and exactly what to do about it.</p>
+                            <p class="cs-hero-meta" data-dsn-animate="up">By CodeServe Team · <time datetime="2026-12-22">22 December 2026</time> · 6 min read · <a href="category-seo-digital-marketing.html">SEO and Digital Marketing</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ========== End Page Hero ========== -->
+
+    <div id="page_wrapper" class="wrapper">
+
+        
+
+        <article class="cs-article">
+            <div class="cs-container cs-article-layout">
+                <aside class="cs-article-aside">
+    <nav class="cs-toc" aria-label="Table of contents">
+                    <strong>In this guide</strong>
+                    <ol>
+                        <li><a href="#report">Where to find the report</a></li>
+                        <li><a href="#crawled">Crawled – currently not indexed</a></li>
+                        <li><a href="#discovered">Discovered – currently not indexed</a></li>
+                        <li><a href="#canonical">Duplicate canonical reasons</a></li>
+                        <li><a href="#redirect">Page with redirect and redirect error</a></li>
+                        <li><a href="#errors">Not found, soft 404 and server errors</a></li>
+                        <li><a href="#blocked">Excluded by noindex or blocked by robots.txt</a></li>
+                        <li><a href="#fix">The five-step fix process</a></li>
+                        <li><a href="#normal">What is normal and needs no action</a></li>
+                        <li><a href="#faq">Frequently asked questions</a></li>
+                    </ol>
+                </nav>
+                </aside>
+                <div class="cs-article-body">
+                    <figure class="cs-figure cs-featured"><img src="../assets/img/blog/google-search-console-pages-not-indexed.svg" alt="Search Console style page indexing report showing indexed and not indexed pages over time" width="1200" height="630"></figure>
+                <p><strong>In short:</strong> open <strong>Indexing → Pages</strong> in Google Search Console and look at the table "Why pages aren't indexed". Fix real errors first (server errors, redirect errors, accidental noindex or robots.txt blocks). Then improve pages Google crawled but did not index — usually a quality, duplication or internal-linking problem. Many other entries, such as redirects and alternate pages, are normal and need no action.</p>
+
+                <h2 id="report">Where to find the report</h2>
+                <ol>
+                    <li>Open <strong>Google Search Console</strong> and choose your property.</li>
+                    <li>Go to <strong>Indexing → Pages</strong>.</li>
+                    <li>Scroll to <strong>Why pages aren't indexed</strong>. Each row is a reason; click it to see example URLs.</li>
+                    <li>Use <strong>URL Inspection</strong> (the search bar at the top) on any URL to see what Google last saw, which canonical it chose and whether the page can be indexed.</li>
+                </ol>
+                <figure class="cs-figure"><img src="../assets/img/blog/google-search-console-pages-not-indexed-reasons.svg" alt="Grid sorting Search Console not-indexed reasons into fix now, improve and usually fine" width="800" height="388" loading="lazy"><figcaption>Not every "not indexed" row is a problem. Start with the red ones.</figcaption></figure>
+
+                <h2 id="crawled">Crawled – currently not indexed</h2>
+                <p>Google visited the page and decided not to add it, at least for now. This is the most common reason on small business sites and usually means Google does not see enough value in the page compared with others.</p>
+                <ul>
+                    <li><strong>Make the page clearly useful:</strong> answer one question fully, add specifics (prices, steps, examples, photos) and remove filler.</li>
+                    <li><strong>Avoid near-duplicates:</strong> ten "service in area" pages with the same text will not all be indexed. Merge them or make each genuinely different.</li>
+                    <li><strong>Add internal links</strong> from strong pages — your home page, service pages and related articles. A page with one or two links looks unimportant.</li>
+                    <li><strong>Wait a little:</strong> new pages on young sites are often indexed after a few weeks. Then request indexing in URL Inspection.</li>
+                </ul>
+
+                <h2 id="discovered">Discovered – currently not indexed</h2>
+                <p>Google knows the URL exists but has not crawled it yet. On small sites this usually means weak internal linking or that Google is spending its visits elsewhere — for example on duplicate URLs.</p>
+                <ul>
+                    <li>Link the page from your navigation, a hub page or related posts.</li>
+                    <li>Make sure it is in your XML sitemap with an accurate <code>lastmod</code> date.</li>
+                    <li>Remove crawl waste: duplicate URL versions, endless filter or tag pages, and broken links.</li>
+                    <li>Check server speed — a slow server makes Google crawl fewer pages.</li>
+                </ul>
+
+                <h2 id="canonical">Duplicate canonical reasons</h2>
+                <p>Three related reasons appear when Google finds several URLs with the same content:</p>
+                <ul>
+                    <li><strong>Duplicate without user-selected canonical:</strong> you did not add a canonical tag, so Google picked one. Add <code>&lt;link rel="canonical"&gt;</code> pointing to the preferred URL on every page.</li>
+                    <li><strong>Duplicate, Google chose different canonical than user:</strong> your canonical says one URL but your other signals point to another. Make internal links, the sitemap, redirects and the canonical all use exactly the same URL.</li>
+                    <li><strong>Alternate page with proper canonical tag:</strong> usually fine — Google found a duplicate and correctly used your preferred URL.</li>
+                </ul>
+                <p><strong>A real example from our own site:</strong> our hosting had a setting that rewrote every menu link from <code>/about.html</code> to <code>/about</code>, while the canonical tags and sitemap used <code>/about.html</code>. Both addresses loaded the same page, so Google saw two URLs per page and the menu pointed to the "wrong" one. Turning the rewrite off made every signal agree. If you host on Netlify or similar platforms, check "pretty URL" or "clean URL" settings against your canonical tags.</p>
+
+                <h2 id="redirect">Page with redirect and redirect error</h2>
+                <ul>
+                    <li><strong>Page with redirect:</strong> the URL redirects somewhere else, so the target is indexed instead. Normal for old URLs, http to https and www to non-www. Just make sure your sitemap lists only final URLs.</li>
+                    <li><strong>Redirect error:</strong> a redirect chain is too long, loops, or ends at an error. Point every old URL straight to its final address in one step.</li>
+                </ul>
+
+                <h2 id="errors">Not found, soft 404 and server errors</h2>
+                <ul>
+                    <li><strong>Not found (404):</strong> fine for pages you deleted on purpose. If a real page is listed, fix the link or add a 301 redirect to the best replacement.</li>
+                    <li><strong>Soft 404:</strong> the page loads but looks empty or like an error page — for example an out-of-stock product with no content or a search page with no results. Add real content or return a proper 404.</li>
+                    <li><strong>Server error (5xx):</strong> your server failed when Google visited. Check hosting uptime, plugin errors and resource limits. Fix these first — they affect every page.</li>
+                    <li><strong>Blocked due to access forbidden (403) or unauthorised (401):</strong> a login, firewall or security plugin blocked Googlebot. Allow it for public pages.</li>
+                </ul>
+
+                <h2 id="blocked">Excluded by noindex or blocked by robots.txt</h2>
+                <ul>
+                    <li><strong>Excluded by 'noindex' tag:</strong> the page tells Google not to index it. Correct for thank-you pages, admin pages and thin tag pages. If an important page appears here, remove the noindex — a common leftover from a staging site or an SEO plugin setting.</li>
+                    <li><strong>Blocked by robots.txt:</strong> Google is not allowed to crawl the URL. Check your <code>robots.txt</code> for broad <code>Disallow</code> rules. Never block CSS, JavaScript or images that pages need.</li>
+                </ul>
+
+                <h2 id="fix">The five-step fix process</h2>
+                <figure class="cs-figure"><img src="../assets/img/blog/google-search-console-pages-not-indexed-steps.svg" alt="Five steps: open the report, sort by reason, inspect a URL, fix the cause, validate fix" width="800" height="300" loading="lazy"><figcaption>Fix the cause once and it applies to every URL with the same reason.</figcaption></figure>
+                <ol>
+                    <li><strong>Open the report</strong> and note the count for each reason.</li>
+                    <li><strong>Sort by impact:</strong> errors first, then important pages that are crawled or discovered but not indexed.</li>
+                    <li><strong>Inspect two or three example URLs</strong> per reason to find the shared cause.</li>
+                    <li><strong>Fix the cause</strong> in the template, hosting setting or content — not page by page.</li>
+                    <li><strong>Click "Validate fix"</strong> on that reason and resubmit your sitemap. Validation can take days to a few weeks.</li>
+                </ol>
+                <p>Once pages are indexed, ranking is the next step — see <a href="rank-small-business-website-google.html">how to rank a small business website on Google</a> and our <a href="local-seo-checklist-hyderabad.html">local SEO checklist</a>.</p>
+
+                <h2 id="normal">What is normal and needs no action</h2>
+                <ul>
+                    <li>Old URLs that redirect to new ones.</li>
+                    <li>Alternate versions that point to the correct canonical.</li>
+                    <li>Pages you set to noindex on purpose.</li>
+                    <li>404s for pages you deleted and nobody links to.</li>
+                </ul>
+                <p>The goal is not "zero not indexed". The goal is every page you want people to find being indexed.</p>
+                <h2 id="faq">Frequently asked questions</h2>
+                <div class="cs-faq">
+                    <details>
+                        <summary>Why are my pages not indexed by Google?</summary>
+                        <p>The most common reasons are that Google crawled the page but did not see enough unique value, the page has weak internal links, several URLs show the same content, or something blocks indexing such as a noindex tag, robots.txt rule, redirect or server error. Search Console's Pages report shows the exact reason for each URL.</p>
+                    </details>
+                    <details>
+                        <summary>What does &#x27;Crawled – currently not indexed&#x27; mean?</summary>
+                        <p>Google visited the page but chose not to index it for now. Improve the content so it fully answers a question, remove near-duplicates, add internal links from important pages, then request indexing with URL Inspection.</p>
+                    </details>
+                    <details>
+                        <summary>What does &#x27;Discovered – currently not indexed&#x27; mean?</summary>
+                        <p>Google knows the URL but has not crawled it yet. Add internal links to the page, keep it in your sitemap with an accurate lastmod date, and remove duplicate or low-value URLs that waste Google's crawl visits.</p>
+                    </details>
+                    <details>
+                        <summary>How do I fix &#x27;Duplicate, Google chose different canonical than user&#x27;?</summary>
+                        <p>Make every signal point to the same URL: the canonical tag, internal links, the XML sitemap and any redirects. Hosting settings that rewrite links, such as clean or pretty URL options, are a common cause.</p>
+                    </details>
+                    <details>
+                        <summary>How long does it take Google to index pages after a fix?</summary>
+                        <p>Usually from a few days to a few weeks. Click Validate fix in Search Console, resubmit your sitemap and request indexing for your most important pages to speed it up.</p>
+                    </details>
+                </div>
+
+<!--cs:share-author-->
+                <div class="cs-share" aria-label="Share this article"><strong>Share:</strong>
+                    <a data-share="whatsapp" href="https://api.whatsapp.com/send?text=Why%20Pages%20Aren%27t%20Indexed%20in%20Google%20Search%20Console%2C%20and%20How%20to%20Fix%20Each%20Reason%20https%3A%2F%2Fcodeservecommunity.in%2Fblog%2Fgoogle-search-console-pages-not-indexed.html" target="_blank" rel="noopener">WhatsApp</a>
+                    <a data-share="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcodeservecommunity.in%2Fblog%2Fgoogle-search-console-pages-not-indexed.html" target="_blank" rel="noopener">LinkedIn</a>
+                    <a data-share="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fcodeservecommunity.in%2Fblog%2Fgoogle-search-console-pages-not-indexed.html&amp;text=Why%20Pages%20Aren%27t%20Indexed%20in%20Google%20Search%20Console%2C%20and%20How%20to%20Fix%20Each%20Reason" target="_blank" rel="noopener">X</a>
+                    <a data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcodeservecommunity.in%2Fblog%2Fgoogle-search-console-pages-not-indexed.html" target="_blank" rel="noopener">Facebook</a>
+                </div>
+                <div class="cs-callout">
+                    <h3 style="margin-top:0;">About the author</h3>
+                    <p><strong>CodeServe Team</strong> — the web development and automation team at CodeServe Community in KPHB, Kukatpally, Hyderabad. We build websites, AI chatbots, automation and business software, and write these guides from the questions clients ask us. Related service: <a href="../seo-services.html">learn how we can help</a>.</p>
+                </div>
+<!--/cs:share-author-->
+                <div class="cs-callout">
+                    Want us to find out why your pages are not indexed? Our <a href="../seo-services.html">SEO services</a> start with a technical audit of exactly these issues.
+                </div>
+
+                </div>
+            </div>
+        </article>
+
+        <section data-dsn-animate="section" class="cs-section cs-section-soft">
+            <div class="cs-container">
+                <h2>Related reading</h2>
+                <div class="cs-related">
+                    <a href="rank-small-business-website-google.html">How to Rank a Small Business Website on Google: A Step-by-Step Guide →</a>
+                    <a href="website-speed-core-web-vitals.html">Website Speed in 2026: How to Pass Core Web Vitals (LCP, INP, CLS) →</a>
+                    <a href="local-seo-checklist-hyderabad.html">Local SEO Checklist for Hyderabad Businesses (2026) →</a>
+                    <a href="../seo-services.html">SEO Services →</a>
+                </div>
+            </div>
+        </section>
+
+        <section data-dsn-animate="section" class="cs-cta">
+            <div class="cs-container">
+                <h2>Get your pages into Google</h2>
+                <p>Send us your website address. We&#x27;ll check your indexing problems and tell you what to fix first.</p>
+                <div class="cs-btns">
+                    <a class="cs-btn cs-btn-whatsapp" href="https://wa.me/918186841086?text=Hi%20CodeServe%2C%20I%20read%20your%20Search%20Console%20indexing%20guide.%20Some%20of%20my%20pages%20are%20not%20indexed." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                    <a class="cs-btn cs-btn-ghost" href="../seo-services.html">SEO Services</a>
+                </div>
+            </div>
+        </section>
+    
+
+        <!-- ========== Footer ========== -->
+        <footer id="dsn_footer" class="dsn-footer p-relative footer-animate svg-animate background-main">
+            <svg class="dsn-separator dsn-separator-up dsn-icon-assistant-color" width="100%" height="100%" viewBox="0 0 100 10" preserveAspectRatio="none">
+                <path class="path-anim separator__path" data-dsn-to="M 0 0 C 40 0 55 0 100 0 L 0 0 Z" vector-effect="non-scaling-stroke" d="M 0 0 C 40 16 75 10 100 0 L 0 0 Z"></path>
+            </svg>
+            <div class="footer-content p-relative mt-section">
+                <div class="dsn-container pt-60">
+                     <div class="d-grid grid-lg-4 grid-md-2 ">
+                            <div class="grid-col-1">
+                                <div class="dsn-logo main-logo">
+                                    <div class="main-logo">
+                                        <a href="../index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand" rel="home">
+                                            <span class="logo-text">
+                                                <span style="color: white;">Code</span><span style="color: #387cf9;">Serve</span>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <p class="mt-20">Websites, apps, AI chatbots and business automation from Kukatpally (KPHB), Hyderabad, India — for clients worldwide.</p>
+                                <ul class="dsn-socials box-social mt-20 dsn-icon-heading-color">
+                                    <li><a href="https://www.linkedin.com/in/code-serve-83224b407/" target="_blank" rel="nofollow" class="init-color move-circle border-color-default" data-dsn="parallax"><span class="dsn-icon"><i class="fab fa-linkedin-in"></i></span><span>LN</span></a></li>
+                                    <li><a href="https://www.instagram.com/codeserve_connect/" target="_blank" rel="nofollow" class="init-color move-circle border-color-default" data-dsn="parallax"><span class="dsn-icon"><i class="fab fa-instagram"></i></span><span>IN</span></a></li>
+                                    <li><a href="https://www.facebook.com/profile.php?id=61596729837490" target="_blank" rel="nofollow" class="init-color move-circle border-color-default" data-dsn="parallax"><span class="dsn-icon"><i class="fab fa-facebook-f"></i></span><span>FB</span></a></li>
+                                </ul>
+                            </div>
+                            <div class="grid-col-2">
+                                <h4 class="subtitle p-relative line-shape line-shape-after"><span class="background-revere">NAVIGATION</span></h4>
+                                <div class="menu-footer-menu-container">
+                                    <ul id="menu-footer-menu" class="menu">
+                                        <li class="menu-item"><a href="../index.html">Home</a></li>
+                                        <li class="menu-item"><a href="../services.html">Services</a></li>
+                                        <li class="menu-item"><a href="../pricing.html">Pricing</a></li>
+                                        <li class="menu-item"><a href="../events.html">Events</a></li>
+                                        <li class="menu-item"><a href="../portfolio.html">Our Work</a></li>
+                                        <li class="menu-item"><a href="../blog/index.html">Blog</a></li>
+                                        <li class="menu-item"><a href="../about.html">About Us</a></li>
+                                        <li class="menu-item"><a href="../contact.html">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="grid-col-3">
+                                <h4 class="subtitle p-relative line-shape line-shape-after"><span class="background-revere">SERVICES</span></h4>
+                                <div class="menu-footer-menu-container">
+                                    <ul class="menu">
+                                        <li class="menu-item"><a href="../website-development.html">Website Development</a></li>
+                                        <li class="menu-item"><a href="../web-design.html">Web Design in Kukatpally</a></li>
+                                        <li class="menu-item"><a href="../ecommerce-website-development.html">E-commerce Websites</a></li>
+                                        <li class="menu-item"><a href="../seo-services.html">SEO Services</a></li>
+                                        <li class="menu-item"><a href="../custom-software-development.html">Custom Software</a></li>
+                                        <li class="menu-item"><a href="../ai-chatbot-development.html">AI Chatbots</a></li>
+                                        <li class="menu-item"><a href="../mobile-app-development.html">Mobile Apps</a></li>
+                                        <li class="menu-item"><a href="../whatsapp-automation.html">WhatsApp Automation</a></li>
+                                        <li class="menu-item"><a href="../ai-automation-services.html">AI &amp; Automation</a></li>
+                                        <li class="menu-item"><a href="../digital-marketing.html">Digital Marketing</a></li>
+                                        <li class="menu-item"><a href="../billing-software-development.html">Billing Software</a></li>
+                                        <li class="menu-item"><a href="../white-label-web-development.html">White Label</a></li>
+                                        <li class="menu-item"><a href="../hire-developers.html">Hire Freelancers</a></li>
+                                        <li class="menu-item"><a href="../offshore-web-development.html">Offshore Development</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="grid-col-4">
+                                <h4 class="subtitle p-relative line-shape line-shape-after"><span class="background-revere">CONTACT</span></h4>
+                                <div class="col-contact">
+                                    <p><strong>T</strong> : <a href="tel:+918186841086">+91 81868 41086</a></p>
+                                    <p class="over-hidden mt-10"><strong>E</strong> : <a class="link-hover" href="mailto:contact@codeservecommunity.in" data-hover-text="contact@codeservecommunity.in">contact@codeservecommunity.in</a></p>
+                                    <p class="mt-10"><a class="link-hover" href="https://www.google.com/maps/search/?api=1&amp;query=CodeServe+Community+KPHB+Phase+9+Kukatpally+Hyderabad" target="_blank" rel="noopener">KPHB Phase 9, Kukatpally, Hyderabad, Telangana 500085</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    <div class="footer-bottom mt-60 pt-30 border-top pb-30 text-center">
+                        <p class="mb-10">Serving clients in <a class="link-hover" href="../website-development.html">India</a> · <a class="link-hover" href="../web-development-services-usa.html">USA</a> · <a class="link-hover" href="../web-development-services-uk.html">UK</a> · <a class="link-hover" href="../web-development-services-uae.html">UAE</a> · <a class="link-hover" href="../web-development-services-australia.html">Australia</a></p>
+                        <p class="over-hidden">© 2026 CodeServe - Forging the Future. · <a class="link-hover" href="../privacy.html">Privacy Policy</a> · <a class="link-hover" href="../terms.html">Terms</a> · <a class="link-hover" href="../faq.html">FAQ</a></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- ========== End Footer ========== -->
+    </div>
+</main>
+
+<!-- ========== Cursor ========== -->
+<div id="dsn_cursor" class="ball"></div>
+<div id="dsn_cursor_inner" class="ball"></div>
+<!-- ========== End Cursor ========== -->
+
+<!-- ========== Line BG ========== -->
+<div id="line_head"><span class="container"></span></div>
+<!-- ========== End Line BG ========== -->
+
+<script src="../assets/js/jquery-3.1.1.min.js"></script>
+<script src="../assets/js/plugins.min.js"></script>
+<script src="../assets/js/plugins/dsn-grid.min.js"></script>
+<script src="../assets/js/custom.js?v=6"></script>
+<!-- New script for the preloader -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const scrambleText = document.querySelector('.scramble-text');
+    if (scrambleText) {
+        class TextScramble {
+            constructor(el) {
+                this.el = el;
+                this.chars = '!<>-_\\/[]{}—=+*^?#________';
+                this.update = this.update.bind(this);
+            }
+            setText(newText) {
+                const oldText = this.el.innerText;
+                const length = Math.max(oldText.length, newText.length);
+                const promise = new Promise((resolve) => this.resolve = resolve);
+                this.queue = [];
+                for (let i = 0; i < length; i++) {
+                    const from = oldText[i] || '';
+                    const to = newText[i] || '';
+                    const start = Math.floor(Math.random() * 40);
+                    const end = start + Math.floor(Math.random() * 40);
+                    this.queue.push({ from, to, start, end });
+                }
+                cancelAnimationFrame(this.frameRequest);
+                this.frame = 0;
+                this.update();
+                return promise;
+            }
+            update() {
+                let output = '';
+                let complete = 0;
+                for (let i = 0, n = this.queue.length; i < n; i++) {
+                    let { from, to, start, end, char } = this.queue[i];
+                    if (this.frame >= end) {
+                        complete++;
+                        output += to;
+                    } else if (this.frame >= start) {
+                        if (!char || Math.random() < 0.28) {
+                            char = this.randomChar();
+                            this.queue[i].char = char;
+                        }
+                        output += `<span class="dud">${char}</span>`;
+                    } else {
+                        output += from;
+                    }
+                }
+                this.el.innerHTML = output;
+                if (complete === this.queue.length) {
+                    this.resolve();
+                } else {
+                    this.frameRequest = requestAnimationFrame(this.update);
+                    this.frame++;
+                }
+            }
+            randomChar() {
+                return this.chars[Math.floor(Math.random() * this.chars.length)];
+            }
+        }
+
+        const phrases = [
+            'Executing Scripts...',
+            'Compiling Modules...',
+            'Building DOM...',
+            'Finalizing...'
+        ];
+        
+        const fx = new TextScramble(scrambleText);
+        let counter = 0;
+
+        const next = () => {
+            fx.setText(phrases[counter]).then(() => {
+                setTimeout(next, 800);
+            });
+            counter = (counter + 1) % phrases.length;
+        };
+
+        setTimeout(() => {
+             next();
+        }, 500);
+       
+    }
+});
+</script>
+
+<!-- WhatsApp Chat Widget -->
+
+
+<link rel="stylesheet" href="../assets/css/cody.css?v=3">
+<script src="../assets/js/cody.js?v=3" defer></script>
+<script src="../assets/js/blog-toc.js"></script>
+
+<script src="../assets/js/seasonal.js?v=1" defer></script>
+</body>
+</html>
