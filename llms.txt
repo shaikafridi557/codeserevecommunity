@@ -57,6 +57,7 @@ Key facts:
 - [Pricing](https://codeservecommunity.in/pricing.html)
 - [Portfolio](https://codeservecommunity.in/portfolio.html): real projects including Garishtha Infra Developers, Sabari Studios, Sireeshna Solutions, Project Pusher and Project Structure Generator
 - [FAQ](https://codeservecommunity.in/faq.html)
+- [Events](https://codeservecommunity.in/events.html): live webinars, one-day hands-on workshops and hackathons for students, online
 - [Contact](https://codeservecommunity.in/contact.html)
 
 ## Guides
@@ -100,4 +101,9 @@ Key facts:
 - [Custom Software Development for Startups in Hyderabad: Build Your MVP the Right Way](https://codeservecommunity.in/blog/custom-software-development-startups-hyderabad.html)
 - [AI SEO Tools That Help Your Brand Get Mentioned in ChatGPT and Google AI Overviews](https://codeservecommunity.in/blog/ai-seo-tools-chatgpt-ai-overviews.html)
 - [Fixed-Price AI Development: What You Get, What It Costs and When It Works](https://codeservecommunity.in/blog/fixed-price-ai-development.html)
+- [AI Agents for Customer Support: What They Can Do for a Small Business](https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html)
+- [Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?](https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html)
+- [Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason](https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html)
+- [Inventory Management Software for Small Businesses in India (2026 Guide)](https://codeservecommunity.in/blog/inventory-management-software-small-business-india.html)
+- [Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026)](https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html)
 - [All articles](https://codeservecommunity.in/blog/)

@@ -3,13 +3,18 @@
     {
       "slug": "website-development",
       "name": "Website Development",
-      "description": "Guides on website costs, platforms, features, speed and maintenance for business websites in India.",
-      "service": "../website-development.html"
+      "description": "Guides for business websites in India: what a website costs, WordPress vs custom, must-have features, speed, security and maintenance.",
+      "service": "../website-development.html",
+      "intro": [
+        "Your website is often the first place a customer checks before they call, visit or buy. A good one loads fast on a phone, explains clearly what you do and makes it easy to enquire on WhatsApp or by phone.",
+        "The guides in this section cover what a business website costs in Hyderabad, whether to choose WordPress or a custom build, the features every site needs, how to pass Core Web Vitals, how to keep a site secure and what ongoing maintenance includes.",
+        "Read them before you get quotes, so you can compare offers fairly and know what to expect after launch."
+      ]
     },
     {
       "slug": "ai-chatbots",
       "name": "AI Chatbots",
-      "description": "How AI chatbots work, what they cost and how small businesses use them on websites and WhatsApp.",
+      "description": "How AI chatbots work, what they cost in India and how small businesses use them on websites and WhatsApp to answer questions and capture leads.",
       "service": "../ai-chatbot-development.html",
       "intro": [
         "AI chatbots answer customer questions on your website or WhatsApp at any hour, using your own products, prices and policies. For a small business that means fewer repeated questions for your team, faster replies for customers and more enquiries captured outside office hours.",
@@ -20,7 +25,7 @@
     {
       "slug": "ai-agents",
       "name": "AI Agents",
-      "description": "Practical guides to AI agents that take actions across business tools.",
+      "description": "Practical guides to AI agents that plan and take actions across business tools, with clear examples, risks, guardrails and costs for small businesses.",
       "service": "../ai-automation-services.html",
       "intro": [
         "AI agents go a step beyond chatbots. Instead of only answering questions, they plan and take actions across the tools you already use: updating a CRM, booking appointments, sending follow-ups or preparing reports.",
@@ -31,7 +36,7 @@
     {
       "slug": "business-automation",
       "name": "Business Automation",
-      "description": "Automating leads, follow-ups, reports and everyday business workflows with AI and tools like n8n, Make and Zapier.",
+      "description": "Automating leads, follow-ups, reports and everyday business workflows with AI and tools like n8n, Make and Zapier, with costs and examples.",
       "service": "../ai-automation-services.html",
       "intro": [
         "Business automation removes the repetitive work that slows a team down: copying enquiries into spreadsheets, sending the same follow-up emails, chasing payments or building weekly reports by hand.",
@@ -42,19 +47,29 @@
     {
       "slug": "whatsapp-automation",
       "name": "WhatsApp Automation",
-      "description": "WhatsApp Business API setup, notifications and automation for Indian and Gulf businesses.",
-      "service": "../whatsapp-automation.html"
+      "description": "WhatsApp Business API guides for businesses in India and the UAE: setup, pricing, use cases, order notifications, chatbots and automation.",
+      "service": "../whatsapp-automation.html",
+      "intro": [
+        "Most customers in India and the Gulf already prefer to message a business on WhatsApp. The WhatsApp Business API lets you reply instantly, send order and booking updates automatically and handle many chats from one shared inbox.",
+        "These guides explain the difference between the free WhatsApp Business app and the API, what Meta charges per message, real use cases by industry, how restaurants and online stores use it, and how to connect WooCommerce order notifications step by step.",
+        "Start here to work out which WhatsApp automation will save your team the most time, and what it will cost to run."
+      ]
     },
     {
       "slug": "seo-digital-marketing",
       "name": "SEO and Digital Marketing",
-      "description": "SEO, local SEO, Google Business Profile, AI search and advertising guides for small businesses.",
-      "service": "../seo-services.html"
+      "description": "SEO, local SEO, Google Business Profile, AI search visibility and Google or Meta ads guides for small businesses in Hyderabad and across India.",
+      "service": "../seo-services.html",
+      "intro": [
+        "Being found online now means ranking on Google, appearing in the local map results and being recommended by AI search tools such as Google AI Mode and ChatGPT.",
+        "The articles in this section cover ranking a small business website, local SEO for Hyderabad, Google Business Profile, fixing pages that Google has not indexed, AI search visibility, and how to choose between Google Ads, Meta ads and SEO with a small budget.",
+        "Each guide is written for business owners, with steps you can follow yourself and clear signs of when it is worth getting help."
+      ]
     },
     {
       "slug": "custom-software",
       "name": "Custom Software",
-      "description": "Planning, costing and building custom software and mobile apps for your business.",
+      "description": "Planning, costing and building custom software, MVPs and mobile apps for your business, with realistic timelines and advice on choosing a team.",
       "service": "../custom-software-development.html",
       "intro": [
         "Custom software is built around the way your business works, instead of forcing your team to fit a ready-made product. That can mean a web application, a customer portal, an internal dashboard or a mobile app.",
@@ -65,19 +80,29 @@
     {
       "slug": "billing-software",
       "name": "Billing Software",
-      "description": "Choosing and building GST billing, invoicing and inventory software.",
-      "service": "../billing-software-development.html"
+      "description": "Choosing GST billing, invoicing and inventory software for Indian businesses: ready-made apps vs custom software, features, costs and checklists.",
+      "service": "../billing-software-development.html",
+      "intro": [
+        "Billing and stock software sits at the centre of a shop, distributor or service business. The right system gives you GST-compliant invoices, accurate stock and clear reports; the wrong one creates manual workarounds every day.",
+        "These guides compare ready-made billing and inventory apps with custom software, list the features that matter for different types of business, and explain what to check about GST and e-invoicing before you choose.",
+        "Use them to shortlist options and prepare questions for a vendor or developer."
+      ]
     },
     {
       "slug": "ecommerce",
       "name": "E-commerce",
-      "description": "Starting and growing an online store in India: platforms, payments, shipping and marketing.",
-      "service": "../ecommerce-website-development.html"
+      "description": "Starting and growing an online store in India: Shopify vs WooCommerce vs custom stores, payments, shipping, GST and marketing your shop.",
+      "service": "../ecommerce-website-development.html",
+      "intro": [
+        "Selling online in India involves more than a website: you also need payments such as UPI and cards, shipping, GST invoices, and a way to bring customers back.",
+        "The guides in this section walk through starting an online business step by step and compare Shopify, WooCommerce and custom stores on cost, flexibility and running effort for Indian businesses.",
+        "Read them before you pick a platform, so your store can grow without an expensive rebuild later."
+      ]
     },
     {
       "slug": "business-technology",
       "name": "Business Technology",
-      "description": "Hiring developers, outsourcing, agencies and making smart technology decisions.",
+      "description": "Hiring developers, outsourcing to India, freelancer vs agency, offshore teams and making smart technology decisions for your business.",
       "service": "../hire-developers.html",
       "intro": [
         "Many technology decisions are really people decisions: whether to hire in-house, work with a freelancer, appoint an agency or build an offshore team in India.",
@@ -495,7 +520,7 @@
       "short_description": "An honest comparison of cost, speed, security and flexibility to help you choose the right way to build your website.",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 6,
       "featured_image": "/assets/img/blog/wordpress-vs-custom-website.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/wordpress-vs-custom-website-og.png",
@@ -527,7 +552,7 @@
       "short_description": "Send WooCommerce order confirmations and shipping updates on WhatsApp with the official Cloud API: Meta setup, templates, PHP code, testing…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 9,
       "featured_image": "/assets/img/blog/woocommerce-whatsapp-order-notifications.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/woocommerce-whatsapp-order-notifications-og.png",
@@ -558,7 +583,7 @@
       "short_description": "How marketing and design agencies deliver websites and apps under their own brand by partnering with a development team.",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 7,
       "featured_image": "/assets/img/blog/white-label-web-development-guide.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/white-label-web-development-guide-og.png",
@@ -590,7 +615,7 @@
       "short_description": "How UAE businesses in Dubai, Abu Dhabi and Sharjah use the WhatsApp Business API for leads, bookings and orders — setup steps, Arabic…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 8,
       "featured_image": "/assets/img/blog/whatsapp-business-api-uae.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/whatsapp-business-api-uae-og.png",
@@ -686,7 +711,7 @@
       "short_description": "What website maintenance includes — updates, security, backups, uptime, speed, SEO and renewals — what happens if you skip it, and how to…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 7,
       "featured_image": "/assets/img/blog/website-maintenance-guide.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/website-maintenance-guide-og.png",
@@ -752,7 +777,7 @@
       "short_description": "What outsourcing web development to India really costs, the hidden costs and risks to plan for, and how to compare quotes from Indian…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 8,
       "featured_image": "/assets/img/blog/outsourcing-web-development-india-cost.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/outsourcing-web-development-india-cost-og.png",
@@ -786,7 +811,7 @@
       "short_description": "Honest n8n vs Zapier vs Make comparison for Indian businesses: pricing models, self-hosting, ease of use, data control, example workflows…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 8,
       "featured_image": "/assets/img/blog/n8n-vs-zapier-vs-make.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/n8n-vs-zapier-vs-make-og.png",
@@ -851,7 +876,7 @@
       "short_description": "A step-by-step local SEO checklist for Hyderabad businesses: Google Business Profile, NAP, citations, reviews, area pages, local keywords,…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 8,
       "featured_image": "/assets/img/blog/local-seo-checklist-hyderabad.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/local-seo-checklist-hyderabad-og.png",
@@ -884,7 +909,7 @@
       "short_description": "A practical guide for US, UK, UAE and Australian businesses: how to choose, vet and contract an offshore development team in India, plus…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 9,
       "featured_image": "/assets/img/blog/hire-offshore-developers-india-guide.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/hire-offshore-developers-india-guide-og.png",
@@ -916,7 +941,7 @@
       "short_description": "Compare off-the-shelf GST billing tools with custom billing software, and learn which one fits your business.",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 7,
       "featured_image": "/assets/img/blog/gst-billing-software-guide.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/gst-billing-software-guide-og.png",
@@ -1010,7 +1035,7 @@
       "short_description": "Where should a small business spend its first ₹20,000 on digital marketing? Free foundations, Google vs Meta ads, example budget splits and…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 8,
       "featured_image": "/assets/img/blog/digital-marketing-budget-small-business.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/digital-marketing-budget-small-business-og.png",
@@ -1044,7 +1069,7 @@
       "short_description": "RAG explained simply: how AI chatbots answer from your own documents, what data to prepare, how to stop wrong answers, privacy, costs and…",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 9,
       "featured_image": "/assets/img/blog/ai-chatbot-business-data-rag.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/ai-chatbot-business-data-rag-og.png",
@@ -1077,7 +1102,7 @@
       "short_description": "Simple, practical AI and automation ideas that save hours every week — from WhatsApp replies to invoice processing.",
       "author": "CodeServe Team",
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-22",
       "reading_time_min": 6,
       "featured_image": "/assets/img/blog/ai-automation-small-business-india.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/ai-automation-small-business-india-og.png",
@@ -1136,7 +1161,7 @@
       "short_description": "How Hyderabad startups can scope an MVP, what custom software costs, how long it takes and how to pick the right development partner.",
       "author": "CodeServe Team",
       "date_published": "2026-11-28",
-      "date_modified": "2026-11-28",
+      "date_modified": "2026-12-22",
       "reading_time_min": 5,
       "featured_image": "/assets/img/blog/custom-software-development-startups-hyderabad.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/custom-software-development-startups-hyderabad-og.png",
@@ -1257,7 +1282,7 @@
       "short_description": "Twenty practical ways businesses use the WhatsApp Business API, with sample messages and what to automate first in each industry.",
       "author": "CodeServe Team",
       "date_published": "2026-11-28",
-      "date_modified": "2026-11-28",
+      "date_modified": "2026-12-22",
       "reading_time_min": 5,
       "featured_image": "/assets/img/blog/whatsapp-business-api-use-cases.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/whatsapp-business-api-use-cases-og.png",
@@ -1317,7 +1342,7 @@
       "short_description": "How restaurants use the WhatsApp Business API for direct orders, table bookings, order updates and offers — with costs and setup steps.",
       "author": "CodeServe Team",
       "date_published": "2026-11-28",
-      "date_modified": "2026-11-28",
+      "date_modified": "2026-12-22",
       "reading_time_min": 5,
       "featured_image": "/assets/img/blog/whatsapp-api-for-restaurants.svg",
       "og_image": "https://codeservecommunity.in/assets/img/blog/whatsapp-api-for-restaurants-og.png",

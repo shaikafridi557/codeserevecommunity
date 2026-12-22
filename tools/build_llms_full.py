@@ -13,7 +13,7 @@ os.chdir(ROOT)
 BASE = 'https://codeservecommunity.in'
 
 SECTIONS = [
-    ('Company', ['index.html', 'about.html', 'services.html', 'pricing.html', 'portfolio.html', 'contact.html', 'faq.html']),
+    ('Company', ['index.html', 'about.html', 'services.html', 'pricing.html', 'portfolio.html', 'contact.html', 'faq.html', 'events.html']),
     ('Services', ['website-development.html', 'web-design.html', 'ecommerce-website-development.html',
                   'custom-software-development.html', 'mobile-app-development.html', 'billing-software-development.html',
                   'ai-chatbot-development.html', 'ai-automation-services.html', 'whatsapp-automation.html',
@@ -70,7 +70,17 @@ for name, files in SECTIONS:
         if os.path.exists(f): parts += [page_entry(f), '']
 db = json.load(open('content/blog-posts.json', encoding='utf-8'))
 parts += ['## Guides (blog)', '']
+def direct_answer(f):
+    # The answer box at the top of the article (a cs-callout opening with a question), else the first FAQ.
+    s = open(f, encoding='utf-8').read()
+    body = s[s.find('<div class="cs-article-body">'):]
+    m = re.search(r'<div class="cs-callout">\s*<h2[^>]*>(.*?\?)</h2>\s*<p>(.*?)</p>', body[:6000], re.S)
+    if m: return clean(m.group(1)), clean(m.group(2))
+    qa = faqs(s)
+    return qa[0] if qa else None
 for p in sorted(db['posts'], key=lambda p: p['date_modified'], reverse=True):
     parts.append(f"- {p['h1']} ({p['canonical']}): {p['meta_description']} Updated {p['date_modified']}.")
+    qa = direct_answer(p['content_file'])
+    if qa: parts += [f'  Q: {qa[0]}', f'  A: {qa[1]}']
 open('llms-full.txt', 'w', encoding='utf-8', newline='\n').write('\n'.join(parts).rstrip() + '\n')
 print('llms-full.txt written:', round(os.path.getsize('llms-full.txt') / 1024), 'KB')
