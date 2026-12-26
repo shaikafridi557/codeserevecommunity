@@ -44,6 +44,8 @@
 .hs-title > span:nth-child(2) > span { animation-delay: .12s; }
 .hs-title em { font-style: normal; color: transparent; -webkit-text-stroke: 1.5px var(--hs-ink); }
 .hs-sub { margin: 28px 0 0; max-width: 470px; font: 400 17px/1.65 var(--hs-sans); color: var(--hs-dim); animation: hs-fade 1.2s .35s var(--hs-ease) both; }
+.hs-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; animation: hs-fade 1.2s .42s var(--hs-ease) both; }
+.hs-chips li { padding: 7px 13px; border: 1px solid rgba(255, 255, 255, .14); border-radius: 999px; font: 500 11.5px/1 var(--hs-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--hs-ink); background: rgba(255, 255, 255, .04); }
 .hs-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; animation: hs-fade 1.2s .5s var(--hs-ease) both; }
 .hs-btn { position: relative; display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 26px; border-radius: 999px; overflow: hidden;
   font: 600 14.5px/1 var(--hs-sans); color: var(--hs-ink); text-decoration: none; border: 1px solid rgba(255, 255, 255, .22);
@@ -92,6 +94,8 @@
   .hs-eyebrow { margin-bottom: 18px; font-size: 10.5px; }
   .hs-title { font-size: clamp(46px, 14vw, 72px); }
   .hs-sub { margin-top: 18px; font-size: 15.5px; }
+  .hs-chips { margin-top: 16px; gap: 6px; }
+  .hs-chips li { padding: 6px 10px; font-size: 10px; }
   .hs-ctas { margin-top: 24px; }
   .hs-btn { height: 50px; padding: 0 20px; font-size: 14px; }
   .hs-big { font-size: clamp(40px, 13vw, 64px); }

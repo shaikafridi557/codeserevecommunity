@@ -723,7 +723,7 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="assets/css/hero-seq.css?v=1">
+    <link rel="stylesheet" href="assets/css/hero-seq.css?v=2">
     <link rel="stylesheet" href="assets/css/film.css?v=2">
     <!--cs:webpage-ld--><script type="application/ld+json">
 {
@@ -756,28 +756,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 
-    <div id="dsn_preloader" class="preloader">
-
-        <div class="preloader-container"
-            style="display: flex; align-items: center; justify-content: center; height: 100%; text-align: center;">
-            <div class="tech-world-text" style="font-size: 4vw; font-family: 'Courier New', Courier, monospace;" data-preloader-heading>
-                <span class="white-text" style="color: white;"></span><span class="blue-text"
-                    style="color: #387cf9;"></span>
-            </div>
-        </div>
-
-        <span class="loading-text text-uppercase mt-30 dsn-container">Loading ...</span>
-        <div class="bg-load background-section d-flex align-items-end">
-            <svg class="dsn-separator-bottom dsn-icon-assistant-color" width="100%" height="100%" viewBox="0 0 100 10"
-                preserveAspectRatio="none">
-                <path class="path-anim separator__path" data-dsn-to="M 0 0 C 40 0 55 0 100 0 L 0 0 Z"
-                    vector-effect="non-scaling-stroke" d="M 0 0 C 40 16 75 10 100 0 L 0 0 Z"></path>
-            </svg>
-        </div>
-
-    </div>
-
-    <main id="main_root" class="main-root">
+<main id="main_root" class="main-root">
 
         <!-- ========== Menu ========== -->
         <header id="site_menu_header" class="site-header  dsn-container d-none dsn-hamburger">
@@ -905,8 +884,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                     <div class="hs-beat hs-b1">
                         <h1 class="hs-eyebrow">Website Development &amp; AI Automation Company in Hyderabad</h1>
-                        <p class="hs-title"><span><span>Engineered</span></span><span><span><em>for growth.</em></span></span></p>
-                        <p class="hs-sub">Websites that bring enquiries, software that saves hours and AI agents that work while you sleep, designed and built in KPHB, Hyderabad.</p>
+                        <p class="hs-title"><span><span>More customers.</span></span><span><span><em>Less work.</em></span></span></p>
+                        <p class="hs-sub">We build websites that bring you enquiries, software that saves hours of manual work, and AI chatbots that reply to your customers 24/7. Built in KPHB, Hyderabad.</p>
+                        <ul class="hs-chips" aria-label="What we build"><li>Websites</li><li>Online booking</li><li>Billing software</li><li>AI chatbots</li><li>WhatsApp automation</li></ul>
                         <div class="hs-ctas">
                             <a class="hs-btn hs-btn-main" href="contact.html">Start a project <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                             <a class="hs-btn" href="portfolio.html">See our work</a>
@@ -1733,81 +1713,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <script src="assets/js/film.js?v=2"></script>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const whiteTextElement = document.querySelector('.tech-world-text .white-text');
-            const blueTextElement = document.querySelector('.tech-world-text .blue-text');
-
-            const finalWhiteText = "Code";
-            const finalBlueText = "Serve";
-            const chars = "!<>-_\\/[]{}—=+*^?#";
-
-            class TextScramble {
-                constructor(el) {
-                    this.el = el;
-                    this.chars = chars;
-                    this.update = this.update.bind(this);
-                }
-
-                setText(newText) {
-                    const oldText = this.el.innerText;
-                    const length = Math.max(oldText.length, newText.length);
-                    const promise = new Promise((resolve) => this.resolve = resolve);
-                    this.queue = [];
-                    for (let i = 0; i < length; i++) {
-                        const from = oldText[i] || '';
-                        const to = newText[i] || '';
-                        const start = Math.floor(Math.random() * 40);
-                        const end = start + Math.floor(Math.random() * 40);
-                        this.queue.push({ from, to, start, end });
-                    }
-                    cancelAnimationFrame(this.frameRequest);
-                    this.frame = 0;
-                    this.update();
-                    return promise;
-                }
-
-                update() {
-                    let output = '';
-                    let complete = 0;
-                    for (let i = 0, n = this.queue.length; i < n; i++) {
-                        let { from, to, start, end, char } = this.queue[i];
-                        if (this.frame >= end) {
-                            complete++;
-                            output += to;
-                        } else if (this.frame >= start) {
-                            if (!char || Math.random() < 0.28) {
-                                char = this.randomChar();
-                                this.queue[i].char = char;
-                            }
-                            output += `<span class="dud">${char}</span>`;
-                        } else {
-                            output += from;
-                        }
-                    }
-                    this.el.innerHTML = output;
-                    if (complete === this.queue.length) {
-                        this.resolve();
-                    } else {
-                        this.frameRequest = requestAnimationFrame(this.update);
-                        this.frame++;
-                    }
-                }
-
-                randomChar() {
-                    return this.chars[Math.floor(Math.random() * this.chars.length)];
-                }
-            }
-
-            const whiteScramble = new TextScramble(whiteTextElement);
-            const blueScramble = new TextScramble(blueTextElement);
-
-            setTimeout(() => {
-                whiteScramble.setText(finalWhiteText);
-                blueScramble.setText(finalBlueText);
-            }, 500);
-
-        });
-
         // Image Carousel Functionality
         let currentSlideIndex = 0;
 
