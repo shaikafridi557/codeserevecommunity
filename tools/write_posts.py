@@ -216,7 +216,7 @@ def build_page(P, related_titles):
                lambda m: '<script type="application/ld+json">\n' + json.dumps(schema, ensure_ascii=False, indent=2) + "\n    </script>", s, count=1, flags=re.S)
     # hero
     s = re.sub(r'<p class="hero-tagline cs-breadcrumb"[^>]*>.*?</p>',
-               lambda m: f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / {e(P["breadcrumb"])}</p>', s, count=1, flags=re.S)
+               lambda m: f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="/">Home</a> / <a href="index.html">Blog</a> / {e(P["breadcrumb"])}</p>', s, count=1, flags=re.S)
     s = re.sub(r'(<h1 class="title-h2 text-upper">).*?(</h1>)', lambda m: m.group(1) + e(P["h1"]) + m.group(2), s, count=1, flags=re.S)
     s = re.sub(r'(<p class="mt-20 max-w750 m-auto hero-subtitle" data-dsn-animate="up">).*?(</p>)', lambda m: m.group(1) + P["intro"] + m.group(2), s, count=1, flags=re.S)
     s = re.sub(r'<!--cs:share-author-->.*?<!--/cs:share-author-->\n?', "", s, flags=re.S)

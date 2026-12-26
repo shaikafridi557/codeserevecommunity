@@ -2,6 +2,11 @@
 <html lang="en">
 
 <head>
+    <!-- Consent Mode v2: no analytics or ad cookies until the visitor accepts (assets/js/consent.js) -->
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+    try{if(localStorage.getItem('cs-consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}</script>
+    <script src="/assets/js/consent.js?v=1" defer></script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],

@@ -2,6 +2,11 @@
 <html lang="en">
 
 <head>
+    <!-- Consent Mode v2: no analytics or ad cookies until the visitor accepts (assets/js/consent.js) -->
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+    try{if(localStorage.getItem('cs-consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}</script>
+    <script src="/assets/js/consent.js?v=1" defer></script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -225,7 +230,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ========== Menu ========== -->
     <header id="site_menu_header" class="site-header dsn-container d-none dsn-hamburger">
         <div class="main-logo">
-            <a href="index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand effect-ajax" rel="home" aria-current="page">
+            <a href="/" data-dsn-text="CodeServe" class="custom-logo-link main-brand effect-ajax" rel="home" aria-current="page">
                 <span class="logo-text">
                     <span class="logo-text-code" style="color: white;">Code</span><span class="logo-text-serve" style="color: #387cf9;">Serve</span>
                 </span>
@@ -234,7 +239,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <nav class="main-navigation ">
             <div class="menu-cover-title header-container dsn-container">MENU</div>
             <ul id="dsn-primary-list" class="primary-nav h2">
-                <li class="nav-item"><a title="Home" href="index.html"><span class="overflow">Home</span></a></li>
+                <li class="nav-item"><a title="Home" href="/"><span class="overflow">Home</span></a></li>
                 <li class="nav-item"><a title="Services" href="services.html"><span class="overflow">Services</span></a></li>
                 <li class="nav-item"><a title="Our Work" href="portfolio.html"><span class="overflow">Our Work</span></a></li>
                 <li class="nav-item"><a title="About Us" href="about.html"><span class="overflow">About Us</span></a></li>
@@ -295,7 +300,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="content p-relative text-center">
                     <div class="intro-project w-100">
                         <div class="intro-title">
-                            <p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Digital Marketing</p>
+                            <p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="/">Home</a> / <a href="services.html">Services</a> / Digital Marketing</p>
                             <div id="hero_title" class="mt-20" data-dsn-animate="up">
                                 <h1 class="title-h2 text-upper">Digital Marketing Services in Hyderabad</h1>
                             </div>
@@ -523,7 +528,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="grid-col-1">
                                 <div class="dsn-logo main-logo">
                                     <div class="main-logo">
-                                        <a href="index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand" rel="home">
+                                        <a href="/" data-dsn-text="CodeServe" class="custom-logo-link main-brand" rel="home">
                                             <span class="logo-text">
                                                 <span style="color: white;">Code</span><span style="color: #387cf9;">Serve</span>
                                             </span>
@@ -541,7 +546,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <h4 class="subtitle p-relative line-shape line-shape-after"><span class="background-revere">NAVIGATION</span></h4>
                                 <div class="menu-footer-menu-container">
                                     <ul id="menu-footer-menu" class="menu">
-                                        <li class="menu-item"><a href="index.html">Home</a></li>
+                                        <li class="menu-item"><a href="/">Home</a></li>
                                         <li class="menu-item"><a href="services.html">Services</a></li>
                                         <li class="menu-item"><a href="pricing.html">Pricing</a></li>
                                         <li class="menu-item"><a href="events.html">Events</a></li>

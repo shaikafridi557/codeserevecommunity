@@ -2,6 +2,11 @@
 <html lang="en">
 
 <head>
+    <!-- Consent Mode v2: no analytics or ad cookies until the visitor accepts (assets/js/consent.js) -->
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+    try{if(localStorage.getItem('cs-consent')==='granted')gtag('consent','update',{analytics_storage:'granted'});}catch(e){}</script>
+    <script src="/assets/js/consent.js?v=1" defer></script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -88,7 +93,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ========== Menu ========== -->
     <header id="site_menu_header" class="site-header dsn-container d-none dsn-hamburger">
         <div class="main-logo">
-            <a href="index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand effect-ajax" rel="home" aria-current="page">
+            <a href="/" data-dsn-text="CodeServe" class="custom-logo-link main-brand effect-ajax" rel="home" aria-current="page">
                 <span class="logo-text">
                     <span class="logo-text-code" style="color: white;">Code</span><span class="logo-text-serve" style="color: #387cf9;">Serve</span>
                 </span>
@@ -97,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <nav class="main-navigation ">
             <div class="menu-cover-title header-container dsn-container">MENU</div>
             <ul id="dsn-primary-list" class="primary-nav h2">
-                <li class="nav-item"><a title="Home" href="index.html"><span class="overflow">Home</span></a></li>
+                <li class="nav-item"><a title="Home" href="/"><span class="overflow">Home</span></a></li>
                 <li class="nav-item"><a title="Services" href="services.html"><span class="overflow">Services</span></a></li>
                 <li class="nav-item"><a title="Our Work" href="portfolio.html"><span class="overflow">Our Work</span></a></li>
                 <li class="nav-item"><a title="About Us" href="about.html"><span class="overflow">About Us</span></a></li>
@@ -158,7 +163,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="content p-relative text-center">
                     <div class="intro-project w-100">
                         <div class="intro-title">
-                            <p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="index.html">Home</a> / Privacy Policy</p>
+                            <p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="/">Home</a> / Privacy Policy</p>
                             <div id="hero_title" class="mt-20" data-dsn-animate="up">
                                 <h1 class="title-h2 text-upper">Privacy Policy</h1>
                             </div>
@@ -174,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <section data-dsn-animate="section" class="cs-section cs-legal">
             <div class="cs-container cs-narrow">
-        <p><strong>Last updated:</strong> 2 November 2026</p>
+        <p><strong>Last updated:</strong> 26 December 2026</p>
         <p>CodeServe Community ("CodeServe", "we", "us") is a web development and digital services team based in
             Hyderabad, India. This policy explains what information we collect when you use
             codeservecommunity.in or contact us, and how we use it.</p>
@@ -196,34 +201,66 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </ul>
         <p>We do not sell or rent your personal information to anyone.</p>
 
-        <h2>3. Services we use</h2>
+        <h2 id="outreach">3. Business outreach emails (UK and international)</h2>
+        <p>We sometimes send a single introductory email to businesses that we think could benefit from our services.
+            This section explains how that works.</p>
+        <ul>
+            <li><strong>Who we contact:</strong> only registered companies (for example UK limited companies and LLPs),
+                checked on Companies House. We do not send unsolicited marketing emails to sole traders, partnerships
+                or private individuals.</li>
+            <li><strong>What we use:</strong> the business name, the business email address it publishes on its own
+                website, its company name, number and registration date, its general location and type of business,
+                and what we can see on its public website (for example whether it offers online booking).
+                We do not use directors' or employees' personal details.</li>
+            <li><strong>Where it comes from:</strong> Companies House public data (Open Government Licence),
+                OpenStreetMap (Open Database Licence) and the business's own public website.</li>
+            <li><strong>Why (legal basis):</strong> our legitimate interest in offering relevant services to other
+                businesses (UK GDPR Article 6(1)(f)), in line with the Privacy and Electronic Communications
+                Regulations for emails to corporate subscribers. We send at most one introductory email and one
+                follow-up.</li>
+            <li><strong>How to opt out:</strong> reply "unsubscribe" to any of our emails, or write to
+                <a href="mailto:contact@codeservecommunity.in">contact@codeservecommunity.in</a>. We stop immediately and
+                keep only the email address on a do-not-contact list, so you are never contacted again.</li>
+            <li><strong>How long we keep it:</strong> research about businesses that do not reply is deleted after
+                12 months. The do-not-contact list is kept permanently, containing only the email address.</li>
+            <li><strong>Tools:</strong> emails are sent through Google (Gmail), and Google Gemini helps us draft them
+                from the information above. Every first email is reviewed and approved by a person before it is sent.</li>
+        </ul>
+
+        <h2>4. Services we use</h2>
         <p>We use trusted third-party services to run this website and talk to you, including Netlify (website
-            hosting), EmailJS (contact form delivery), Google services (analytics and email) and WhatsApp (Meta).
+            hosting), EmailJS (contact form delivery), Google services (analytics, email and Gemini) and WhatsApp (Meta).
             These services process data under their own privacy policies.</p>
 
-        <h2>4. Client project data</h2>
+        <h2>5. Client project data</h2>
         <p>When we build or maintain a website, app or automation for you, we may get access to your accounts,
             customer data or content. We use it only to do the work you asked for, keep it confidential, and remove
             our access when the project or support plan ends, if you ask us to.</p>
 
-        <h2>5. Cookies</h2>
-        <p>Our website may use cookies or similar technology for analytics and to remember simple preferences. You can
-            block or delete cookies in your browser settings.</p>
+        <h2 id="cookies">6. Cookies</h2>
+        <p>We use Google Analytics (through Google Tag Manager) to understand how visitors use the website, for example
+            which pages are visited. These analytics cookies are only set if you click <strong>Accept</strong> on our
+            cookie banner; until then Google Analytics runs in a restricted mode that does not store cookies on your
+            device. We do not use advertising cookies. We also store your cookie choice in your browser so we do not
+            ask again.</p>
+        <p><a href="#cookies" data-cookie-settings>Change your cookie settings</a></p>
 
-        <h2>6. How long we keep data</h2>
+        <h2>7. How long we keep data</h2>
         <p>We keep enquiry and project information only as long as needed for the purposes above, or as required for
             accounting and legal reasons.</p>
 
-        <h2>7. Your rights</h2>
-        <p>You can ask us to see, correct or delete the personal information we hold about you by contacting us
-            using the details below.</p>
+        <h2>8. Your rights</h2>
+        <p>You can ask us to see, correct or delete the personal information we hold about you, or object to us
+            using it, by contacting us using the details below. If you are in the UK, you can also complain to the
+            Information Commissioner's Office (<a href="https://ico.org.uk" rel="noopener" target="_blank">ico.org.uk</a>).
+            If you are in the EU, you can complain to your local data protection authority.</p>
 
-        <h2>8. Contact us</h2>
+        <h2>9. Contact us</h2>
         <p>Email: <a href="mailto:contact@codeservecommunity.in">contact@codeservecommunity.in</a><br>
             Phone / WhatsApp: <a href="tel:+918186841086">+91 81868 41086</a><br>
             Location: Hyderabad, Telangana, India</p>
 
-        <h2>9. Changes to this policy</h2>
+        <h2>10. Changes to this policy</h2>
         <p>We may update this policy from time to time. The latest version will always be on this page.</p>
     
             </div>
@@ -240,7 +277,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="grid-col-1">
                                 <div class="dsn-logo main-logo">
                                     <div class="main-logo">
-                                        <a href="index.html" data-dsn-text="CodeServe" class="custom-logo-link main-brand" rel="home">
+                                        <a href="/" data-dsn-text="CodeServe" class="custom-logo-link main-brand" rel="home">
                                             <span class="logo-text">
                                                 <span style="color: white;">Code</span><span style="color: #387cf9;">Serve</span>
                                             </span>
@@ -258,7 +295,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <h4 class="subtitle p-relative line-shape line-shape-after"><span class="background-revere">NAVIGATION</span></h4>
                                 <div class="menu-footer-menu-container">
                                     <ul id="menu-footer-menu" class="menu">
-                                        <li class="menu-item"><a href="index.html">Home</a></li>
+                                        <li class="menu-item"><a href="/">Home</a></li>
                                         <li class="menu-item"><a href="services.html">Services</a></li>
                                         <li class="menu-item"><a href="pricing.html">Pricing</a></li>
                                         <li class="menu-item"><a href="events.html">Events</a></li>

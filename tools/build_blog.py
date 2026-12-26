@@ -140,7 +140,7 @@ for slug, c in CATS.items():
     s = re.sub(r'(<link rel="canonical" href=")[^"]*', rf'\g<1>{url}', s, count=1)
     robots = 'index, follow' if len(posts) >= MIN_INDEXABLE else 'noindex, follow'
     s = re.sub(r'(<meta name="robots" content=")[^"]*', rf'\g<1>{robots}', s, count=1)
-    s = re.sub(r'<p class="hero-tagline cs-breadcrumb"[^>]*>.*?</p>', f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / {e(c["name"])}</p>', s, count=1, flags=re.S)
+    s = re.sub(r'<p class="hero-tagline cs-breadcrumb"[^>]*>.*?</p>', f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="/">Home</a> / <a href="index.html">Blog</a> / {e(c["name"])}</p>', s, count=1, flags=re.S)
     s = re.sub(r'(<h1 class="title-h2 text-upper">).*?(</h1>)', rf'\g<1>{e(c["name"])}\2', s, count=1, flags=re.S)
     s = re.sub(r'(<p class="mt-20 max-w750 m-auto hero-subtitle" data-dsn-animate="up">).*?(</p>)',
                lambda m: m.group(1) + e(desc) + f' Related service: <a href="{c["service"]}">{e(c["name"])} at CodeServe</a>.' + m.group(2), s, count=1, flags=re.S)
@@ -174,7 +174,7 @@ for p in POSTS:
     # breadcrumb: Home / Blog / Category / Short title
     m = re.search(r'<p class="hero-tagline cs-breadcrumb"[^>]*>(.*?)</p>', s, re.S)
     short = re.sub(r'<[^>]+>', '', m.group(1)).split(' / ')[-1].strip()
-    s = s[:m.start()] + f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / <a href="{cat_href}">{e(c["name"])}</a> / {e(short)}</p>' + s[m.end():]
+    s = s[:m.start()] + f'<p class="hero-tagline cs-breadcrumb" data-dsn-animate="up"><a href="/">Home</a> / <a href="index.html">Blog</a> / <a href="{cat_href}">{e(c["name"])}</a> / {e(short)}</p>' + s[m.end():]
     # category badge above H1 (replaces any hand-made badge)
     s = re.sub(r'\n\s*<p class="mt-20" data-dsn-animate="up"><span class="cs-tag">[^<]*</span></p>', '', s)
     s = put_block(s, 'badge', f'<p class="mt-20" data-dsn-animate="up"><a class="cs-tag" href="{cat_href}">{e(c["name"])}</a></p>\n                            ',
