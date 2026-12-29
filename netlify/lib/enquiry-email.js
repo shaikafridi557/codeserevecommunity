@@ -16,7 +16,7 @@ const BRAND = {
   email: 'contact@codeservecommunity.in',
   phone: '+91 81868 41086',
   whatsapp: 'https://wa.me/918186841086',
-  address: 'KPHB Phase 9, Kukatpally, Hyderabad 500085',
+  address: 'Hyderabad, Telangana, India',
 };
 const FONT = "'Montserrat','Segoe UI',Arial,Helvetica,sans-serif";
 
