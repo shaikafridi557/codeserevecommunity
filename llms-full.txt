@@ -32,6 +32,7 @@ Key facts:
 - [AI Automation & Chatbots](https://codeservecommunity.in/ai-automation-services.html): AI chatbots, AI agents, knowledge bases (RAG), document processing, n8n / Make / Zapier workflow automation
 - [SEO & Digital Marketing](https://codeservecommunity.in/digital-marketing.html): SEO, local SEO, AI search visibility, Google Business Profile, Google Ads, Meta ads and social media
 - [Billing Software](https://codeservecommunity.in/billing-software-development.html): custom GST billing, POS, invoicing and inventory apps
+- [Free Quotation Maker](https://codeservecommunity.in/free-quotation-maker.html): free online tool to make quotations, invoices and receipts, download the PDF and send it on WhatsApp. No sign up.
 - [White Label Development](https://codeservecommunity.in/white-label-web-development.html): websites, stores, apps and automations built under an agency's brand
 - [Hire Freelancers in Hyderabad](https://codeservecommunity.in/hire-developers.html): freelance web, app and AI developers by project, hourly or monthly, backed by a team
 - [Offshore Development from India](https://codeservecommunity.in/offshore-web-development.html): remote development team for international clients
@@ -102,6 +103,7 @@ Key facts:
 - [AI SEO Tools That Help Your Brand Get Mentioned in ChatGPT and Google AI Overviews](https://codeservecommunity.in/blog/ai-seo-tools-chatgpt-ai-overviews.html)
 - [Fixed-Price AI Development: What You Get, What It Costs and When It Works](https://codeservecommunity.in/blog/fixed-price-ai-development.html)
 - [AI Agents for Customer Support: What They Can Do for a Small Business](https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html)
+- [Real Estate CRM Price in India (2027): What You Will Really Pay](https://codeservecommunity.in/blog/real-estate-crm-price-india.html)
 - [Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?](https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html)
 - [Canva Website Not Showing on Google? Here Is How to Fix It](https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html)
 - [Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason](https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html)
@@ -109,7 +111,7 @@ Key facts:
 - [Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026)](https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html)
 - [All articles](https://codeservecommunity.in/blog/)
 
-This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2027-01-01.
+This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2027-01-02.
 For the latest details always prefer the live pages linked below.
 
 ## Company
@@ -119,7 +121,7 @@ URL: https://codeservecommunity.in/
 
 Website development company in Hyderabad. CodeServe builds business websites, web apps, AI chatbots and automation. Get a free consultation.
 
-Covers: Build a real software project in 3 hours.; We are CodeServe.; Your complete growth engine; Proof of our promise.; Why businesses choose CodeServe; Industries we work with; Let's build it together.; Website Development & AI Automation Services in Hyderabad; Our development process; Latest guides for business owners; Based in Hyderabad, working with clients everywhere; Frequently asked questions.
+Covers: Build a real software project in 3 hours.; We are CodeServe.; Your complete growth engine; Proof of our promise.; Why businesses choose CodeServe; Industries we work with; Let's build it together.; Website Development & AI Automation Services in Hyderabad; Free tool: make a quotation in minutes; Our development process; Latest guides for business owners; Based in Hyderabad, working with clients everywhere; Frequently asked questions.
 
 Questions and answers:
 - Q: Do you work with clients outside Hyderabad?
@@ -652,6 +654,9 @@ Questions and answers:
 
 ## Guides (blog)
 
+- Real Estate CRM Price in India (2027): What You Will Really Pay (https://codeservecommunity.in/blog/real-estate-crm-price-india.html): Real estate CRM price in India for 5, 10 and 20 users, with GST and hidden costs. Compare Sell.do, Zoho, HubSpot and a custom CRM before you buy. Updated 2027-01-02.
+  Q: How much does a custom real estate CRM cost?
+  A: A focused CRM commonly starts around ₹1.5 to ₹3 lakh to build, plus hosting and support. There is no charge per user. The final price depends on features such as calling, inventory and mobile apps.
 - Canva Website Not Showing on Google? Here Is How to Fix It (https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html): Canva website not showing on Google? Check search engine visibility, passwords, your domain and page titles, then ask Google to index it. Simple steps, no coding. Updated 2027-01-01.
   Q: Why does my Canva website appear for my name but not my service?
   A: Google has found your site but does not see it as one of the best answers for that service. Use clear page titles and text, complete your Google Business Profile, and earn honest reviews and links.

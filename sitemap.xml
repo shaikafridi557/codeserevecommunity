@@ -551,11 +551,24 @@
         <image:image><image:loc>https://codeservecommunity.in/assets/img/blog/custom-crm-vs-zoho-vs-hubspot.svg</image:loc></image:image>
     </url>
     <url>
+        <loc>https://codeservecommunity.in/blog/real-estate-crm-price-india.html</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image><image:loc>https://codeservecommunity.in/assets/img/blog/real-estate-crm-price-india.svg</image:loc></image:image>
+    </url>
+    <url>
         <loc>https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html</loc>
         <lastmod>2026-12-22</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
         <image:image><image:loc>https://codeservecommunity.in/assets/img/blog/ai-agents-customer-support-small-business.svg</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://codeservecommunity.in/free-quotation-maker.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
     </url>
     <url>
         <loc>https://codeservecommunity.in/blog/category-website-development.html</loc>
@@ -595,7 +608,7 @@
     </url>
     <url>
         <loc>https://codeservecommunity.in/blog/category-custom-software.html</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -616,11 +629,5 @@
         <lastmod>2026-12-22</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.5</priority>
-    </url>
-    <url>
-        <loc>https://codeservecommunity.in/free-quotation-maker.html</loc>
-        <lastmod>2027-01-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
     </url>
 </urlset>

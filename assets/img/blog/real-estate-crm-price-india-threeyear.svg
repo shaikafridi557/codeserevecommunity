@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 328" width="800" height="328">
+  <rect width="800" height="328" rx="12" fill="#191919"/>
+  <text x="30" y="50" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">10 users for 3 years, before GST</text>
+  <text x="30" y="108" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">₹700 per user plan</text>
+  <rect x="250" y="90" width="93.3" height="26" rx="6" fill="#25d366"/>
+  <text x="353.3" y="109" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹2.52 lakh</text>
+  <text x="30" y="160" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">₹1,200 per user plan</text>
+  <rect x="250" y="142" width="160.0" height="26" rx="6" fill="#387cf9"/>
+  <text x="420.0" y="161" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹4.32 lakh</text>
+  <text x="30" y="212" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">₹3,000 per user plan</text>
+  <rect x="250" y="194" width="400.0" height="26" rx="6" fill="#f59e0b"/>
+  <text x="660.0" y="213" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹10.8 lakh</text>
+  <text x="30" y="264" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#e5e7eb">Custom CRM (example)</text>
+  <rect x="250" y="246" width="140.7" height="26" rx="6" fill="#a78bfa"/>
+  <text x="400.7" y="265" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">₹3.8 lakh</text>
+  <text x="30" y="306" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#9ca3af">Custom example: ₹2 lakh to build plus ₹5,000 a month for hosting and support.</text>
+</svg>
