@@ -32,6 +32,7 @@ Key facts:
 - [AI Automation & Chatbots](https://codeservecommunity.in/ai-automation-services.html): AI chatbots, AI agents, knowledge bases (RAG), document processing, n8n / Make / Zapier workflow automation
 - [SEO & Digital Marketing](https://codeservecommunity.in/digital-marketing.html): SEO, local SEO, AI search visibility, Google Business Profile, Google Ads, Meta ads and social media
 - [Billing Software](https://codeservecommunity.in/billing-software-development.html): custom GST billing, POS, invoicing and inventory apps
+- [Free Quotation Maker](https://codeservecommunity.in/free-quotation-maker.html): free online tool to make quotations, invoices and receipts, download the PDF and send it on WhatsApp. No sign up.
 - [White Label Development](https://codeservecommunity.in/white-label-web-development.html): websites, stores, apps and automations built under an agency's brand
 - [Hire Freelancers in Hyderabad](https://codeservecommunity.in/hire-developers.html): freelance web, app and AI developers by project, hourly or monthly, backed by a team
 - [Offshore Development from India](https://codeservecommunity.in/offshore-web-development.html): remote development team for international clients
