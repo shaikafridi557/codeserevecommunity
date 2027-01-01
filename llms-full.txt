@@ -103,12 +103,13 @@ Key facts:
 - [Fixed-Price AI Development: What You Get, What It Costs and When It Works](https://codeservecommunity.in/blog/fixed-price-ai-development.html)
 - [AI Agents for Customer Support: What They Can Do for a Small Business](https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html)
 - [Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?](https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html)
+- [Canva Website Not Showing on Google? Here Is How to Fix It](https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html)
 - [Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason](https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html)
 - [Inventory Management Software for Small Businesses in India (2026 Guide)](https://codeservecommunity.in/blog/inventory-management-software-small-business-india.html)
 - [Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026)](https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html)
 - [All articles](https://codeservecommunity.in/blog/)
 
-This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2026-12-22.
+This is the full version of https://codeservecommunity.in/llms.txt, generated from the website pages on 2027-01-01.
 For the latest details always prefer the live pages linked below.
 
 ## Company
@@ -651,6 +652,9 @@ Questions and answers:
 
 ## Guides (blog)
 
+- Canva Website Not Showing on Google? Here Is How to Fix It (https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html): Canva website not showing on Google? Check search engine visibility, passwords, your domain and page titles, then ask Google to index it. Simple steps, no coding. Updated 2027-01-01.
+  Q: Why does my Canva website appear for my name but not my service?
+  A: Google has found your site but does not see it as one of the best answers for that service. Use clear page titles and text, complete your Google Business Profile, and earn honest reviews and links.
 - WordPress vs Custom Website: Which Is Right for Your Business? (https://codeservecommunity.in/blog/wordpress-vs-custom-website.html): WordPress or a custom-coded website? Compare cost, speed, security, SEO and flexibility to choose the right option for your business website in 2026. Updated 2026-12-22.
   Q: Should your business website be WordPress or custom-built?
   A: For most small and medium business websites, WordPress is the cost-effective choice: quick to build, easy to edit and SEO-friendly when it uses a quality theme and few plugins. Choose a custom-coded website or web app when you need unique features, complex integrations, very high performance or a product of your own. Either option needs regular maintenance to stay fast and secure.

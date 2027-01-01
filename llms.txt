@@ -103,6 +103,7 @@ Key facts:
 - [Fixed-Price AI Development: What You Get, What It Costs and When It Works](https://codeservecommunity.in/blog/fixed-price-ai-development.html)
 - [AI Agents for Customer Support: What They Can Do for a Small Business](https://codeservecommunity.in/blog/ai-agents-customer-support-small-business.html)
 - [Custom CRM vs Zoho vs HubSpot: Which Should Your Business Choose?](https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html)
+- [Canva Website Not Showing on Google? Here Is How to Fix It](https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html)
 - [Why Pages Aren't Indexed in Google Search Console, and How to Fix Each Reason](https://codeservecommunity.in/blog/google-search-console-pages-not-indexed.html)
 - [Inventory Management Software for Small Businesses in India (2026 Guide)](https://codeservecommunity.in/blog/inventory-management-software-small-business-india.html)
 - [Shopify vs WooCommerce vs Custom Store: Which Is Best for Indian Businesses (2026)](https://codeservecommunity.in/blog/shopify-vs-woocommerce-vs-custom-store-india.html)

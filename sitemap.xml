@@ -537,6 +537,13 @@
         <image:image><image:loc>https://codeservecommunity.in/assets/img/blog/google-search-console-pages-not-indexed.svg</image:loc></image:image>
     </url>
     <url>
+        <loc>https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image><image:loc>https://codeservecommunity.in/assets/img/blog/canva-website-not-showing-on-google.svg</image:loc></image:image>
+    </url>
+    <url>
         <loc>https://codeservecommunity.in/blog/custom-crm-vs-zoho-vs-hubspot.html</loc>
         <lastmod>2026-12-22</lastmod>
         <changefreq>monthly</changefreq>
@@ -582,7 +589,7 @@
     </url>
     <url>
         <loc>https://codeservecommunity.in/blog/category-seo-digital-marketing.html</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2027-01-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.5</priority>
     </url>

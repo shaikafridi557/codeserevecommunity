@@ -199,7 +199,7 @@ for p in POSTS:
                 </div>
                 <div class="cs-callout">
                     <h3 style="margin-top:0;">About the author</h3>
-                    <p><strong>{e(p["author"])}</strong> — the web development and automation team at CodeServe Community in KPHB, Kukatpally, Hyderabad. We build websites, AI chatbots, automation and business software, and write these guides from the questions clients ask us. Related service: <a href="{p["related_service"]}">learn how we can help</a>.</p>
+                    <p><strong>{e(p["author"])}</strong> — the web development and automation team at CodeServe Community in Hyderabad. We build websites, AI chatbots, automation and business software, and write these guides from the questions clients ask us. Related service: <a href="{p["related_service"]}">learn how we can help</a>.</p>
                 </div>
 '''
     if '<!--cs:share-author-->' in s:

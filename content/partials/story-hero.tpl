@@ -74,7 +74,7 @@
                         <div class="st-final">
                             <h1 class="st-h1">Website Development &amp; AI Automation Company in Hyderabad</h1>
                             <p class="st-title"><span class="st-line"><span>Built</span></span><span class="st-line"><span><em>different.</em></span></span></p>
-                            <p class="st-sub">Websites that bring enquiries, software that saves hours and AI agents that work while you sleep — designed and built in KPHB, Hyderabad.</p>
+                            <p class="st-sub">Websites that bring enquiries, software that saves hours and AI agents that work while you sleep — designed and built in Hyderabad.</p>
                             <div class="st-ctas">
                                 <a class="st-btn st-btn-main" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
                                 <a class="st-btn" href="portfolio.html">See our work</a>

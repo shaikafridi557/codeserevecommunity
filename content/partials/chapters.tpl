@@ -14,7 +14,7 @@
                             <h2 id="ch-who-t" class="ch-who-h">We are CodeServe.</h2>
                             <ol class="ch-manifesto">
                                 <li><b>01</b><span>A community of developers and designers.</span></li>
-                                <li><b>02</b><span>Based in KPHB, Hyderabad — working with businesses across India and abroad.</span></li>
+                                <li><b>02</b><span>Based in Hyderabad — working with businesses across India and abroad.</span></li>
                                 <li><b>03</b><span>Building websites, apps, AI agents and automation that bring real customers.</span></li>
                                 <li><b>04</b><span>And giving new talent a stage to shine.</span></li>
                             </ol>

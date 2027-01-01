@@ -1503,6 +1503,37 @@
         "ai-chatbot-business-data-rag"
       ],
       "related_service": "../ai-automation-services.html"
+    },
+    {
+      "slug": "canva-website-not-showing-on-google",
+      "url": "/blog/canva-website-not-showing-on-google.html",
+      "canonical": "https://codeservecommunity.in/blog/canva-website-not-showing-on-google.html",
+      "content_file": "blog/canva-website-not-showing-on-google.html",
+      "seo_title": "Canva Website Not Showing on Google? 7 Causes and Fixes",
+      "meta_description": "Canva website not showing on Google? Check search engine visibility, passwords, your domain and page titles, then ask Google to index it. Simple steps, no coding.",
+      "h1": "Canva Website Not Showing on Google? Here Is How to Fix It",
+      "primary_keyword": "canva website not showing on google",
+      "secondary_keywords": [
+        "canva website seo",
+        "canva website google search console",
+        "how to get canva website on google",
+        "canva search engine visibility"
+      ],
+      "category": "seo-digital-marketing",
+      "short_description": "Find out in two minutes why Google can't see your Canva website, then fix it with the right setting. No coding needed.",
+      "author": "CodeServe Team",
+      "date_published": "2027-01-01",
+      "date_modified": "2027-01-01",
+      "reading_time_min": 6,
+      "featured_image": "/assets/img/blog/canva-website-not-showing-on-google.svg",
+      "og_image": "https://codeservecommunity.in/assets/img/blog/canva-website-not-showing-on-google-og.png",
+      "image_alt": "Canva website checks for Google: search engine visibility on, password off and your own domain connected",
+      "related_articles": [
+        "google-search-console-pages-not-indexed",
+        "rank-small-business-website-google",
+        "google-business-profile-guide"
+      ],
+      "related_service": "../seo-services.html"
     }
   ]
 }
