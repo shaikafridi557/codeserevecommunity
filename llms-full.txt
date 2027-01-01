@@ -147,7 +147,7 @@ URL: https://codeservecommunity.in/services.html
 
 Websites, mobile apps, AI chatbots, WhatsApp and workflow automation, billing software and digital marketing for businesses in India and worldwide.
 
-Covers: 01 / BRAND & IDENTITY; 02 / DEVELOPMENT & ENGINEERING; 03 / AI SOLUTIONS; 04 / BUSINESS AUTOMATION; 05 / GROWTH & CAREER; 06 / EDUCATION & INNOVATION; Our Proven Process.
+Covers: 01 / BRAND & IDENTITY; 02 / DEVELOPMENT & ENGINEERING; 03 / AI SOLUTIONS; 04 / BUSINESS AUTOMATION; 05 / GROWTH; Our Proven Process.
 
 ### Website, App & WhatsApp Automation Pricing | CodeServe
 URL: https://codeservecommunity.in/pricing.html
@@ -234,7 +234,7 @@ URL: https://codeservecommunity.in/events.html
 
 Live webinars, one-day hands-on workshops and hackathons by CodeServe. Build real software projects from real project experience. Next: 27 Dec 2026, two batches, online, ₹349.
 
-Covers: Three hours. One real project.; Your project's journey; Webinars, workshops & hackathons; Made for people who want to build, not just watch; Four steps to your seat; Questions, answered; Save your seat for 27 December.
+Covers: Three hours. One real project.; Your project's journey; Webinars, workshops & hackathons; Made for people who want to build, not just watch; Academic and capstone projects; Four steps to your seat; Questions, answered; Save your seat for 27 December.
 
 Questions and answers:
 - Q: What do I need to join?
